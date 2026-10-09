@@ -1,0 +1,67 @@
+schema_version: postgwas_reference_registry.v1
+registry_id: postgwas-grch37-2026-10-06
+review_status: CHECKSUMMED_NOT_INDEPENDENTLY_CURATED
+description: >-
+  Reference resources for real GRCh37 post-GWAS (PLINK clumping). Files live outside the repository under
+  $GWAS_POSTGWAS_REFERENCE_ROOT; paths below are relative to that root. There is no default root.
+  Checksums identify bytes only.
+references:
+  ld_panel_eur_grch37_chr1:
+    kind: ld_panel
+    name: 1000 Genomes Phase 3 EUR PLINK panel (S-LDSC reference files), chromosome 1 only
+    version: 1000G_Phase3_plinkfiles (Zenodo record 10515792)
+    genome_build: GRCh37
+    source_uri: https://zenodo.org/records/10515792
+    prefix: grch37/ld/1000G_EUR_Phase3_plink/1000G.EUR.QC.1
+    metadata:
+      ancestry: EUR
+      source: 1000 Genomes Phase 3
+      distribution: S-LDSC reference files (1000G_Phase3_plinkfiles.tgz)
+      zenodo_record: "10515792"
+      archive_filename: 1000G_Phase3_plinkfiles.tgz
+      archive_md5: a7773ab485827b533cb300c76356d76b  # matches the Zenodo record's MD5
+      archive_sha256: 18383e998035521270d158b0aa4e546d269fc938f6e8490ff6916b644330f5df
+      archive_size_bytes: 288277344
+      scope: chromosome 1 only (1000G.EUR.QC.1.* extracted from the archive)
+      chromosomes: ["1"]
+      variant_id_type: rsID
+      samples: 489
+      variants: 779354
+      registered_at: "2026-10-06"
+      sanity_check: rs3131972 at 1:752721 (GRCh37)
+    files:
+      bed:
+        sha256: 13daae3e06a3e6fd77cc9f5792fc53c8f2ab9ba0c95fef818f78d4d2b7c94287
+        size_bytes: 95860545
+      bim:
+        sha256: 871f2a9416994d1b4f630f7b6d2afd9b818762c16a3d854ac5cc1b4bb2c2c4a0
+        size_bytes: 28275179
+      fam:
+        sha256: a9d7b791e70aec4903a62d11c44d2a9c7fc9104351523c090c6c7f32dbd0c1ce
+        size_bytes: 12225
+  gene_intervals_grch37_ensembl87:
+    kind: gene_reference
+    name: Ensembl GRCh37 release-87 gene intervals (primary chromosomes)
+    version: Homo_sapiens.GRCh37.87 / gene_reference_from_gtf 1.0.0
+    genome_build: GRCh37
+    source_uri: https://ftp.ensembl.org/pub/grch37/release-87/gtf/homo_sapiens/Homo_sapiens.GRCh37.87.gtf.gz
+    path: grch37/genes/genes_grch37_ensembl87.tsv
+    sha256: fb2be2a86eb3f8c44786afcadd41039f1de351cd8c8c05f5750722ef3f6ede57
+    size_bytes: 3341020
+    source:
+      path: grch37/genes/Homo_sapiens.GRCh37.87.gtf.gz
+      sha256: 56bc520f5e9cbc14ab4d03b472355b572818729fa422b905ba62d58291590058
+      size_bytes: 42400095
+    metadata:
+      ensembl_release: "87"
+      downloaded_at: "2026-10-06T06:35:44Z"
+      ensembl_checksum_sum: "25146 41407"  # BSD sum from the release CHECKSUMS file; matched on download
+      converter: gwas_agentic_ai.gene_reference_from_gtf
+      converter_version: 1.0.0
+      columns: [gene_id, gene_symbol, biotype, chromosome, start, end]
+      coordinates: 1-based closed, copied from the GTF
+      chromosomes: primary (1-22, X, Y, MT), named as in the summary statistics and LD panel
+      gene_records: 57905
+      written: 57773
+      excluded_non_primary_contig: 132
+      biotype_filter: none

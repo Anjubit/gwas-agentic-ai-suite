@@ -1,0 +1,6 @@
+phenotype_name: depression (broad)
+study_type: case_control
+genome_build: GRCh37
+study_accession: Howard2019_PGC_UKB_depression
+n_cases: 246363
+n_controls: 561190

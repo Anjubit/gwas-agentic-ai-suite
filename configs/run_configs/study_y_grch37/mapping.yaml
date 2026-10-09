@@ -1,0 +1,10 @@
+snp_id: MarkerName
+chr: CHR
+pos: POS
+effect_allele: A1
+other_allele: A2
+effect_allele_frequency: EAF
+beta: Beta
+se: SE
+pvalue: Pval
+pvalue_scale: raw

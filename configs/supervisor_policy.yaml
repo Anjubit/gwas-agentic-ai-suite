@@ -1,0 +1,96 @@
+# Supervisor policy (SupervisorPolicyV1). Deterministic and versioned; no provider can read-modify it.
+# The workflow starts at RESOLVE_BUILD (no INSPECT_INPUT tool exists; input validation belongs to the
+# deterministic scientific boundaries). Limits follow docs/GUARDRAILS.md and are subject to evaluation.
+schema_version: supervisor_policy.v1
+policy_id: phase3-bounded-supervisor
+policy_version: 1.0.0
+allowed_actions:
+  - RESOLVE_BUILD
+  - REQUEST_HUMAN_REVIEW
+  - HARMONISE
+  - VALIDATE_HARMONISATION
+  - RUN_POST_GWAS
+  - SEARCH_LITERATURE
+  - GENERATE_REPORT
+  - STOP
+pipeline:
+  - from_stage: INITIALISED
+    action: RESOLVE_BUILD
+    success_stage: BUILD_RESOLVED
+    required_input_roles: [summary_statistics]
+    optional_input_roles: [build_metadata]
+  - from_stage: BUILD_RESOLVED
+    action: HARMONISE
+    success_stage: HARMONISED
+    required_input_roles: [summary_statistics, build_resolution]
+  - from_stage: HARMONISED
+    action: VALIDATE_HARMONISATION
+    success_stage: HARMONISATION_VALIDATED
+    required_input_roles:
+      [build_resolution, harmonisation_manifest, full_harmonisation, analysis_ready, harmonisation_qc_metrics]
+  - from_stage: HARMONISATION_VALIDATED
+    action: RUN_POST_GWAS
+    success_stage: POST_GWAS_COMPLETE
+    required_input_roles: [build_resolution, harmonisation_manifest, full_harmonisation, analysis_ready]
+  - from_stage: POST_GWAS_COMPLETE
+    action: SEARCH_LITERATURE
+    success_stage: EVIDENCE_RETRIEVED
+    required_input_roles: [postgwas_result, gene_ranking]
+  - from_stage: EVIDENCE_RETRIEVED
+    action: GENERATE_REPORT
+    success_stage: REPORT_GENERATED
+max_steps: 12
+max_llm_retries: 2
+max_tool_retries: 2
+max_identical_actions: 3
+max_consecutive_blocks: 3
+review_gates:
+  # Scientific uncertainty: only new reviewed scientific input (or STOP) can resolve it.
+  - gate: BUILD_GATE
+    reason: INSUFFICIENT_BUILD_CONFIDENCE
+    allowed_decisions: [PROVIDE_NEW_INPUT, STOP]
+    new_input_role: build_metadata
+    new_input_reentry_stage: INITIALISED
+  - gate: HARMONISATION_ESCALATION
+    reason: INVALID_CANONICAL_SCHEMA
+    allowed_decisions: [STOP]
+  - gate: HARMONISATION_REFERENCE_MISMATCH_GATE
+    reason: REFERENCE_MISMATCH
+    allowed_decisions: [STOP]
+  # DL-003: exclusions are already applied with machine-readable reasons; a reviewer may accept the
+  # documented exclusion rate. No row, value or threshold changes.
+  - gate: HARMONISATION_DROP_GATE
+    reason: POLICY_EXCEPTION
+    allowed_decisions: [APPROVE_CONTINUE, STOP]
+    approve_continue_stage: HARMONISATION_VALIDATED
+  # Procedural gates.
+  - gate: REPEATED_TOOL_FAILURE
+    reason: REPEATED_TOOL_FAILURE
+    allowed_decisions: [APPROVE_CONTINUE, STOP]
+  - gate: MODEL_OUTPUT_FAILURE
+    reason: POLICY_EXCEPTION
+    allowed_decisions: [APPROVE_CONTINUE, STOP]
+  - gate: REPEATED_ACTION
+    reason: POLICY_EXCEPTION
+    allowed_decisions: [APPROVE_CONTINUE, STOP]
+  - gate: AGENT_REQUESTED
+    reason: POLICY_EXCEPTION
+    allowed_decisions: [APPROVE_CONTINUE, STOP]
+evidence_targets:
+  schema_version: evidence_target_policy.v1
+  policy_id: top-n-ranked-genes
+  policy_version: 1.2.0
+  top_n: 3
+  symbol_field: gene_symbol
+  rank_field: rank
+  query_template: "{gene} {phenotype} genome-wide association study"
+  max_results_per_source: 5
+  preferred_biotype: protein_coding  # fallback to rank order (recorded) when no ranked gene has it
+prompt_template_id: gwas-supervisor
+prompt_template_version: 1.0.0
+provider_parameters:
+  temperature: 0
+  seed: 42
+  max_output_tokens: 300
+provider_timeout_seconds: 120
+allow_cloud: false

@@ -1,0 +1,37 @@
+schema_version: build_reference_registry.v1
+registry_id: local-1kg-dbsnp151-2026-08-28
+review_status: CHECKSUMMED_NOT_INDEPENDENTLY_CURATED
+description: >-
+  Paired rsID/chromosome/position tables used by gwas-build-agent coordinate
+  validation and inference (decision DL-001). Checksums identify bytes only; the
+  content description below is taken from the file names and still needs
+  independent curation.
+# Override the directory with GWAS_BUILD_REFERENCE_ROOT (e.g. on HPC).
+default_root: ${GWAS_BUILD_REFERENCE_ROOT}
+references:
+  GRCh37:
+    filename: grch37_1kg_dbsnp151.txt.gz
+    name: 1000 Genomes sites with dbSNP 151 identifiers (GRCh37)
+    version: dbSNP151-1kg
+    sha256: 5d51c118a26adb08f255cff278329ba6ffa7d45fe6d90d6c25dc925d20d2d99c
+    size_bytes: 1007653095
+    # Position index rebuilt with gwas-build-agent 81e9224 (counts ID-less rows apart); built in 314 s.
+    # Same valid rows as the earlier index; only the header counts differ.
+    index:
+      filename: grch37_1kg_dbsnp151.r2.gbaidx
+      sha256: 994028af9cc72442d99474c5a458386e1b24dfe0107e08622efb19004d8d52ed
+      size_bytes: 1586531392
+      source_sha256: 5d51c118a26adb08f255cff278329ba6ffa7d45fe6d90d6c25dc925d20d2d99c
+  GRCh38:
+    filename: grch38_1kg_dbsnp151.txt.gz
+    name: 1000 Genomes sites with dbSNP 151 identifiers (GRCh38)
+    version: dbSNP151-1kg
+    sha256: 8c48997ba0074adb1a6135756d4a81c2796788f51eb00eb02eb03bc844927783
+    size_bytes: 867253596
+    # Position index rebuilt with gwas-build-agent 81e9224 (2,556,978 ID-less rows now counted as skipped, not
+    # malformed); built in 258 s. Same 64,432,093 valid rows as the earlier index; only the header counts differ.
+    index:
+      filename: grch38_1kg_dbsnp151.r2.gbaidx
+      sha256: d968b5ef6e8468557836ac33845aa3ea0644aa5ba3b2fa8f246c660474ecb037
+      size_bytes: 1288642560
+      source_sha256: 8c48997ba0074adb1a6135756d4a81c2796788f51eb00eb02eb03bc844927783

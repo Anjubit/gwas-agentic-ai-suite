@@ -1,0 +1,12 @@
+schema_version: build_real_case.v1
+case_id: x37_raw
+input_path: ../../../benchmarks/truth_sets/build_real/study_x37_raw_chr1_10000.tsv
+metadata_path: null
+mapping_path: mapping.yaml
+manual_decisions:
+  variant_identifier: variant_id retained as author coordinate/allele identifier; it is not an rsID
+  chromosome: chromosome
+  position: base_pair_location
+  effect_allele: effect_allele
+  other_allele: other_allele
+  sample_size: first 10000 valid unique chr1 author rows in source order

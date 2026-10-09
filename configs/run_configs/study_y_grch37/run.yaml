@@ -1,0 +1,11 @@
+schema_version: run_config.v1
+run_id: study_y_grch37
+summary_path: ../../../benchmarks/truth_sets/build_real/study_y_author_chr1_10000.tsv
+mapping_path: mapping.yaml
+study_config_path: study.yaml
+qc_profile_path: ${GWAS_HARMONISER_ROOT}/configs/default_qc_profile.yaml
+reference_bundle_path: ${GWAS_HARMONISER_ROOT}/reference_bundles/reference-bundle.anju.yaml
+gate_policy:
+  policy_id: dl-001-high-only
+  proceed_confidences: [HIGH]
+palindrome_eaf_rule: false

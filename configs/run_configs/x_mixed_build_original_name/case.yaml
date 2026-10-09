@@ -1,0 +1,11 @@
+schema_version: build_real_case.v1
+case_id: x_mixed_build_original_name
+input_path: ../../../benchmarks/truth_sets/build_real/study_x_mixed_build_50_50.tsv
+metadata_path: null
+mapping_path: mapping.yaml
+manual_decisions:
+  variant_identifier: Catalog-backfilled rsid where available
+  coordinate_mix: byte-identical to x_mixed_build (same 5000 GRCh38 + 5000 GRCh37 rows)
+  invariant: every non-coordinate field and all 10000 source rows are preserved
+  expected_policy: AMBIGUOUS or blocking human review
+  filename_control: original Step 2 file name; "build_50" must not be read as a build (build agent 81e9224)

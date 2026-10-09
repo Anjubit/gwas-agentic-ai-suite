@@ -1,0 +1,10 @@
+snp_id: rsid
+chr: chromosome
+pos: base_pair_location
+effect_allele: effect_allele
+other_allele: other_allele
+effect_allele_frequency: effect_allele_frequency
+beta: beta
+se: standard_error
+pvalue: p_value
+pvalue_scale: raw

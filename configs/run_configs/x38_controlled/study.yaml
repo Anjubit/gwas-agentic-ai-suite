@@ -1,0 +1,16 @@
+# Study configuration for the harmoniser (Howard-style study.yaml). Every value cites its source.
+# genome_build does not feed build-resolver evidence: RESOLVE_BUILD sends only the summary statistics and an optional
+# build_metadata input (src/gwas_agentic_ai/supervisor/executor.py:370-379), and the resolver adapter refuses
+# tool-discovered metadata (src/gwas_agentic_ai/tools/build_resolver/adapter.py:308-314). This file is read only by
+# the harmoniser, after the build gate (which passes --approved-input-build GRCh37); its genome_build is written
+# into the H1/H2 genome_build column (gwas-harmonization-main src/gwas_pipeline/harmonize.py:231,364).
+
+# GWAS Catalog REST v2 /studies/GCST90270927: disease_trait "Gastric ulcer".
+phenotype_name: GCST90270927 Gastric ulcer
+# Catalog author-file meta.yaml (GCST90270927.tsv.gz-meta.yaml): samples[0].case_control_study: true.
+study_type: case_control
+# Catalog harmonised-file metadata declares genome_assembly GRCh38 (harmonised/GCST90270927.h.tsv.gz-meta.yaml; benchmarks/truth_sets/build_real/manifest.yaml x38_controlled truth_source).
+genome_build: GRCh38
+study_accession: GCST90270927
+# Sample size: the extract has no per-variant N column (see mapping.yaml), so no n_cases/n_controls/n_study is
+# declared and N/Neff stay NA. Study-level counts (Catalog v2: 20,972 cases, 240,675 controls) are deliberately not applied.

@@ -1,0 +1,14 @@
+schema_version: build_real_case.v1
+case_id: study_y_grch37
+input_path: ../../../benchmarks/truth_sets/build_real/study_y_author_chr1_10000.tsv
+metadata_path: null
+mapping_path: mapping.yaml
+manual_decisions:
+  variant_identifier: MarkerName is the author-described SNP rs number
+  chromosome: CHR
+  position: POS
+  effect_allele: A1, explicitly defined as effect allele by the author README
+  other_allele: A2, explicitly defined as other allele by the author README
+  effect_allele_frequency: EAF is A1 frequency in CEU/GBR/TSI 1000 Genomes samples
+  sample_size: first 10000 valid unique chr1 author rows in source order
+  truth_provenance: Catalog-declared Build37 formatted companion; author README does not state build

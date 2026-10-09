@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Scientific data, references, results and model weights
+data/
+references/
+reference_genomes/
+results/
+runs/
+# Hub run store (DL: results/README.md): large outputs ignored, index + small provenance committed.
+!/results/
+/results/*/outputs/
+/results/*/.finalized
+# Local validation and demo collections: nested run stores whose outputs embed absolute local paths.
+# They are summarised (paths redacted) in docs/validation/; never commit them.
+/results/howard_validation_*/
+/results/live_llm_*/
+/results/postgwas_positional_*/
+/results/supervisor_demo/
+/results/synthetic_validation*/
+/results/benchmark/
+artifacts/
+/models/
+*.fa
+*.fasta
+*.fna
+*.vcf
+*.vcf.gz
+*.bcf
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+*.parquet
+*.safetensors
+*.gguf
+
+# Workflow and HPC runtime state
+.nextflow/
+.nextflow.log*
+work/
+.snakemake/
+*.o[0-9]*
+*.e[0-9]*
+*.pbs.log
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# R session files
+.Rhistory
