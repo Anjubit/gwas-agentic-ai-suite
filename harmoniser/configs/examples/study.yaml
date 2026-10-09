@@ -1,0 +1,8 @@
+phenotype_name: ExampleTrait
+study_type: continuous
+genome_build: GRCh38
+ancestry_label: EUR
+n_study: 100000
+notes:
+  - Example study metadata for Phase 2 scaffold validation.
+

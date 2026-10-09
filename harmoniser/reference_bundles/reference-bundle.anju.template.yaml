@@ -1,0 +1,73 @@
+bundle_name: "gwas-harmonization-active-shared"
+bundle_version: "v0.1-active-validation"
+bundle_root: "${GWAS_HARMONISATION_REFERENCE_ROOT}"
+maintainer: "santiagod"
+notes:
+  - "Portable template for the active locally validated reference subset."
+  - "Copy this file and replace ${GWAS_HARMONISATION_REFERENCE_ROOT} with the shared Drive, shared filesystem, or HPC path."
+  - "This template captures the active validation path. The broader design bundle may include additional GRCh38 reference and AF assets."
+
+grch37:
+  fasta:
+    path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch37/fasta/human_g1k_v37.fasta"
+    index_path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch37/fasta/human_g1k_v37.fasta.fai"
+    source: "human_g1k_v37 local candidate"
+    build: "GRCh37"
+    version: "MANUAL_PIN_RECOMMENDED"
+    sha256: "2f9cd9e853a9284c53884e6a551b1c7284795dd053f255d630aeeb114d1fa81f"
+    index_sha256: "04aa12dcb4e7131d9c7361082bfd02f8415ee11e956bf358a339f0d3c54180ab"
+    chromosome_style: "numeric contigs"
+  dbsnp:
+    path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch37/dbsnp/GCF_000001405.25.gz"
+    index_path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch37/dbsnp/GCF_000001405.25.gz.tbi"
+    source: "dbSNP"
+    build: "GRCh37"
+    version: "build 157; reference GRCh37.p13"
+    sha256: "13c9973947067c9ffbade53c0c53975614ce4f187e9dc4214ee3852b33dc4d3a"
+    index_sha256: "2644c728dd687880e1b2906e54c4e96eda7d9a0ca8f179d8ee1d02da3f404fee"
+    chromosome_style: "RefSeq accession contigs"
+  af:
+    path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch37/af/ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz"
+    index_path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch37/af/ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz.tbi"
+    source: "1000 Genomes Phase 3 sites VCF"
+    build: "GRCh37"
+    version: "20130502"
+    chromosome_style: "numeric contigs"
+
+grch38:
+  fasta:
+    path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch38/fasta/GRCh38_full_analysis_set_plus_decoy_hla.fa"
+    index_path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch38/fasta/GRCh38_full_analysis_set_plus_decoy_hla.fa.fai"
+    source: "GRCh38_full_analysis_set_plus_decoy_hla local candidate"
+    build: "GRCh38"
+    version: "MANUAL_PIN_RECOMMENDED"
+    chromosome_style: "chr-prefixed contigs"
+  dbsnp:
+    path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch38/dbsnp/GCF_000001405.40.gz"
+    index_path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch38/dbsnp/GCF_000001405.40.gz.tbi"
+    source: "dbSNP"
+    build: "GRCh38"
+    version: "build 157; reference GRCh38.p14"
+    chromosome_style: "RefSeq accession contigs"
+  af:
+    path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch38/af/1kGP_high_coverage_Illumina.chr*.filtered.SNV_INDEL_SV_phased_panel.vcf.gz"
+    index_path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/grch38/af/1kGP_high_coverage_Illumina.chr*.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi"
+    source: "1000 Genomes high-coverage chromosome-split panel"
+    build: "GRCh38"
+    version: "MANUAL_PIN_RECOMMENDED"
+    chromosome_style: "chr-prefixed contigs"
+
+chains:
+  grch37_to_grch38:
+    path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/chains/hg19ToHg38.over.chain.gz"
+    source: "Bundled with gwaslab 4.1.6"
+    build: "GRCh37_to_GRCh38"
+    version: "gwaslab-4.1.6-bundled"
+    sha256: "5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d"
+    chromosome_style: "not_applicable"
+  grch38_to_grch37:
+    path: "${GWAS_HARMONISATION_REFERENCE_ROOT}/chains/hg38ToHg19.over.chain.gz"
+    source: "Bundled with gwaslab 4.1.6"
+    build: "GRCh38_to_GRCh37"
+    version: "gwaslab-4.1.6-bundled"
+    chromosome_style: "not_applicable"

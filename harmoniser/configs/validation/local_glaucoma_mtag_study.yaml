@@ -1,0 +1,9 @@
+phenotype_name: EUR_glaucoma_VCDR_IOP_group_Z_scaleN_update_CLSA_trait_1
+study_type: continuous
+genome_build: unknown
+ancestry_label: EUR
+n_study: 15162
+notes:
+  - Validation config created for the local GWAS file in this workspace.
+  - `genome_build` is unknown because the source file does not declare it.
+  - `n_study` is set to the rounded median of the per-variant `N` column from a 50k-row sample.

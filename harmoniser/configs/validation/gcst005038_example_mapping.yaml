@@ -1,0 +1,10 @@
+snp_id: variant_id
+chr: chromosome
+pos: base_pair_location
+effect_allele: effect_allele
+other_allele: other_allele
+pvalue: p_value
+# Declared, never inferred from the column name: raw | neglog10.
+pvalue_scale: raw
+beta: beta
+effect_allele_frequency: effect_allele_frequency

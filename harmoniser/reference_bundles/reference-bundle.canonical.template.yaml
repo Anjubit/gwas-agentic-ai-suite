@@ -1,0 +1,35 @@
+bundle_name: "gwas-harmonization-canonical-grch37"
+bundle_version: "LOCAL_PIN_REQUIRED"
+bundle_root: "/absolute/path/to/gwas-harmonization-references"
+maintainer: "local-user"
+notes:
+  - "Current canonical GRCh37 -> derived GRCh38 execution profile."
+  - "Large reference binaries stay outside Git."
+grch37:
+  fasta:
+    path: "/absolute/path/to/gwas-harmonization-references/grch37/fasta/human_g1k_v37.fasta"
+    index_path: "/absolute/path/to/gwas-harmonization-references/grch37/fasta/human_g1k_v37.fasta.fai"
+    source: "human_g1k_v37"
+    build: "GRCh37"
+    version: "PIN_ME"
+  dbsnp:
+    path: "/absolute/path/to/gwas-harmonization-references/grch37/dbsnp/GCF_000001405.25.gz"
+    index_path: "/absolute/path/to/gwas-harmonization-references/grch37/dbsnp/GCF_000001405.25.gz.tbi"
+    source: "dbSNP"
+    build: "GRCh37"
+    version: "build 157 / GRCh37.p13"
+  af:
+    path: "/absolute/path/to/gwas-harmonization-references/grch37/af/ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz"
+    index_path: "/absolute/path/to/gwas-harmonization-references/grch37/af/ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz.tbi"
+    source: "1000 Genomes Phase 3"
+    build: "GRCh37"
+    version: "20130502"
+chains:
+  grch37_to_grch38:
+    path: "/absolute/path/to/gwas-harmonization-references/chains/hg19ToHg38.over.chain.gz"
+    source: "UCSC/GWASLab-compatible chain"
+    build: "GRCh37_to_GRCh38"
+  grch38_to_grch37:
+    path: "/absolute/path/to/gwas-harmonization-references/chains/hg38ToHg19.over.chain.gz"
+    source: "UCSC/GWASLab-compatible chain"
+    build: "GRCh38_to_GRCh37"

@@ -1,0 +1,47 @@
+profile_name: default_quick_run
+description: >
+  Conservative default profile for quick GWAS QC runs. Keeps strand-ambiguous
+  SNPs with flags, but fails rows with missing SE in the filtered output.
+
+policies:
+  strand_ambiguous: flag
+  missing_se: fail_filtered_output
+  duplicate_variant_key: drop_filtered_output
+  retain_all_rows_in_harmonized: true
+  # A/T and C/G SNPs keep their original alleles/statistics and are quarantined for review
+  # (palindromic_ambiguous). The optional rule resolves strand from the reference bundle's
+  # grch37.af VCF only when study and reference MAF <= maf_threshold.
+  palindrome_eaf_rule:
+    enabled: false
+    maf_threshold: 0.42
+
+thresholds:
+  pvalue_min_exclusive: 0.0
+  pvalue_max_inclusive: 1.0
+  # DL-002: escalate the run when values contradicting the declared p-value scale
+  # reach both limits; fewer are excluded row by row as invalid_pvalue.
+  pvalue_scale_contradiction_min_fraction: 0.001
+  pvalue_scale_contradiction_min_count: 5
+  # DL-003: requires_review when more than this fraction of input variants is excluded
+  # (all reasons except palindromic quarantine, which is reported separately).
+  max_excluded_fraction: 0.05
+  # DL-005: requires_review when excluded SNV reference mismatches (I/D-coded indels not
+  # counted) exceed this fraction of input rows: possible build or strand problem.
+  max_snv_reference_mismatch_fraction: 0.01
+  effect_allele_frequency_min: 0.0
+  effect_allele_frequency_max: 1.0
+  info_min: null
+  min_n_snp: null
+
+required_fields:
+  - snp_id
+  - chr
+  - pos
+  - effect_allele
+  - other_allele
+  - pvalue
+
+required_effect_representation:
+  - beta
+  - odds_ratio
+

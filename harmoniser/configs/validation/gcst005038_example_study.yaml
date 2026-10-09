@@ -1,0 +1,9 @@
+phenotype_name: EFO_0003785
+study_type: continuous
+genome_build: unknown
+ancestry_label: unknown
+n_study: 1000
+notes:
+  - Internet-sourced validation input derived from the official GWAS Catalog Summary Statistics API documentation example for study GCST005038.
+  - The direct shell download attempt did not complete in this environment, so the official documented example response was materialized locally for validation.
+  - This example does not include standard errors, so the default QC policy is expected to exclude rows from the filtered output while retaining them in the harmonized output.
