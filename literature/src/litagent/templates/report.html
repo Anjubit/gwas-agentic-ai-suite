@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title>
+<style>
+:root{
+  --ink:#14202b; --muted:#65727e; --line:#dbe3e8; --soft:#f5f8fa;
+  --navy:#153d5c; --blue:#2d6f9f; --teal:#26786f; --amber:#8a681d;
+  --red:#8a3a37; --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#fff;line-height:1.55}
+.header{border-bottom:1px solid var(--line);padding:34px 40px 26px;background:linear-gradient(180deg,#fbfdfe,#fff)}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--teal);font-weight:750}
+h1{margin:7px 0 8px;font-family:Georgia,"Times New Roman",serif;font-size:38px;font-weight:600;color:var(--navy)}
+.query{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:#334a5c;max-width:900px}
+.meta{margin-top:14px;color:var(--muted);font-size:13px}
+.shell{display:grid;grid-template-columns:240px minmax(0,1fr);max-width:1450px;margin:auto}
+nav{position:sticky;top:0;align-self:start;height:100vh;border-right:1px solid var(--line);padding:28px 22px;background:#fbfcfd}
+nav .nav-title{font-weight:760;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:10px}
+nav a{display:block;padding:9px 10px;border-radius:7px;text-decoration:none;color:#344654;font-size:14px}
+nav a:hover{background:#eef4f7;color:var(--navy)}
+main{padding:38px 48px 80px;max-width:1160px}
+section{margin:0 0 46px}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:28px;color:var(--navy);margin:0 0 14px;border-bottom:1px solid var(--line);padding-bottom:9px}
+.lead{max-width:900px;color:#405160}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.metric{border:1px solid var(--line);border-radius:10px;padding:18px;background:#fff}
+.metric .n{font-size:29px;font-weight:720;color:var(--navy)}
+.metric .lab{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.note{border-left:4px solid var(--teal);background:#f2f8f7;padding:14px 16px;border-radius:0 8px 8px 0;color:#35524f}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f6f8fa;color:#445662;font-weight:720}
+tr:last-child td{border-bottom:0}
+.badge{display:inline-block;border-radius:999px;padding:3px 8px;font-size:11px;font-weight:720;white-space:nowrap}
+.b-peer{background:#e8f4f2;color:#195f58}
+.b-pre{background:#fff3d8;color:#765614}
+.b-full{background:#e8f1f8;color:#245d86}
+.b-abs{background:#f0f1f2;color:#5a6268}
+.b-pay{background:#f8e8e7;color:#7d3532}
+.article{border:1px solid var(--line);border-radius:11px;margin:13px 0;background:#fff;overflow:hidden}
+.article summary{cursor:pointer;padding:18px 20px;list-style:none}
+.article summary::-webkit-details-marker{display:none}
+.article summary:hover{background:#fafcfd}
+.article-title{font-family:Georgia,"Times New Roman",serif;font-size:19px;color:#163b57;font-weight:600}
+.article-line{margin-top:5px;color:var(--muted);font-size:13px}
+.article-body{border-top:1px solid var(--line);padding:18px 20px 22px;background:#fcfdfd}
+.ids{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.ids a,.ids span{font-size:12px;text-decoration:none;border:1px solid var(--line);padding:5px 8px;border-radius:6px;color:#285a7a;background:#fff}
+.abstract{max-width:900px;color:#344854}
+.score{font-variant-numeric:tabular-nums}
+pre{white-space:pre-wrap;background:#f6f8fa;border:1px solid var(--line);border-radius:9px;padding:14px;font-size:12px}
+.footer{color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:850px){.shell{display:block}nav{position:relative;height:auto;border-right:0;border-bottom:1px solid var(--line)}main{padding:28px 20px}.header{padding:28px 20px}.metrics{grid-template-columns:repeat(2,1fr)}}
+@media print{nav{display:none}.shell{display:block}main{max-width:none;padding:20px}.article{break-inside:avoid}.header{padding:20px}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="eyebrow">Literature Evidence Agent · Scientific Report</div>
+  <h1>{{ title }}</h1>
+  <div class="query">{{ query.get("query","(query not recorded)") }}</div>
+  <div class="meta">Generated {{ generated }} · Sources requested: {{ manifest.get("sources_requested",[])|join(", ") }}</div>
+</header>
+
+<div class="shell">
+<nav>
+  <div class="nav-title">Index</div>
+  <a href="#summary">01 · Summary</a>
+  {% if answer %}<a href="#synthesis">02 · Model synthesis</a>{% endif %}
+  <a href="#overview">02 · Evidence overview</a>
+  <a href="#articles">03 · Research articles</a>
+  <a href="#access">04 · Access & provenance</a>
+  <a href="#methods">05 · Methods</a>
+  <a href="#manifest">06 · Run manifest</a>
+</nav>
+
+<main>
+<section id="summary">
+  <h2>01 · Summary</h2>
+  <p class="lead">This report separates scholarly discovery from content access. Peer-reviewed literature and preprints are shown distinctly, while full-text, open-access-link, abstract-only, and restricted states remain explicit.</p>
+  <div class="metrics">
+    <div class="metric"><div class="n">{{ metrics.total }}</div><div class="lab">Unique records</div></div>
+    <div class="metric"><div class="n">{{ metrics.peer_reviewed }}</div><div class="lab">Non-preprint records</div></div>
+    <div class="metric"><div class="n">{{ metrics.preprints }}</div><div class="lab">Preprints</div></div>
+    <div class="metric"><div class="n">{{ metrics.fulltext_or_oa }}</div><div class="lab">OA / preprint access</div></div>
+  </div>
+  <div class="note"><strong>Access policy:</strong> the system does not bypass paywalls. It searches legal open-access locations and records when only metadata or an abstract is available.</div>
+</section>
+
+{% if answer %}
+<section id="synthesis">
+  <h2>Model synthesis</h2>
+  <div class="note"><strong>{{ answer.get("provider","") }} · {{ answer.get("model","") }}</strong><br>LLM latency: {{ "%.2f"|format(answer.get("latency_s",0)) }} s{% if answer.get("tokens_per_s") %} · {{ "%.1f"|format(answer.get("tokens_per_s")) }} tokens/s{% endif %}</div>
+  <pre style="font-size:14px;white-space:pre-wrap">{{ answer.get("text","") }}</pre>
+  <p style="font-size:12px;color:var(--muted)">Identifier validation: {{ run_metrics.get("citation_validation",{}) | tojson }}</p>
+</section>
+{% endif %}
+
+<section id="overview">
+  <h2>02 · Evidence overview</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Year</th><th>Article</th><th>Type</th><th>Access</th><th>Evidence triage</th></tr></thead>
+    <tbody>
+    {% for row in scored %}
+      {% set a=row.article %}
+      <tr>
+        <td>{{ a.year or "—" }}</td>
+        <td>{{ a.title }}</td>
+        <td>
+          {% if a.is_preprint %}<span class="badge b-pre">Preprint</span>
+          {% else %}<span class="badge b-peer">Scholarly record</span>{% endif %}
+        </td>
+        <td>{{ a.access_status }}</td>
+        <td class="score">{{ row.quality_label }} · {{ row.quality_score }}/100</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p style="font-size:12px;color:var(--muted)">The score is a transparent heuristic for triage, not a validated risk-of-bias assessment.</p>
+</section>
+
+<section id="articles">
+  <h2>03 · Research articles</h2>
+  <p class="lead">Click any record to open its evidence card. This "flip-open" pattern keeps the index compact while preserving full metadata.</p>
+  {% for row in scored %}
+    {% set a=row.article %}
+    <details class="article">
+      <summary>
+        <div class="article-title">{{ a.title }}</div>
+        <div class="article-line">{{ (a.authors[:5]|join(", ")) if a.authors else "Authors unavailable" }}{% if a.authors|length > 5 %} et al.{% endif %} · {{ a.year or "Year unavailable" }} · {{ a.journal or a.source }}</div>
+        <div style="margin-top:8px">
+          {% if a.is_preprint %}<span class="badge b-pre">PREPRINT</span>{% else %}<span class="badge b-peer">SCHOLARLY</span>{% endif %}
+          {% if a.access_status in ["FULL_TEXT_OA","OA_LINK_AVAILABLE","PREPRINT_AVAILABLE"] %}<span class="badge b-full">{{ a.access_status }}</span>
+          {% elif a.access_status=="ABSTRACT_ONLY" %}<span class="badge b-abs">ABSTRACT ONLY</span>
+          {% else %}<span class="badge b-pay">{{ a.access_status }}</span>{% endif %}
+        </div>
+      </summary>
+      <div class="article-body">
+        <div class="ids">
+          {% if a.doi %}<a href="https://doi.org/{{ a.doi }}" target="_blank" rel="noreferrer">DOI {{ a.doi }}</a>{% endif %}
+          {% if a.pmid %}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ a.pmid }}/" target="_blank" rel="noreferrer">PMID {{ a.pmid }}</a>{% endif %}
+          {% if a.pmcid %}<a href="https://europepmc.org/articles/{{ a.pmcid }}" target="_blank" rel="noreferrer">{{ a.pmcid }}</a>{% endif %}
+          {% if a.arxiv_id %}<a href="https://arxiv.org/abs/{{ a.arxiv_id }}" target="_blank" rel="noreferrer">arXiv {{ a.arxiv_id }}</a>{% endif %}
+          {% if a.oa_url %}<a href="{{ a.oa_url }}" target="_blank" rel="noreferrer">Open-access copy</a>{% endif %}
+          {% if a.pdf_url %}<a href="{{ a.pdf_url }}" target="_blank" rel="noreferrer">PDF / full text</a>{% endif %}
+        </div>
+        <p><strong>Evidence triage:</strong> {{ row.quality_label }} ({{ row.quality_score }}/100)</p>
+        <p><strong>Source provenance:</strong> {{ a.source }} · source ID {{ a.source_id }}</p>
+        <p class="abstract">{{ a.abstract or "No abstract was retrieved for this record." }}</p>
+        {% if a.retrieval_notes %}<p style="font-size:12px;color:var(--muted)">{{ a.retrieval_notes|join(" · ") }}</p>{% endif %}
+      </div>
+    </details>
+  {% else %}
+    <p>No article records are present.</p>
+  {% endfor %}
+</section>
+
+<section id="access">
+  <h2>04 · Access & provenance</h2>
+  <p class="lead">A discovered paper is not automatically considered readable full text. The report preserves that distinction so downstream synthesis can state exactly what level of evidence was available.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Status</th><th>Interpretation</th></tr></thead>
+    <tbody>
+      <tr><td>FULL_TEXT_OA</td><td>Open-access full text available from a supported repository.</td></tr>
+      <tr><td>OA_LINK_AVAILABLE</td><td>An open-access location was resolved; the package did not necessarily download the file.</td></tr>
+      <tr><td>ABSTRACT_ONLY</td><td>Only metadata/abstract evidence was retrieved.</td></tr>
+      <tr><td>PAYWALLED_OR_RESTRICTED</td><td>No legal OA location was resolved.</td></tr>
+      <tr><td>PREPRINT_AVAILABLE</td><td>A preprint is available and must not be treated as peer-reviewed evidence.</td></tr>
+      <tr><td>UNKNOWN_ACCESS</td><td>The access state could not be established.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="methods">
+  <h2>05 · Methods</h2>
+  <p class="lead">The retrieval layer uses deterministic APIs. PubMed and Europe PMC serve biomedical discovery; arXiv is conditionally enabled for AI/LLM/agent queries; DOI and open-access resolution use scholarly metadata services. Duplicate records are merged by stable identifiers first and near-identical titles second.</p>
+  <p><strong>arXiv policy:</strong> Automatically included for AI/LLM/agent questions in <code>auto</code> mode. Every arXiv record is labelled as a preprint unless separate peer-reviewed metadata is later resolved.</p>
+  <p><strong>Paywall policy:</strong> No circumvention. The agent may preserve DOI and publisher metadata, but cannot represent inaccessible full text as if it had been read.</p>
+</section>
+
+<section id="manifest">
+  <h2>06 · Run manifest</h2>
+  <pre>{{ manifest | tojson(indent=2) }}</pre>
+</section>
+
+<div class="footer">Literature Evidence Agent · research software prototype · generated report</div>
+</main>
+</div>
+</body>
+</html>
