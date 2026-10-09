@@ -27,4 +27,4 @@ markers = [
 packages = ["src/gwas_agentic_ai"]
 
 [tool.uv.sources]
-gwas-build-agent = { path = "../gwas-build-agent-ready", editable = true }
+gwas-build-agent = { path = "../build-resolver", editable = true }

@@ -1,23 +1,23 @@
 schema_version: tool_pins.v1
 # Tool repositories frozen for the thesis release. The v1.0-thesis commits add only
 # reproducibility documentation/locks to the previously validated scientific commits.
-# Paths are relative to this repository. Adapters record whether the checkout they ran
+# Paths are relative to this directory (hub/ inside gwas-agentic-ai-suite). Adapters record whether the checkout they ran
 # matches its pin (diagnostics.adapter.tool_pin / manifest warning tool_pin=...).
 tools:
   gwas-build-agent:
-    repository: ../gwas-build-agent-ready
+    repository: ../build-resolver
     tag: v1.0-thesis
     commit: 53e08ac80bb5719e570727916e87ffa358c70a49
     package_version: 1.3.0
   gwas-harmonization-main:
-    repository: ../gwas-harmonization-main
+    repository: ../harmoniser
     tag: v1.0-thesis
     commit: b6c84756aaae6d37afadaa6819a14b081881eb1a
   gwas-postgwas:
-    repository: ../gwas-postgwas
+    repository: ../postgwas
     tag: v1.0-thesis
     commit: 5db7bb34e8118f9db7601ec8d4e131e0294ffa0c
   literature-evidence-agent-ollama:
-    repository: ../literature-evidence-agent-ollama
+    repository: ../literature
     tag: v1.0-thesis
     commit: 68f0cc2856e08075306238d07b2dc0f1bc6b7731
