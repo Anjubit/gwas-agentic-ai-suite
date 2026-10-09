@@ -1,0 +1,12 @@
+snp_id: SNP
+chr: CHR
+pos: BP
+effect_allele: A1
+other_allele: A2
+pvalue: mtag_pval
+# Declared, never inferred from the column name: raw | neglog10.
+pvalue_scale: raw
+beta: mtag_beta
+se: mtag_se
+effect_allele_frequency: FRQ
+n_snp: N

@@ -1,0 +1,12 @@
+#!/bin/bash
+#PBS -j n
+set -euo pipefail
+
+if [[ -z "${JOB_SPEC:-}" ]]; then
+  echo "JOB_SPEC is required" >&2
+  exit 2
+fi
+
+cd "${REPO_ROOT:?REPO_ROOT is required}"
+export PYTHONPATH="${REPO_ROOT}/src${PYTHONPATH:+:${PYTHONPATH}}"
+python scripts/run_harmonization_job.py "$JOB_SPEC"

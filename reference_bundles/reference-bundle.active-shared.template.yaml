@@ -1,0 +1,68 @@
+bundle_name: "gwas-harmonization-active-shared"
+bundle_version: "v0.1-active-validation"
+bundle_root: "/path/to/gwas-harmonization-references"
+maintainer: "santiagod"
+notes:
+  - "Portable template for the active locally validated reference subset."
+  - "Copy this file and replace /path/to/gwas-harmonization-references with the shared Drive, shared filesystem, or HPC path."
+  - "This template captures the active validation path. The broader design bundle may include additional GRCh38 reference and AF assets."
+
+grch37:
+  fasta:
+    path: "/path/to/gwas-harmonization-references/grch37/fasta/human_g1k_v37.fasta"
+    index_path: "/path/to/gwas-harmonization-references/grch37/fasta/human_g1k_v37.fasta.fai"
+    source: "human_g1k_v37 local candidate"
+    build: "GRCh37"
+    version: "MANUAL_PIN_RECOMMENDED"
+    chromosome_style: "numeric contigs"
+  dbsnp:
+    path: "/path/to/gwas-harmonization-references/grch37/dbsnp/GCF_000001405.25.gz"
+    index_path: "/path/to/gwas-harmonization-references/grch37/dbsnp/GCF_000001405.25.gz.tbi"
+    source: "dbSNP"
+    build: "GRCh37"
+    version: "build 157; reference GRCh37.p13"
+    chromosome_style: "RefSeq accession contigs"
+  af:
+    path: "/path/to/gwas-harmonization-references/grch37/af/ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz"
+    index_path: "/path/to/gwas-harmonization-references/grch37/af/ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz.tbi"
+    source: "1000 Genomes Phase 3 sites VCF"
+    build: "GRCh37"
+    version: "20130502"
+    chromosome_style: "numeric contigs"
+
+grch38:
+  fasta:
+    path: "/path/to/gwas-harmonization-references/grch38/fasta/GRCh38_full_analysis_set_plus_decoy_hla.fa"
+    index_path: "/path/to/gwas-harmonization-references/grch38/fasta/GRCh38_full_analysis_set_plus_decoy_hla.fa.fai"
+    source: "GRCh38_full_analysis_set_plus_decoy_hla local candidate"
+    build: "GRCh38"
+    version: "MANUAL_PIN_RECOMMENDED"
+    chromosome_style: "chr-prefixed contigs"
+  dbsnp:
+    path: "/path/to/gwas-harmonization-references/grch38/dbsnp/GCF_000001405.40.gz"
+    index_path: "/path/to/gwas-harmonization-references/grch38/dbsnp/GCF_000001405.40.gz.tbi"
+    source: "dbSNP"
+    build: "GRCh38"
+    version: "build 157; reference GRCh38.p14"
+    chromosome_style: "RefSeq accession contigs"
+  af:
+    path: "/path/to/gwas-harmonization-references/grch38/af/1kGP_high_coverage_Illumina.chr*.filtered.SNV_INDEL_SV_phased_panel.vcf.gz"
+    index_path: "/path/to/gwas-harmonization-references/grch38/af/1kGP_high_coverage_Illumina.chr*.filtered.SNV_INDEL_SV_phased_panel.vcf.gz.tbi"
+    source: "1000 Genomes high-coverage chromosome-split panel"
+    build: "GRCh38"
+    version: "MANUAL_PIN_RECOMMENDED"
+    chromosome_style: "chr-prefixed contigs"
+
+chains:
+  grch37_to_grch38:
+    path: "/path/to/gwas-harmonization-references/chains/hg19ToHg38.over.chain.gz"
+    source: "Bundled with gwaslab 4.1.6"
+    build: "GRCh37_to_GRCh38"
+    version: "gwaslab-4.1.6-bundled"
+    chromosome_style: "not_applicable"
+  grch38_to_grch37:
+    path: "/path/to/gwas-harmonization-references/chains/hg38ToHg19.over.chain.gz"
+    source: "Bundled with gwaslab 4.1.6"
+    build: "GRCh38_to_GRCh37"
+    version: "gwaslab-4.1.6-bundled"
+    chromosome_style: "not_applicable"

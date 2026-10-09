@@ -1,0 +1,42 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Large data and run outputs
+*.tsv.gz
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+*.bcf.csi
+*.fa
+*.fa.fai
+*.fasta
+*.fasta.fai
+*.chain.gz
+gwas-harmonization-runs/
+outputs/
+references/
+reference_bundles/reference-bundle.local.yaml
+
+# Keep tiny hand-authored examples despite data-like suffixes.
+!examples/*.tsv
+!configs/**/*.yaml
+!reference_bundles/*.yaml
+reference_bundles/reference-bundle.local.yaml
+
+# Nextflow runtime files
+.nextflow/
+.nextflow.log*
+work/
+
+# Generated analysis results
+results/
+.Rhistory

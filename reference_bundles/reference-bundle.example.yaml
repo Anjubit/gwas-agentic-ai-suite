@@ -1,0 +1,67 @@
+bundle_name: "gwas-harmonization-local"
+bundle_version: "UNPINNED"
+bundle_root: "/absolute/path/to/reference-bundle"
+maintainer: "santiagod"
+notes:
+  - "Replace placeholder paths before the first readiness run."
+  - "Pin exact source and release values before T1 validation."
+
+grch37:
+  fasta:
+    path: "/absolute/path/to/reference-bundle/grch37/fasta/genome.fa"
+    index_path: "/absolute/path/to/reference-bundle/grch37/fasta/genome.fa.fai"
+    source: "<pin-source>"
+    build: "GRCh37"
+    version: "<pin-release>"
+    chromosome_style: "<pin-style>"
+  dbsnp:
+    path: "/absolute/path/to/reference-bundle/grch37/dbsnp/dbsnp.vcf.gz"
+    index_path: "/absolute/path/to/reference-bundle/grch37/dbsnp/dbsnp.vcf.gz.tbi"
+    source: "<pin-source>"
+    build: "GRCh37"
+    version: "<pin-release>"
+    chromosome_style: "<pin-style>"
+  af:
+    path: "/absolute/path/to/reference-bundle/grch37/af/af_reference.vcf.gz"
+    index_path: "/absolute/path/to/reference-bundle/grch37/af/af_reference.vcf.gz.tbi"
+    source: "<pin-source>"
+    build: "GRCh37"
+    version: "<pin-release>"
+    chromosome_style: "<pin-style>"
+
+grch38:
+  fasta:
+    path: "/absolute/path/to/reference-bundle/grch38/fasta/genome.fa"
+    index_path: "/absolute/path/to/reference-bundle/grch38/fasta/genome.fa.fai"
+    source: "<pin-source>"
+    build: "GRCh38"
+    version: "<pin-release>"
+    chromosome_style: "<pin-style>"
+  dbsnp:
+    path: "/absolute/path/to/reference-bundle/grch38/dbsnp/dbsnp.vcf.gz"
+    index_path: "/absolute/path/to/reference-bundle/grch38/dbsnp/dbsnp.vcf.gz.tbi"
+    source: "<pin-source>"
+    build: "GRCh38"
+    version: "<pin-release>"
+    chromosome_style: "<pin-style>"
+  af:
+    path: "/absolute/path/to/reference-bundle/grch38/af/af_reference.vcf.gz"
+    index_path: "/absolute/path/to/reference-bundle/grch38/af/af_reference.vcf.gz.tbi"
+    source: "<pin-source>"
+    build: "GRCh38"
+    version: "<pin-release>"
+    chromosome_style: "<pin-style>"
+
+chains:
+  grch37_to_grch38:
+    path: "/absolute/path/to/reference-bundle/chains/GRCh37_to_GRCh38.chain.gz"
+    source: "<pin-source>"
+    build: "GRCh37_to_GRCh38"
+    version: "<pin-release>"
+    chromosome_style: "<pin-style>"
+  grch38_to_grch37:
+    path: "/absolute/path/to/reference-bundle/chains/GRCh38_to_GRCh37.chain.gz"
+    source: "<pin-source>"
+    build: "GRCh38_to_GRCh37"
+    version: "<pin-release>"
+    chromosome_style: "<pin-style>"
