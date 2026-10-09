@@ -1,0 +1,7 @@
+cff-version: 1.3.0
+title: GWAS Build Agent
+message: "If you use this software, cite the repository release and the underlying GWAS standards/reference resources used in your analysis."
+type: software
+version: 1.3.0
+date-released: 2026-08-28
+license: MIT
