@@ -1,0 +1,41 @@
+# Generated outputs and local data are never committed
+results/
+**/results/
+outputs/
+**/outputs/
+data/
+**/data/
+runs/
+
+# Environments, secrets and build artefacts
+.venv/
+**/.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.egg-info/
+*.zip
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.uv-cache/
+.DS_Store
+
+# Machine-specific reference bundle rendered by setup_env.sh from the committed template
+harmoniser/reference_bundles/reference-bundle.anju.yaml
+
+# Large genomic files
+*.bed
+*.bim
+*.fam
+*.vcf
+*.vcf.gz
+*.bgen
+*.pgen
+*.gbaidx
+*.fa
+*.fasta
+*.fai
