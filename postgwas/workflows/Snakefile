@@ -1,0 +1,21 @@
+configfile: "../configs/example.yaml"
+
+rule all:
+    input:
+        "results/example/result.json",
+        "results/example/run_manifest.json",
+        "results/example/report.md"
+
+rule postgwas:
+    input:
+        sumstats=config["input"]
+    output:
+        result="results/example/result.json",
+        manifest="results/example/run_manifest.json",
+        report="results/example/report.md"
+    params:
+        configuration="../configs/example.yaml",
+        output="results/example"
+    shell:
+        "gwas-postgwas run {input.sumstats} --config {params.configuration} --output {params.output}"
+
