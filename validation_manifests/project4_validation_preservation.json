@@ -1,0 +1,107 @@
+{
+  "manifest_schema": "project4-validation-preservation-v1",
+  "dataset_identity": "Project 4 historical GRCh36 post-GWAS validation run",
+  "preservation_scope": "Byte-identity inventory for the pre-Phase-2C repository baseline",
+  "scientific_validation_statement": "SHA256 values establish byte identity only and are not independent biological validation. This historical GRCh36 run does not validate a GRCh37 or GRCh38 canonical integration.",
+  "artifacts": [
+    {
+      "path": "results/project4_validation/project4_grch36_package_input.tsv",
+      "filename": "project4_grch36_package_input.tsv",
+      "size_bytes": 42839862,
+      "sha256": "b33d96a0f7351c5dd6d42cf1954c8d5101b5680d4051c7abee4d0c0d230198b5",
+      "modified_at": "2026-09-24T14:00:28+10:00",
+      "git_tracking": "EXTERNAL",
+      "preservation_status": "EXTERNAL_NOT_GIT_TRACKED",
+      "role": "Historical Project 4 GRCh36 package input before the DNA-only filtering step",
+      "exists_at_baseline": true
+    },
+    {
+      "path": "results/project4_validation/project4_grch36_package_input_dna_only.tsv",
+      "filename": "project4_grch36_package_input_dna_only.tsv",
+      "size_bytes": 43927127,
+      "sha256": "1bbcd8bb792403f1c87e9ab3b80a569a424835485ab15edd9f90383e71b72c31",
+      "modified_at": "2026-09-24T14:07:31+10:00",
+      "git_tracking": "EXTERNAL",
+      "preservation_status": "EXTERNAL_NOT_GIT_TRACKED",
+      "role": "Historical GRCh36 DNA-only summary-statistics input supplied to PLINK clumping",
+      "exists_at_baseline": true
+    },
+    {
+      "path": "results/project4_validation/clumping_real_01/plink_clump_input.tsv",
+      "filename": "plink_clump_input.tsv",
+      "size_bytes": 31488030,
+      "sha256": "d57328af587dbe0e772dc10375f02a406afe464fc7e5798b46a4d13e78ea21c6",
+      "modified_at": "2026-09-24T14:08:56+10:00",
+      "git_tracking": "EXTERNAL",
+      "preservation_status": "EXTERNAL_NOT_GIT_TRACKED",
+      "role": "Historical PLINK 1.9 clumping input generated from the GRCh36 DNA-only summary statistics",
+      "exists_at_baseline": true
+    },
+    {
+      "path": "results/project4_validation/clumping_real_01/clump_manifest.json",
+      "filename": "clump_manifest.json",
+      "size_bytes": 3114,
+      "sha256": "eb8d9f1d7b33d8de59d84ba6d077b370568f5674a736078a9cf09c373fcc9cb3",
+      "modified_at": "2026-09-24T14:08:57+10:00",
+      "git_tracking": "TRACKED",
+      "preservation_status": "TRACKED_SCIENTIFIC_EVIDENCE",
+      "role": "Historical run manifest recording PLINK command, thresholds, inputs, reference-panel identity, versions, and output checksums",
+      "exists_at_baseline": true
+    },
+    {
+      "path": "results/project4_validation/clumping_real_01/plink_clump.clumped",
+      "filename": "plink_clump.clumped",
+      "size_bytes": 4849,
+      "sha256": "1a887921b453bcd529ef55f5cef339ab834f9f3d9f67834f51e53fb0a9564d2a",
+      "modified_at": "2026-09-24T14:08:57+10:00",
+      "git_tracking": "TRACKED",
+      "preservation_status": "TRACKED_SCIENTIFIC_EVIDENCE",
+      "role": "Raw historical PLINK 1.9 clumping output",
+      "exists_at_baseline": true
+    },
+    {
+      "path": "results/project4_validation/clumping_real_01/loci.tsv",
+      "filename": "loci.tsv",
+      "size_bytes": 9941,
+      "sha256": "f43b08a32f803bc3809caf8a9aac19f43d34c24a91dfac796a0f7b63148e02ca",
+      "modified_at": "2026-09-24T14:08:57+10:00",
+      "git_tracking": "TRACKED",
+      "preservation_status": "TRACKED_SCIENTIFIC_EVIDENCE",
+      "role": "Parsed historical locus table derived from PLINK clumps",
+      "exists_at_baseline": true
+    },
+    {
+      "path": "results/project4_validation/clumping_real_01/plink_clump.log",
+      "filename": "plink_clump.log",
+      "size_bytes": 1394,
+      "sha256": "cca9f7efe1b2bbdf0834c78d38e82c6d928aebcb90e3d2e8f814efc6515519e6",
+      "modified_at": "2026-09-24T14:08:57+10:00",
+      "git_tracking": "TRACKED",
+      "preservation_status": "TRACKED_SCIENTIFIC_EVIDENCE",
+      "role": "PLINK execution log containing version, arguments, sample/variant counts, warnings, and completion state",
+      "exists_at_baseline": true
+    },
+    {
+      "path": "results/project4_validation/clumping_real_01/plink_clump.hh",
+      "filename": "plink_clump.hh",
+      "size_bytes": 1749,
+      "sha256": "e2a072ae187deaaebbd2cd4d75bae81ac14b92b2ecf7db1d1796c37d5ac5ca38",
+      "modified_at": "2026-09-24T14:08:56+10:00",
+      "git_tracking": "TRACKED",
+      "preservation_status": "TRACKED_SCIENTIFIC_EVIDENCE",
+      "role": "PLINK heterozygous-haploid warning evidence referenced by the execution log",
+      "exists_at_baseline": true
+    },
+    {
+      "path": "results/project4_validation/project4_grch36_removed_indels.tsv",
+      "filename": "project4_grch36_removed_indels.tsv",
+      "size_bytes": 5232,
+      "sha256": "2bd407f1742bfd63a737c70de8dc9f136ca2a77d061359b551cf998b06b6581c",
+      "modified_at": "2026-09-24T14:07:31+10:00",
+      "git_tracking": "TRACKED",
+      "preservation_status": "TRACKED_SCIENTIFIC_EVIDENCE",
+      "role": "Historical record of insertion/deletion variants excluded when creating the DNA-only clumping input",
+      "exists_at_baseline": true
+    }
+  ]
+}

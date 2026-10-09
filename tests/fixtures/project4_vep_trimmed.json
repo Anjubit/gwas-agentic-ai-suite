@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rs1097157",
+    "input": "rs1097157",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "3",
+    "start": 82648162,
+    "end": 82648162,
+    "allele_string": "C/A/G/T",
+    "most_severe_consequence": "intergenic_variant",
+    "transcript_consequences": []
+  },
+  {
+    "id": "rs1558180",
+    "input": "rs1558180",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "7",
+    "start": 76436872,
+    "end": 76436872,
+    "allele_string": "A/G",
+    "most_severe_consequence": "intron_variant",
+    "transcript_consequences": [
+      {
+        "gene_id": "ENSG00000188372",
+        "gene_symbol": "ZP3",
+        "consequence_terms": ["intron_variant"],
+        "impact": "MODIFIER",
+        "canonical": 1
+      }
+    ]
+  }
+]

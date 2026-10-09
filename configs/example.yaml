@@ -1,0 +1,40 @@
+version: 1
+input: /path/to/harmonised_summary_statistics.tsv.gz
+genome_build: GRCh37
+plink_executable: plink
+
+# Optional explicit canonical-to-source mappings. Remove this block when aliases resolve cleanly.
+columns:
+  chromosome: chromosome
+  position: position
+  variant_id: variant_id
+  effect_allele: effect_allele
+  other_allele: other_allele
+  p_value: p_value
+  reference_allele: reference_allele
+  alternate_allele: alternate_allele
+
+reference_panel:
+  path: /path/to/plink/reference_prefix
+  genome_build: GRCh37
+  ancestry: EUR
+  source: 1000 Genomes Phase 3
+  reference_identifier: 1KG-P3-EUR-GRCh37
+
+clumping:
+  p1: 5.0e-8
+  p2: 1.0e-5
+  r2: 0.1
+  kb: 250
+  genome_wide_threshold: 5.0e-8
+  suggestive_threshold: 1.0e-5
+
+annotation:
+  genome_build: GRCh37
+  executable: vep
+  cache_dir: /path/to/vep_cache
+  cache_version: "115"
+  fasta: /path/to/GRCh37.fa
+  gene_reference: /path/to/genes_grch37.tsv
+  gene_reference_build: GRCh37
+  proximity_window: 250000
