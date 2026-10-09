@@ -1,0 +1,9 @@
+# Reporting-only locus merging (locus_merge_policy.v1). Applied after PLINK clumping; the primary clumping output
+# is never changed. Leads whose pairwise r2 in the LD panel exceeds the threshold (at any distance) are merged,
+# transitively (single linkage), into one reported locus. Not adjustable by an agent.
+schema_version: locus_merge_policy.v1
+policy_id: lead-ld-single-linkage
+policy_version: 1.0.0
+r2_threshold: 0.1
+comparison: greater_than
+max_distance_bp: null  # any distance on the same chromosome

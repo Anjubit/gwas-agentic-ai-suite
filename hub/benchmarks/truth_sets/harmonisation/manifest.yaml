@@ -1,0 +1,280 @@
+schema_version: harmonisation_truth_set.v1
+truth_set_id: phase2b-harmonisation-v1
+description: >-
+  Known-answer and contract fixtures for the authoritative GRCh37 harmoniser.
+  Only cases labelled REAL_REFERENCE_BACKED_REGRESSION constitute executed
+  scientific regression evidence.
+fixture_files:
+  grch37_reference_cases.tsv:
+    sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+  or_swap.tsv:
+    sha256: 6423506850c1b44ebcc9a0b18062ad446ca0b89afbff35bb22a571db16a2464a
+  synthetic_contract_cases.tsv:
+    sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+  reference_mismatch.tsv:
+    sha256: 83571fa59f7f9ae63d980cd322fa25b4ca4d0d1673643b41ea4ba0e649730d0c
+reference_requirements: &grch37_references
+  - GRCh37 human_g1k_v37 FASTA and FAI
+  - dbSNP build 157 GRCh37.p13 VCF and TBI
+  - hg19ToHg38 chain for liftover cases
+fixtures:
+  - fixture_id: 01_unchanged_variant
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 5}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: GRCh37 reference aligned
+    expected_output: {EA: T, OA: C, beta: 0.0010961743166666938, EAF: 0.26683}
+    expected_transformation: NO_CHANGE
+    expected_qc_status: pass
+    expected_review_exclusion: INCLUDED
+    expected_provenance: source_row_id and confirmed dbSNP identity
+    scientific_basis: GWASLab check_ref status has aligned reference digit 0
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 02_allele_swap
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 2}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: EA matches GRCh37 reference and must become OA
+    expected_output: {EA: G, OA: T, beta: 0.02201887509429102, EAF: 0.16725899999999994}
+    expected_transformation: ALLELE_SWAP
+    expected_qc_status: pass
+    expected_review_exclusion: INCLUDED
+    expected_provenance: pre/post GWASLab status and source_row_id
+    scientific_basis: GWASLab status category 3 followed by flip_allele_stats
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 03_strand_complement
+    classification: SYNTHETIC_KNOWN_ANSWER_TEST
+    input: {path: fixtures/synthetic_contract_cases.tsv, selector: 03_strand_complement}
+    input_sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+    reference_state: validated status-category-4 locus not yet selected
+    expected_output: {EA: T, OA: G, beta: unchanged, EAF: unchanged}
+    expected_transformation: STRAND_COMPLEMENT
+    expected_qc_status: pending
+    expected_review_exclusion: PENDING_REFERENCE
+    expected_provenance: status category 4 and reference checksum
+    scientific_basis: complement changes allele letters but not effect-allele identity
+    review_status: DESIGNED_PENDING_REFERENCE
+    reference_requirement: *grch37_references
+  - fixture_id: 04_swap_and_complement
+    classification: SYNTHETIC_KNOWN_ANSWER_TEST
+    input: {path: fixtures/synthetic_contract_cases.tsv, selector: 04_swap_complement}
+    input_sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+    reference_state: validated status-category-5 locus not yet selected
+    expected_output: {EA: G, OA: T, beta: sign_flipped, EAF: one_minus_input}
+    expected_transformation: SWAP_AND_COMPLEMENT
+    expected_qc_status: pending
+    expected_review_exclusion: PENDING_REFERENCE
+    expected_provenance: status category 5 and reference checksum
+    scientific_basis: complement plus effect/other identity exchange
+    review_status: DESIGNED_PENDING_REFERENCE
+    reference_requirement: *grch37_references
+  - fixture_id: 05_beta_sign_transformation
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 2}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: allele swap required
+    expected_output: {beta: 0.02201887509429102}
+    expected_transformation: BETA_SIGN_FLIP
+    expected_qc_status: pass
+    expected_review_exclusion: INCLUDED
+    expected_provenance: GWASLab status before and after flip
+    scientific_basis: signed beta follows final effect allele
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 06_odds_ratio_inversion
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/or_swap.tsv, source_row: 1}
+    input_sha256: 6423506850c1b44ebcc9a0b18062ad446ca0b89afbff35bb22a571db16a2464a
+    reference_state: allele swap required
+    expected_output: {OR: 0.8333333333333334, beta: -0.1823215567939546}
+    expected_transformation: ODDS_RATIO_INVERSION
+    expected_qc_status: pass
+    expected_review_exclusion: INCLUDED
+    expected_provenance: OR source plus derived-beta declaration
+    scientific_basis: ratio effect follows final effect allele
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 07_eaf_inversion
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 2}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: allele swap required
+    expected_output: {EAF: 0.16725899999999994}
+    expected_transformation: EAF_INVERSION
+    expected_qc_status: pass
+    expected_review_exclusion: INCLUDED
+    expected_provenance: GWASLab status before and after flip
+    scientific_basis: frequency remains tied to final effect allele
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 08_palindromic_variant
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 4}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: C/G strand ambiguous without validated AF resolution
+    expected_output: {EA: C, OA: G}
+    expected_transformation: NO_CHANGE
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: HUMAN_REVIEW
+    expected_provenance: review_strand_ambiguous
+    scientific_basis: palindromic orientation is not silently inferred
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 09_reference_mismatch
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/reference_mismatch.tsv, source_row: 1}
+    input_sha256: 83571fa59f7f9ae63d980cd322fa25b4ca4d0d1673643b41ea4ba0e649730d0c
+    reference_state: neither allele matches reference
+    expected_output: {action: exclude}
+    expected_transformation: NONE
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: EXCLUDED
+    expected_provenance: reference mismatch status
+    scientific_basis: unsupported reference state must fail closed
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 10_duplicate_variant
+    classification: SYNTHETIC_KNOWN_ANSWER_TEST
+    input: {path: fixtures/synthetic_contract_cases.tsv, selector: 10_duplicate_variant}
+    input_sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+    reference_state: identical canonical variant keys
+    expected_output: {action: retain_harmonized_exclude_filtered}
+    expected_transformation: NO_CHANGE
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: HUMAN_REVIEW
+    expected_provenance: review_duplicate_variant
+    scientific_basis: duplicates are not silently deduplicated
+    review_status: CONTRACT_TEST_EXECUTED
+    reference_requirement: none
+  - fixture_id: 11_multiallelic_variant
+    classification: SYNTHETIC_KNOWN_ANSWER_TEST
+    input: {path: fixtures/synthetic_contract_cases.tsv, selector: 11_multiallelic_variant}
+    input_sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+    reference_state: non-biallelic representation
+    expected_output: {action: retain_harmonized_exclude_filtered}
+    expected_transformation: NONE
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: HUMAN_REVIEW
+    expected_provenance: review_multiallelic_style
+    scientific_basis: no coercion to a biallelic SNP
+    review_status: CONTRACT_TEST_EXECUTED
+    reference_requirement: none
+  - fixture_id: 12_missing_rsid_backfill
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 1}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: dbSNP build 157 GRCh37 coordinate/allele match
+    expected_output: {original_identifier: null, canonical_rsid: rs1000019, backfilled: true}
+    expected_transformation: RSID_RECONCILIATION
+    expected_qc_status: pass
+    expected_review_exclusion: INCLUDED
+    expected_provenance: dbSNP_GRCh37_backfill
+    scientific_basis: approved dbSNP match supplies canonical rsID without erasing source value
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 13_unmapped_rsid
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 4}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: no dbSNP match
+    expected_output: {canonical_rsid: null, dbsnp_status: no_match}
+    expected_transformation: NONE
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: HUMAN_REVIEW
+    expected_provenance: review_no_match
+    scientific_basis: missing dbSNP match is not fabricated
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 14_successful_liftover
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 2}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: GRCh37 1:226580387 through pinned chain
+    expected_output: {build: GRCh38, chromosome: 1, position: 226392686}
+    expected_transformation: LIFTOVER
+    expected_qc_status: pass
+    expected_review_exclusion: DERIVED_ONLY
+    expected_provenance: chain identity and source_row_id
+    scientific_basis: coordinate conversion only; not GRCh38 allele validation
+    review_status: REVIEWED_EXECUTED_LIMITED
+    reference_requirement: *grch37_references
+  - fixture_id: 15_failed_liftover
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_row: 5}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: chain returns no mapping
+    expected_output: {chromosome: null, position: null, status: UNMAPPED_LIFTOVER}
+    expected_transformation: LIFTOVER
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: EXCLUDED
+    expected_provenance: chain identity and source_row_id
+    scientific_basis: failed coordinate conversion is explicit
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 16_row_order_change_join_safety
+    classification: REAL_REFERENCE_BACKED_REGRESSION
+    input: {path: fixtures/grch37_reference_cases.tsv, source_rows: [1, 2, 3, 4, 5]}
+    input_sha256: 1de51776af42fa31946e50c2b18b828246fc206ed784045f9de26351e3efca19
+    reference_state: GWASLab basic_check reorders by coordinate/identifier
+    expected_output: {source_row_ids: preserved, statuses: mapped_by_id}
+    expected_transformation: MIXED
+    expected_qc_status: mixed
+    expected_review_exclusion: MIXED
+    expected_provenance: immutable source_row_id
+    scientific_basis: row position is never a join key
+    review_status: REVIEWED_EXECUTED
+    reference_requirement: *grch37_references
+  - fixture_id: 17_missing_required_allele
+    classification: SYNTHETIC_KNOWN_ANSWER_TEST
+    input: {path: fixtures/synthetic_contract_cases.tsv, selector: 17_missing_required_allele}
+    input_sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+    reference_state: not evaluable
+    expected_output: {action: exclude}
+    expected_transformation: NONE
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: EXCLUDED
+    expected_provenance: invalid_or_missing_alleles
+    scientific_basis: both association alleles are required for harmonisation
+    review_status: DESIGNED_PENDING_ARTIFACT_TEST
+    reference_requirement: none
+  - fixture_id: 18_invalid_position
+    classification: SYNTHETIC_KNOWN_ANSWER_TEST
+    input: {path: fixtures/synthetic_contract_cases.tsv, selector: 18_invalid_position}
+    input_sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+    reference_state: not evaluable
+    expected_output: {action: exclude}
+    expected_transformation: NONE
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: EXCLUDED
+    expected_provenance: invalid_chr_or_pos
+    scientific_basis: one-based position must be positive
+    review_status: DESIGNED_PENDING_ARTIFACT_TEST
+    reference_requirement: none
+  - fixture_id: 19_invalid_p_value
+    classification: SYNTHETIC_KNOWN_ANSWER_TEST
+    input: {path: fixtures/synthetic_contract_cases.tsv, selector: 19_invalid_p_value}
+    input_sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+    reference_state: independent of reference
+    expected_output: {action: exclude}
+    expected_transformation: NONE
+    expected_qc_status: failed_filtered
+    expected_review_exclusion: EXCLUDED
+    expected_provenance: invalid_pvalue
+    scientific_basis: p-value must lie within configured bounds
+    review_status: DESIGNED_PENDING_ARTIFACT_TEST
+    reference_requirement: none
+  - fixture_id: 20_conflicting_beta_or
+    classification: SYNTHETIC_KNOWN_ANSWER_TEST
+    input: {path: fixtures/synthetic_contract_cases.tsv, selector: 20_conflicting_beta_or}
+    input_sha256: 8c0a8590addd8172f4dda3dd98e45dfd4916147a3c0613083ee2b1db7b789022
+    reference_state: independent of reference
+    expected_output: {action: human_review_no_silent_derivation}
+    expected_transformation: NONE
+    expected_qc_status: pending_policy
+    expected_review_exclusion: UNRESOLVED
+    expected_provenance: both source effect fields retained
+    scientific_basis: no validated numerical consistency tolerance has been approved
+    review_status: UNRESOLVED_SCIENTIFIC_DECISION
+    reference_requirement: none

@@ -1,0 +1,49 @@
+schema_version: harmonisation_reference_checksums.v1
+registry_id: phase2b-local-grch37-validation-2026-09-30
+scope: Checksums observed for the local Phase 2B scientific-validation assets
+review_status: CHECKSUMMED_NOT_INDEPENDENTLY_CURATED
+assets:
+  - role: grch37_fasta
+    filename: human_g1k_v37.fasta
+    build: GRCh37
+    sha256: 2f9cd9e853a9284c53884e6a551b1c7284795dd053f255d630aeeb114d1fa81f
+    size_bytes: 3153506519
+  - role: grch37_fasta_index
+    filename: human_g1k_v37.fasta.fai
+    build: GRCh37
+    sha256: 04aa12dcb4e7131d9c7361082bfd02f8415ee11e956bf358a339f0d3c54180ab
+    size_bytes: 2746
+  - role: grch37_dbsnp
+    filename: GCF_000001405.25.gz
+    build: GRCh37.p13
+    source_version: dbSNP build 157
+    sha256: 13c9973947067c9ffbade53c0c53975614ce4f187e9dc4214ee3852b33dc4d3a
+    size_bytes: 28194800139
+  - role: grch37_dbsnp_index
+    filename: GCF_000001405.25.gz.tbi
+    build: GRCh37.p13
+    source_version: dbSNP build 157
+    sha256: 2644c728dd687880e1b2906e54c4e96eda7d9a0ca8f179d8ee1d02da3f404fee
+    size_bytes: 3006049
+  - role: grch37_to_grch38_chain
+    filename: hg19ToHg38.over.chain.gz
+    build: GRCh37_to_GRCh38
+    source_version: gwaslab-4.1.6-bundled-candidate
+    sha256: 5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d
+    size_bytes: 227698
+  - role: grch37_af
+    filename: ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz
+    build: GRCh37
+    source_version: 1000 Genomes Phase 3 sites 20130502 (INFO/AF)
+    purpose: optional palindrome EAF strand rule (default off)
+    sha256: 381d2eceacd38edbd1c3d11774ec066cc3b4fcbf76a046159adef5446443b7f2
+    size_bytes: 1458224240
+  - role: grch37_af_index
+    filename: ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz.tbi
+    build: GRCh37
+    source_version: 1000 Genomes Phase 3 sites 20130502
+    sha256: 6d162169c89fa538111654aaf61854a1dd498865408c01edd956222baeacbbf2
+    size_bytes: 2432246
+limitations:
+  - Checksums establish byte identity, not biological correctness or independent curation.
+  - The GRCh38-derived output has not been checked against a verified GRCh38 FASTA.

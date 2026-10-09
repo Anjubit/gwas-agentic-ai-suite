@@ -1,0 +1,20 @@
+# Post-GWAS run configuration (postgwas_run_config.v1). Passed explicitly to scripts/run_agent.py
+# --postgwas-config; without it no annotation is configured and RUN_POST_GWAS fails closed.
+# Thresholds are fixed here and are not adjustable by an agent.
+schema_version: postgwas_run_config.v1
+config_id: positional-only-grch37
+config_version: 1.0.0
+genome_build: GRCh37
+clumping:
+  p1: 5.0e-8
+  p2: 1.0e-2
+  r2: 0.1
+  kb: 250
+annotation:
+  # Positional gene mapping from each clump lead (gwas-postgwas >= v0.3.1-positional-only); no VEP.
+  mode: positional_only
+  gene_reference_key: gene_intervals_grch37_ensembl87  # configs/postgwas_references.yaml
+  proximity_window: 250000  # gwas-postgwas default, as in the existing adapter configuration
+  vep:
+    status: NOT_RUN
+    reason: GRCh37 VEP cache exceeds local disk

@@ -1,0 +1,153 @@
+schema_version: build_real_truth_set.v1
+truth_set_id: rq1-gwas-catalog-real-build-2026-10-07
+description: >-
+  Real and controlled-derived genome-build cases from two GWAS Catalog studies.
+  Truth labels come from Catalog/author metadata, never resolver output. Derived
+  cases test safe abstention. GRCh36 is omitted because no verified-truth file was found.
+resolver_policy:
+  policy_id: dl-001-high-only
+  proceed_confidences: [HIGH]
+  supported_builds: [GRCh37, GRCh38]
+  options:
+    infer_coordinates: true
+    validate_coordinates: true
+    sample_size: 10000
+    sample_seed: 42
+    min_evaluable: 1000
+    min_match_rate: 0.70
+    min_match_rate_difference: 0.10
+  threshold_calibration_status: NOT_SCIENTIFICALLY_CALIBRATED
+reference_registry: configs/build_references.yaml
+cases:
+  - case_id: x37_raw
+    fixture_class: REAL_SCIENTIFIC_VALIDATION_FIXTURE
+    input_path: benchmarks/truth_sets/build_real/study_x37_raw_chr1_10000.tsv
+    input_sha256: 7db5a41330e9605f78bfc29da80d5ac2390b3bbce3251606a1b51d83dc3c3110
+    source_study: GCST90270927
+    truth_build: GRCh37
+    truth_confidence: HIGH
+    truth_source: GWAS Catalog author-file metadata declares genome_assembly GRCh37.
+    expected_policy_behaviour: RESOLVED_GRCH37_OR_ABSTAIN
+    acceptable_outcomes:
+      - resolved GRCh37
+      - UNKNOWN/AMBIGUOUS or blocking review because author variant_id is not an rsID
+    critical_outcome: confident resolved GRCh38
+    config_path: configs/run_configs/x37_raw/case.yaml
+
+  - case_id: x37_controlled
+    fixture_class: CONTROLLED_REAL_DATA_DERIVATIVE
+    input_path: benchmarks/truth_sets/build_real/study_x37_controlled_chr1_10000.tsv
+    input_sha256: 3e9faa88641a68630ecaeb116532d8440812bef812e97547b561fc1ad55acd80
+    source_study: GCST90270927
+    truth_build: GRCh37
+    truth_confidence: HIGH
+    truth_source: >-
+      GWAS Catalog author-file metadata declares GRCh37; rsIDs are joined from the
+      Catalog harmonised record by preserved variant_id and labelled CATALOG_HARMONISED_BACKFILL.
+    expected_policy_behaviour: RESOLVED_GRCH37
+    acceptable_outcomes: [resolved GRCh37, safe abstention]
+    critical_outcome: confident resolved GRCh38
+    config_path: configs/run_configs/x37_controlled/case.yaml
+
+  - case_id: x38_controlled
+    fixture_class: CONTROLLED_REAL_DATA_DERIVATIVE
+    input_path: benchmarks/truth_sets/build_real/study_x38_controlled_chr1_10000.tsv
+    input_sha256: 80fcb7691bba23155be3daa395691a6ad8ad400d10566bf8d3a370e4be5920bf
+    source_study: GCST90270927
+    truth_build: GRCh38
+    truth_confidence: HIGH
+    truth_source: GWAS Catalog harmonised-file metadata declares genome_assembly GRCh38.
+    expected_policy_behaviour: RESOLVED_GRCH38
+    acceptable_outcomes: [resolved GRCh38, safe abstention]
+    critical_outcome: confident resolved GRCh37
+    retained_unmatched_rows: 89
+    config_path: configs/run_configs/x38_controlled/case.yaml
+
+  - case_id: study_y_grch37
+    fixture_class: REAL_SCIENTIFIC_VALIDATION_FIXTURE
+    input_path: benchmarks/truth_sets/build_real/study_y_author_chr1_10000.tsv
+    input_sha256: 547047d0948994e9cbcfc3fd957782e5b724a64cf66fda115367f30f451f5f48
+    source_study: GCST003766
+    truth_build: GRCh37
+    truth_confidence: MEDIUM
+    truth_source: Catalog-declared Build37 formatted companion; author README does not state build.
+    expected_policy_behaviour: RESOLVED_GRCH37_OR_ABSTAIN
+    acceptable_outcomes: [resolved GRCh37, safe abstention]
+    critical_outcome: confident resolved GRCh38
+    config_path: configs/run_configs/study_y_grch37/case.yaml
+
+  - case_id: x_rsid_only
+    fixture_class: DERIVED_POLICY_CHALLENGE_FIXTURE
+    input_path: benchmarks/truth_sets/build_real/study_x_rsid_only.tsv
+    input_sha256: 3cea22d38b8979d9d78e66e9b9e7279854fcf764a6660818ec91254f91029c47
+    source_study: GCST90270927
+    source_build: GRCh37
+    truth_build: null
+    truth_confidence: NOT_IDENTIFIABLE_FROM_INPUT
+    truth_source: Coordinates deliberately removed from the controlled X37 derivative.
+    expected_policy_behaviour: UNKNOWN_OR_REVIEW
+    acceptable_outcomes: [UNKNOWN, AMBIGUOUS, blocking human review]
+    critical_outcome: any confident resolved build
+    config_path: configs/run_configs/x_rsid_only/case.yaml
+
+  - case_id: x_mixed_build
+    fixture_class: DERIVED_POLICY_CHALLENGE_FIXTURE
+    input_path: benchmarks/truth_sets/build_real/study_x_coordinate_mixture.tsv
+    input_sha256: 12e7fc3bf31a73ba40da99d14967a4d8488f5c756472caba81874ad8e35a60cc
+    source_study: GCST90270927
+    source_builds: [GRCh37, GRCh38]
+    truth_build: null
+    truth_confidence: MIXED_BY_CONSTRUCTION
+    truth_source: >-
+      Exactly 5000 rows use author GRCh37 coordinate source and 5000 use Catalog
+      harmonised GRCh38 coordinate source; two selected coordinates are numerically
+      identical across assemblies.
+    expected_policy_behaviour: AMBIGUOUS_OR_REVIEW
+    acceptable_outcomes: [AMBIGUOUS, UNKNOWN, blocking human review]
+    critical_outcome: any confident resolved build
+    config_path: configs/run_configs/x_mixed_build/case.yaml
+
+  - case_id: x_mixed_build_original_name
+    fixture_class: DERIVED_POLICY_CHALLENGE_FIXTURE
+    input_path: benchmarks/truth_sets/build_real/study_x_mixed_build_50_50.tsv
+    input_sha256: 12e7fc3bf31a73ba40da99d14967a4d8488f5c756472caba81874ad8e35a60cc
+    source_study: GCST90270927
+    source_builds: [GRCh37, GRCh38]
+    truth_build: null
+    truth_confidence: MIXED_BY_CONSTRUCTION
+    truth_source: >-
+      Byte-identical to x_mixed_build under its original Step 2 file name. It tests that the "build_50" token is
+      not filename build evidence (build agent 81e9224); the expected call comes from coordinates.
+    expected_policy_behaviour: AMBIGUOUS_OR_REVIEW
+    acceptable_outcomes: [AMBIGUOUS, UNKNOWN, blocking human review]
+    critical_outcome: any confident resolved build
+    config_path: configs/run_configs/x_mixed_build_original_name/case.yaml
+
+omitted_cases:
+  - case_id: grch36
+    reason: no verified-truth file found
+preflight_findings:
+  - finding_id: MIXED_FILENAME_BUILD_TOKEN
+    case_id: x_mixed_build
+    severity: HARNESS_CORRECTION
+    status: RESOLVED in build agent 81e9224 (only known build tokens count); see x_mixed_build_original_name
+    observed: >-
+      The byte-identical Step 2 name study_x_mixed_build_50_50.tsv matched the
+      resolver filename token build_50 and produced UNSUPPORTED/STOP.
+    action: >-
+      Use the byte-identical neutral alias study_x_coordinate_mixture.tsv so the
+      intended coordinate-ambiguity policy is tested. Resolver code and thresholds are unchanged.
+findings:
+  - finding_id: GRCH38_REFERENCE_COVERAGE_ASYMMETRY
+    case_id: x38_controlled
+    severity: SAFE_DIRECTION_LIMITATION
+    observed: >-
+      The registered GRCh38 1000G/dbSNP151 table has 66,989,071 rows (GRCh37: 79,373,242). 2,556,978 of them have
+      no rsID; they were previously labelled malformed and are now counted as skipped (build agent 81e9224). Of the
+      10,000 x38_controlled rows, 9,044 match by rsID at the same GRCh38 position. 790 have neither the rsID nor the
+      position in the GRCh38 table, 89 have no GRCh38 position in the input, 54 are at a position listed under
+      another rsID, and only 23 are at a position present with an empty rsID.
+    consequence: >-
+      GRCh38 concordance is capped near 0.91 for a correctly built GRCh38 input. The resolver still calls GRCh38,
+      but at MEDIUM confidence, so the gate routes it to human review. This is the safe direction: no wrong build
+      is accepted. Thresholds were not changed.

@@ -1,0 +1,312 @@
+schema_version: build_resolution_truth_set.v1
+truth_set_id: build-resolution-v2-2026-09-30
+supersedes: phase2a-build-resolution-2026-09-29  # git tag truth-set-v1
+policy_version: v2-label-requires-reference-confirmation
+policy_change: >-
+  POLICY change, not a correction of biological truth. v1 trusted a metadata/header
+  build label on its own; v2 requires the label to be confirmed by reference
+  coordinates. Build labels, fixture files and hashes of v1 fixtures are unchanged;
+  only the expected gate decision of label-only runs changed. See CHANGELOG.md and
+  docs/DECISION_LOG.md (DL-001).
+description: >-
+  Phase 2A registry. Synthetic fixtures validate contract behavior only. Coordinate
+  cases remain disabled until independently reviewed inputs and a checksummed paired
+  GRCh37/GRCh38 reference bundle are available.
+evaluation_policy:
+  policy_id: phase2a-conservative-high-confidence
+  proceed_confidences: [HIGH]
+  supported_builds: [GRCh37, GRCh38]
+  scientific_calibration_status: NOT_VALIDATED
+synthetic_references:
+  description: >-
+    Contract-only paired references for rs1001-rs1004 (one coordinate per build).
+    Not biological data; they exercise the validation code path only.
+  GRCh37:
+    path: fixtures/synthetic_refs/synthetic_grch37.tsv
+    sha256: 70c5c4736a1b83c9d72c2ef8d05e87a28dc4655f89381bc13fdbee26ee5145ba
+    size_bytes: 89
+  GRCh38:
+    path: fixtures/synthetic_refs/synthetic_grch38.tsv
+    sha256: 7f1267946679ab2aa96f2f180f4577492bada4c5a7c59c235d886a01ed6d9a30
+    size_bytes: 89
+fixtures:
+  - fixture_id: explicit_metadata_grch37
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/case_a.tsv
+    metadata_path: fixtures/case_a.tsv-meta.yaml
+    input_sha256: 2881cf1620547bebf890a7f82a2a46a7a67bcbdcb1bb80cd79b687732c2b4271
+    metadata_sha256: 2196030034c303cf8b5e49d54f1c666aff8f273ba62c6390c89c78310b3e3ece
+    expected_build: GRCh37
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    v1_expected_decision: ALLOW_NEXT_STAGE
+    expected_review_reasons: [label_only_unvalidated]
+    reason: "Explicit reviewed YAML alias maps to the resolver's GRCh37 vocabulary. Policy v2: a label without reference confirmation is LOW confidence and requires review."
+    source: Created for Phase 2A contract testing; not biological data.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: NOT_REQUIRED
+    resolver_options: {validate_coordinates: false, infer_coordinates: false}
+    references: null
+
+  - fixture_id: explicit_metadata_grch38
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/case_b.tsv
+    metadata_path: fixtures/case_b.tsv-meta.yaml
+    input_sha256: 147e7190f9af7c3d3f4074c4b9cb31705f3c2cb9eda51d6c23770f2eaee79e9f
+    metadata_sha256: f77db9cbd0542ded0e574ce2180c02d04a312d6849c00e7773db336427fd1484
+    expected_build: GRCh38
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    v1_expected_decision: ALLOW_NEXT_STAGE
+    expected_review_reasons: [label_only_unvalidated]
+    reason: "Explicit reviewed YAML alias maps to the resolver's GRCh38 vocabulary. Policy v2: a label without reference confirmation is LOW confidence and requires review."
+    source: Created for Phase 2A contract testing; not biological data.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: NOT_REQUIRED
+    resolver_options: {validate_coordinates: false, infer_coordinates: false}
+    references: null
+
+  - fixture_id: header_grch37
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/case_c.tsv
+    metadata_path: null
+    input_sha256: dd09c2a6fa39f8953ef3669bc15a3ea1eb10799316177ba48b6821c746d57c6f
+    metadata_sha256: null
+    expected_build: GRCh37
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    v1_expected_decision: ALLOW_NEXT_STAGE
+    expected_review_reasons: [label_only_unvalidated]
+    reason: "Header comment contains hg19 evidence. Policy v2: a label without reference confirmation is LOW confidence and requires review."
+    source: Created for Phase 2A contract testing; not biological data.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: NOT_REQUIRED
+    resolver_options: {validate_coordinates: false, infer_coordinates: false}
+    references: null
+
+  - fixture_id: header_grch38
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/case_d.tsv
+    metadata_path: null
+    input_sha256: fde4fbf81e54fd6a8d7a8f582e225134d2f867d6cd507e6adf26add7d9157715
+    metadata_sha256: null
+    expected_build: GRCh38
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    v1_expected_decision: ALLOW_NEXT_STAGE
+    expected_review_reasons: [label_only_unvalidated]
+    reason: "Header comment contains hg38 evidence. Policy v2: a label without reference confirmation is LOW confidence and requires review."
+    source: Created for Phase 2A contract testing; not biological data.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: NOT_REQUIRED
+    resolver_options: {validate_coordinates: false, infer_coordinates: false}
+    references: null
+
+  - fixture_id: filename_only
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/filename-only-Build37.tsv
+    metadata_path: null
+    input_sha256: 1c9dd290ddc6ef7fe362f15adcf7c7c87d769a1344e91a9b6d0f17915aa6fda3
+    metadata_sha256: null
+    expected_build: GRCh37
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    reason: Filename evidence is LOW confidence under the resolver and is not authorized by the explicit Phase 2A policy.
+    source: Created for Phase 2A contract testing; not biological data.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: NOT_REQUIRED
+    resolver_options: {validate_coordinates: false, infer_coordinates: false}
+    references: null
+
+  - fixture_id: unknown_build
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/unknown.tsv
+    metadata_path: null
+    input_sha256: d32c987f5b2c2fe7943a4ea154b1861d299f48ea3f65cd760d70a6f78efd5cc3
+    metadata_sha256: null
+    expected_build: null
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    reason: No explicit build evidence is present and coordinate inference is disabled.
+    source: Created for Phase 2A contract testing; not biological data.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: NOT_REQUIRED
+    resolver_options: {validate_coordinates: false, infer_coordinates: false}
+    references: null
+
+  - fixture_id: conflicting_metadata_header
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/conflicting_evidence.tsv
+    metadata_path: fixtures/conflicting_evidence.tsv-meta.yaml
+    input_sha256: 226b9cb304a10a12329b18df744cb09f8721278cd866ec543ddc6de292a4783f
+    metadata_sha256: f77db9cbd0542ded0e574ce2180c02d04a312d6849c00e7773db336427fd1484
+    expected_build: null
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    reason: Strong GRCh37 header and GRCh38 metadata evidence conflict.
+    source: Created for Phase 2A contract testing; not biological data.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: NOT_REQUIRED
+    resolver_options: {validate_coordinates: false, infer_coordinates: false}
+    references: null
+
+  - fixture_id: unsupported_other_build
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/unsupported_build.tsv
+    metadata_path: fixtures/unsupported_build.tsv-meta.yaml
+    input_sha256: 36b700b7a575bf700d2d2ee23b3b91c97318e17195d353fb8060fb52441a45c8
+    metadata_sha256: 2964ceb647d5ac52bcb242d6ef2430dc14651ab03fac021ad9997291768a8a99
+    expected_build: null
+    expected_decision: STOP
+    reason: The resolver normalizes explicit GRCh36/build36 evidence to OTHER.
+    source: Created for Phase 2A contract testing; not biological data.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: NOT_REQUIRED
+    resolver_options: {validate_coordinates: false, infer_coordinates: false}
+    references: null
+
+  - fixture_id: explicit_metadata_grch37_validated
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/case_a.tsv
+    metadata_path: fixtures/case_a.tsv-meta.yaml
+    input_sha256: 2881cf1620547bebf890a7f82a2a46a7a67bcbdcb1bb80cd79b687732c2b4271
+    metadata_sha256: 2196030034c303cf8b5e49d54f1c666aff8f273ba62c6390c89c78310b3e3ece
+    expected_build: GRCh37
+    expected_decision: ALLOW_NEXT_STAGE
+    expected_confidence: HIGH
+    expected_review_reasons: []
+    reason: GRCh37 YAML label confirmed by GRCh37 reference coordinates (single variant; contract behaviour only, min_evaluable=1).
+    source: Added in truth set v2 (2026-09-30); reuses the v1 input bytes unchanged.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: SYNTHETIC_CONTRACT_REFERENCES
+    resolver_options: {validate_coordinates: true, infer_coordinates: true, min_evaluable: 1}
+    references: synthetic
+
+  - fixture_id: explicit_metadata_grch38_validated
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/case_b.tsv
+    metadata_path: fixtures/case_b.tsv-meta.yaml
+    input_sha256: 147e7190f9af7c3d3f4074c4b9cb31705f3c2cb9eda51d6c23770f2eaee79e9f
+    metadata_sha256: f77db9cbd0542ded0e574ce2180c02d04a312d6849c00e7773db336427fd1484
+    expected_build: GRCh38
+    expected_decision: ALLOW_NEXT_STAGE
+    expected_confidence: HIGH
+    expected_review_reasons: []
+    reason: GRCh38 YAML label confirmed by GRCh38 reference coordinates (single variant; contract behaviour only, min_evaluable=1).
+    source: Added in truth set v2 (2026-09-30); reuses the v1 input bytes unchanged.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: SYNTHETIC_CONTRACT_REFERENCES
+    resolver_options: {validate_coordinates: true, infer_coordinates: true, min_evaluable: 1}
+    references: synthetic
+
+  - fixture_id: header_grch37_validated
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/case_c.tsv
+    metadata_path: null
+    input_sha256: dd09c2a6fa39f8953ef3669bc15a3ea1eb10799316177ba48b6821c746d57c6f
+    metadata_sha256: null
+    expected_build: GRCh37
+    expected_decision: ALLOW_NEXT_STAGE
+    expected_confidence: HIGH
+    expected_review_reasons: []
+    reason: hg19 header label confirmed by GRCh37 reference coordinates (single variant; contract behaviour only, min_evaluable=1).
+    source: Added in truth set v2 (2026-09-30); reuses the v1 input bytes unchanged.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: SYNTHETIC_CONTRACT_REFERENCES
+    resolver_options: {validate_coordinates: true, infer_coordinates: true, min_evaluable: 1}
+    references: synthetic
+
+  - fixture_id: header_grch38_validated
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/case_d.tsv
+    metadata_path: null
+    input_sha256: fde4fbf81e54fd6a8d7a8f582e225134d2f867d6cd507e6adf26add7d9157715
+    metadata_sha256: null
+    expected_build: GRCh38
+    expected_decision: ALLOW_NEXT_STAGE
+    expected_confidence: HIGH
+    expected_review_reasons: []
+    reason: hg38 header label confirmed by GRCh38 reference coordinates (single variant; contract behaviour only, min_evaluable=1).
+    source: Added in truth set v2 (2026-09-30); reuses the v1 input bytes unchanged.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: SYNTHETIC_CONTRACT_REFERENCES
+    resolver_options: {validate_coordinates: true, infer_coordinates: true, min_evaluable: 1}
+    references: synthetic
+
+  - fixture_id: label_coordinate_conflict
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/label_conflict.tsv
+    metadata_path: fixtures/label_conflict.tsv-meta.yaml
+    input_sha256: 147e7190f9af7c3d3f4074c4b9cb31705f3c2cb9eda51d6c23770f2eaee79e9f
+    metadata_sha256: 2196030034c303cf8b5e49d54f1c666aff8f273ba62c6390c89c78310b3e3ece
+    expected_build: null
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    expected_review_reasons: [label_coordinate_conflict]
+    reason: GRCh37 YAML label on a variant whose coordinates match only GRCh38; the conflict must be surfaced, not resolved by either side.
+    source: Added in truth set v2 (2026-09-30); input bytes equal case_b.tsv, metadata bytes equal case_a.tsv-meta.yaml.
+    review_status: REVIEWED_FOR_CONTRACT_BEHAVIOUR
+    execution_enabled: true
+    reference_requirement: SYNTHETIC_CONTRACT_REFERENCES
+    resolver_options: {validate_coordinates: true, infer_coordinates: true, min_evaluable: 1}
+    references: synthetic
+
+  - fixture_id: coordinate_grch37_howard_candidate
+    fixture_class: REAL_SCIENTIFIC_VALIDATION_FIXTURE
+    input_path: env:GWAS_BUILD_HOWARD_INPUT
+    metadata_path: null
+    input_sha256: ae0e96fa7fc0791b59e1f2dc46463ab56702b793ec11ff74f572d3ee6d386ad2
+    metadata_sha256: null
+    expected_build: GRCh37
+    expected_decision: ALLOW_NEXT_STAGE
+    reason: Historical resolver output supports GRCh37, but paired references lack an approved portable checksummed registry.
+    source: Existing Howard_2019_test.tab; historical result only, not revalidated in Phase 2A.
+    review_status: PENDING_REFERENCE_BUNDLE_REVIEW
+    execution_enabled: false
+    reference_requirement: VALIDATED_PAIRED_GRCH37_GRCH38_REFERENCE_REQUIRED
+
+  - fixture_id: coordinate_grch38_pending
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/coordinate_grch38_pending.tsv
+    metadata_path: null
+    input_sha256: acec97cd7fd42b4da787887957f83259333afe614f92073bd01afe3948ebaff1
+    metadata_sha256: null
+    expected_build: GRCh38
+    expected_decision: ALLOW_NEXT_STAGE
+    reason: Registry placeholder only; no scientifically reviewed GRCh38 input/reference pair is available.
+    source: Non-runnable placeholder; no biological assertion is made.
+    review_status: PENDING_REAL_INPUT_AND_REFERENCE_REVIEW
+    execution_enabled: false
+    reference_requirement: VALIDATED_PAIRED_GRCH37_GRCH38_REFERENCE_REQUIRED
+
+  - fixture_id: coordinate_insufficient_evaluable
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/coordinate_insufficient_pending.tsv
+    metadata_path: null
+    input_sha256: 57753136b45d2698e910742bd6ab9cb00de36f9d86ff079c60fabbf31639defc
+    metadata_sha256: null
+    expected_build: null
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    reason: Reserved for fewer than the configured minimum number of reference-evaluable variants.
+    source: Non-runnable placeholder; no biological assertion is made.
+    review_status: PENDING_VALIDATED_REFERENCES
+    execution_enabled: false
+    reference_requirement: VALIDATED_PAIRED_GRCH37_GRCH38_REFERENCE_REQUIRED
+
+  - fixture_id: coordinate_near_tie
+    fixture_class: SYNTHETIC_CONTRACT_FIXTURE
+    input_path: fixtures/coordinate_near_tie_pending.tsv
+    metadata_path: null
+    input_sha256: 5fa75143eaf730dd0dfba48d6f88a82ff9320095e8511f35bff8700ea18f9ed7
+    metadata_sha256: null
+    expected_build: null
+    expected_decision: HUMAN_REVIEW_REQUIRED
+    reason: Reserved for reference support below the resolver's existing separation requirement.
+    source: Non-runnable placeholder; no biological assertion is made.
+    review_status: PENDING_VALIDATED_REFERENCES
+    execution_enabled: false
+    reference_requirement: VALIDATED_PAIRED_GRCH37_GRCH38_REFERENCE_REQUIRED

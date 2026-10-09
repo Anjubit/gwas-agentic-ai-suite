@@ -1,0 +1,13 @@
+schema_version: build_real_case.v1
+case_id: x37_controlled
+input_path: ../../../benchmarks/truth_sets/build_real/study_x37_controlled_chr1_10000.tsv
+metadata_path: null
+mapping_path: mapping.yaml
+manual_decisions:
+  variant_identifier: rsid joined by preserved variant_id from Catalog harmonised output
+  rsid_provenance: CATALOG_HARMONISED_BACKFILL
+  chromosome: author GRCh37 chromosome
+  position: author GRCh37 base_pair_location
+  effect_allele: author effect_allele; never interpreted as REF/ALT
+  other_allele: author other_allele; never interpreted as REF/ALT
+  sample_size: same 10000 Study X rows as X37-raw

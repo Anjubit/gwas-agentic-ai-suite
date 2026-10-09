@@ -1,0 +1,1 @@
+"""Build resolver integration tests."""

@@ -1,0 +1,14 @@
+schema_version: build_real_case.v1
+case_id: x38_controlled
+input_path: ../../../benchmarks/truth_sets/build_real/study_x38_controlled_chr1_10000.tsv
+metadata_path: null
+mapping_path: mapping.yaml
+manual_decisions:
+  variant_identifier: rsid joined by preserved variant_id from Catalog harmonised output
+  rsid_provenance: CATALOG_HARMONISED_BACKFILL
+  chromosome: Catalog harmonised GRCh38 chromosome; no fallback
+  position: Catalog harmonised GRCh38 base_pair_location; no fallback
+  missing_coordinates: 89 unmatched rows retained explicitly as NA
+  effect_allele: unchanged author effect_allele to isolate the build variable
+  other_allele: unchanged author other_allele to isolate the build variable
+  sample_size: same 10000 Study X rows as X37-raw

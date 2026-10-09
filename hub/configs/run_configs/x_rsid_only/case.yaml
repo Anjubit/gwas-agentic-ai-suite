@@ -1,0 +1,9 @@
+schema_version: build_real_case.v1
+case_id: x_rsid_only
+input_path: ../../../benchmarks/truth_sets/build_real/study_x_rsid_only.tsv
+metadata_path: null
+mapping_path: mapping.yaml
+manual_decisions:
+  variant_identifier: Catalog-backfilled rsid where available
+  coordinates: deliberately removed; no build may be inferred from rsID identity alone
+  expected_policy: UNKNOWN or blocking human review

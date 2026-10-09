@@ -1,0 +1,11 @@
+schema_version: build_real_case.v1
+case_id: x_mixed_build
+input_path: ../../../benchmarks/truth_sets/build_real/study_x_coordinate_mixture.tsv
+metadata_path: null
+mapping_path: mapping.yaml
+manual_decisions:
+  variant_identifier: Catalog-backfilled rsid where available
+  coordinate_mix: first 5000 source-order rows with observed Catalog mapping use GRCh38; remaining 5000 use GRCh37
+  invariant: every non-coordinate field and all 10000 source rows are preserved
+  expected_policy: AMBIGUOUS or blocking human review
+  filename_control: byte-identical neutral alias avoids accidental build_50 filename evidence

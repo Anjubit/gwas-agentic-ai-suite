@@ -1,0 +1,14 @@
+# Howard et al. 2019 depression (PGC + UKB) summary statistics column layout.
+snp_id: SNP
+chr: CHR
+pos: BP
+effect_allele: A1
+other_allele: A2
+effect_allele_frequency: FREQ
+beta: BETA
+se: SE
+pvalue: P
+# Per-variant case/control counts (the study.yaml values apply only when these are not mapped).
+n_cases: N_cases
+n_controls: N_controls
+pvalue_scale: raw
