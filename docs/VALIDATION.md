@@ -22,7 +22,7 @@ record); they are summaries with checksums. Run data were never committed.
 | H2 byte-reproducibility | Validated in fresh environments | [REPRODUCIBILITY.md](REPRODUCIBILITY.md) |
 | Supervisor decisions and guardrails | Fixture-tested (B1 benchmark, fixture tools) | [Benchmark B1](#benchmark-b1) |
 | Live local model in the loop | Fixture run (fixture tools) | [Live LLM](#live-local-llm-run) |
-| Post-GWAS clumping and positional gene mapping on real data | Real Howard run recorded, but its per-variant record is not included (Howard-derived); status [CONFIRM] | [Post-GWAS positional](#post-gwas-positional-howard) |
+| Post-GWAS clumping and positional gene mapping on real data | Real Howard run completed; its own validation status is FAILED (lead independence). Per-variant record not included | [Post-GWAS positional](#post-gwas-positional-howard) |
 | VEP annotation | Not validated (`VEP_NOT_RUN` in the validated configuration) | — |
 | Literature retrieval and citation-identifier checks | Fixture-tested; live retrieval exercised only on synthetic gene names | [Synthetic](#synthetic-end-to-end) |
 | Claim faithfulness / relevance of retrieved literature | Not validated | — |
@@ -89,8 +89,18 @@ missing SE); those cases were not planted in run 003.
 The hub records for the full Howard Supervisor run with PLINK clumping and positional gene
 mapping (`HOWARD_POSTGWAS_POSITIONAL.md`, `.json`, and `HOWARD_PIPELINE_REPORT.html`,
 dated 2026-10-07) list Howard lead variants with p-values and betas. They are therefore
-**not included** here and remain in the hub source repository at `v1.0-thesis`. Results
-from them: [CONFIRM].
+**not included** here and are not redistributed; they remain in the hub source repository
+at `v1.0-thesis`. Aggregate results only (from `HOWARD_POSTGWAS_POSITIONAL.md` / `.json` there):
+
+- Run `howard2019-10k-2026-10-07-postgwas-positional-b`: Supervisor COMPLETED with qwen3:4b
+  and the production policy; PLINK 1.9 clumping (p1 5e-8, p2 0.01, r2 0.1, 250 kb);
+  annotation POSITIONAL_ONLY (VEP not run).
+- Primary clumping reported **6 lead loci**. An independent all-pairs LD recheck found leads
+  in long-range LD, so the record's validation status is **FAILED** (lead-independence check);
+  a reporting-level merge gives **3 LD-defined loci**, and a labelled post-hoc rerun with a
+  1000 kb window also gives 3 mutually independent leads.
+- Positional gene mapping produced **10 ranked genes** (17 gene–lead evidence entries in the
+  per-lead table), of which 1 is protein-coding.
 
 ## Test suites
 

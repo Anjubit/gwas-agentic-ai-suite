@@ -22,6 +22,9 @@ tool folders. They apply to the `v1.0-thesis` code in this repository.
 - GRCh36 was not in the frozen test set (no verified-truth file). After the freeze, a
   GRCh36 file was handled as unsupported and stopped ([POST_FREEZE.md](POST_FREEZE.md)).
 - The reference tables are checksummed but not independently curated.
+- GRCh38 harmoniser references have no recorded checksums: they were not used in any
+  validated run. The local GRCh38 dbSNP download failed (990-byte NCBI error page);
+  re-download before GRCh38 harmonisation.
 
 ## Harmonisation
 
@@ -43,6 +46,9 @@ tool folders. They apply to the `v1.0-thesis` code in this repository.
 - Clumping depends on an ancestry-matched LD reference; the validated configuration is
   `positional_only` (VEP **not run**).
 - Gene ranking is transparent prioritisation by evidence tiers, not a causal probability.
+- Real-data post-GWAS (Howard) clumping returned validation status FAILED for lead
+  independence (long-range LD). This was detected and reported, not corrected
+  ([VALIDATION.md](VALIDATION.md#post-gwas-positional-howard)).
 - MAGMA, LDSC, TWAS, colocalisation, fine-mapping, Mendelian randomisation and PRS are out of scope.
 
 ## Literature

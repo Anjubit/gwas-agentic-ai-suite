@@ -6,23 +6,27 @@
 
 Sources: harmoniser branch `fix/indel-review-not-abort`, commit
 `dae37a512cc4c6e42cb06c20c4d251eee17d8654` (commit message and `docs/DECISION_LOG.md`
-entry DL-007 on that branch), and uncommitted post-freeze build-case files in the hub
-worktree `validation/postfreeze-data`. Because the build-case files are **not committed**,
-their numbers are marked [CONFIRM].
+entry DL-007 on that branch), and the build-case results
+`docs/validation/POSTFREEZE_NEW_DATA_build.json` on the hub branch
+`validation/postfreeze-data` (commit `e26d3f8`). Values below are quoted from those files,
+not recomputed. Neither is included in this repository.
 
 ## 1. New build cases A, B, C
 
 Three new local GWAS Catalog files were run through build resolution with the unchanged
-DL-001 policy (truth labels from Catalog metadata). Letter-to-case mapping: [CONFIRM].
+DL-001 policy (truth labels from Catalog metadata).
 
-| Case | Study | Catalog-declared build | Resolver call | Gate | Score |
-|---|---|---|---|---|---|
-| [CONFIRM] A | GCST90016564 (irritable bowel syndrome) | GRCh37 | GRCh37, HIGH [CONFIRM] | proceed [CONFIRM] | correct [CONFIRM] |
-| [CONFIRM] B | GCST90468117 | GRCh38 | GRCh38, MEDIUM [CONFIRM] | human review [CONFIRM] | correct [CONFIRM] |
-| [CONFIRM] C | GCST90012181 | GRCh36 | unsupported, LOW [CONFIRM] | stop [CONFIRM] | acceptable abstention [CONFIRM] |
+| Case | Study | Catalog-declared build | Status / call / confidence | Coordinate match rate | Gate | Score |
+|---|---|---|---|---|---|---|
+| A | GCST90016564 (irritable bowel syndrome) | GRCh37 | RESOLVED / GRCh37 / HIGH | GRCh37 0.993003, GRCh38 0.007808 | PROCEED | CORRECT |
+| B | GCST90468117 (breast cancer) | GRCh38 | RESOLVED / GRCh38 / MEDIUM | GRCh38 0.946923, GRCh37 0.009186 | HUMAN_REVIEW | CORRECT |
+| C | GCST90012181 (type 2 diabetes) | GRCh36 | UNSUPPORTED / none / LOW | GRCh37 0.0001, GRCh38 0.0 | STOP | ACCEPTABLE_ABSTAIN |
 
-Unlike the frozen test set, these were sampled across chromosomes 1–22 (seeded reservoir,
-10,000 variants) [CONFIRM].
+Summary in the file: 2 CORRECT, 1 ACCEPTABLE_ABSTAIN, no critical findings.
+
+Sampling (all three cases): `seeded_reservoir`, seed 42, sample size 10,000, chromosomes
+1–22, `complete: false`. Usable variants: A 9,885,498; B 12,781,522; C 577,007. Unlike the
+frozen test set, these are genome-wide files rather than chromosome-1 extracts.
 
 ## 2. Genome-wide indel failure
 
@@ -55,8 +59,8 @@ Verification recorded in DL-007 (2026-10-09):
   check, because the checkout is not at the pinned commit).
 - **Not yet verified:** the genome-wide GCST90016564 rerun with the fix.
 
-## 4. Release-test record
+## 4. Test run of this repository
 
-A later hub test run for the freeze snapshot was reported as 639 passed, 16 skipped,
-0 failed, without a machine-readable report [CONFIRM] (source: uncommitted
-`docs/validation/RELEASE_TEST_2026-10-09.md` in the hub working tree).
+The hub test suite run inside this repository on 2026-10-13 gave **641 passed, 14 skipped,
+0 failed** (see [GETTING_STARTED](GETTING_STARTED.md#5-tests)), and the Howard baseline run
+reproduced H2 SHA256 `423eb965…fd1d`.

@@ -20,7 +20,7 @@ Registry: [`hub/configs/build_references.yaml`](../hub/configs/build_references.
 | `grch38_1kg_dbsnp151.txt.gz` | 1000 Genomes sites with dbSNP 151 identifiers (GRCh38) | dbSNP151-1kg | `8c48997ba0074adb1a6135756d4a81c2796788f51eb00eb02eb03bc844927783` | 867,253,596 |
 | `grch38_1kg_dbsnp151.r2.gbaidx` | position index of the GRCh38 table | built with gwas-build-agent `81e9224` | `d968b5ef6e8468557836ac33845aa3ea0644aa5ba3b2fa8f246c660474ecb037` | 1,288,642,560 |
 
-Source/download location of the two tables: [CONFIRM] (not recorded in the registry).
+Source/download location of the two tables: source not recorded; files dated 2026-08-28.
 The `.gbaidx` indexes can be rebuilt from the tables with the build agent.
 
 ## 2. Harmoniser references — `GWAS_HARMONISATION_REFERENCE_ROOT`
@@ -34,12 +34,18 @@ this template, with your root filled in.
 |---|---|---|---|
 | `grch37/fasta/human_g1k_v37.fasta` (+ `.fai`) | GRCh37 FASTA | `MANUAL_PIN_RECOMMENDED` | `2f9cd9e853a9284c53884e6a551b1c7284795dd053f255d630aeeb114d1fa81f` (index `04aa12dc…180ab`) |
 | `grch37/dbsnp/GCF_000001405.25.gz` (+ `.tbi`) | dbSNP | build 157; GRCh37.p13 | `13c9973947067c9ffbade53c0c53975614ce4f187e9dc4214ee3852b33dc4d3a` |
-| `grch37/af/ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz` (+ `.tbi`) | 1000 Genomes Phase 3 sites VCF | 20130502 | [CONFIRM] not in bundle |
-| `grch38/fasta/GRCh38_full_analysis_set_plus_decoy_hla.fa` (+ `.fai`) | GRCh38 FASTA | `MANUAL_PIN_RECOMMENDED` | [CONFIRM] not in bundle |
-| `grch38/dbsnp/GCF_000001405.40.gz` (+ `.tbi`) | dbSNP | build 157; GRCh38.p14 | [CONFIRM] not in bundle |
-| `grch38/af/1kGP_high_coverage_Illumina.chr*.filtered.SNV_INDEL_SV_phased_panel.vcf.gz` | 1000 Genomes high-coverage panel | `MANUAL_PIN_RECOMMENDED` | [CONFIRM] not in bundle |
+| `grch37/af/ALL.wgs.phase3_shapeit2_mvncall_integrated_v5c.20130502.sites.vcf.gz` (+ `.tbi`) | 1000 Genomes Phase 3 sites VCF | 20130502 | `381d2eceacd38edbd1c3d11774ec066cc3b4fcbf76a046159adef5446443b7f2` † |
+| `grch38/fasta/GRCh38_full_analysis_set_plus_decoy_hla.fa` (+ `.fai`) | GRCh38 FASTA | `MANUAL_PIN_RECOMMENDED` | Not provided ‡ |
+| `grch38/dbsnp/GCF_000001405.40.gz` (+ `.tbi`) | dbSNP | build 157; GRCh38.p14 | Not provided ‡ |
+| `grch38/af/1kGP_high_coverage_Illumina.chr*.filtered.SNV_INDEL_SV_phased_panel.vcf.gz` | 1000 Genomes high-coverage panel | `MANUAL_PIN_RECOMMENDED` | Not provided ‡ |
 | `chains/hg19ToHg38.over.chain.gz` | liftover chain GRCh37→GRCh38 | bundled with gwaslab 4.1.6 | `5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d` |
-| `chains/hg38ToHg19.over.chain.gz` | liftover chain GRCh38→GRCh37 | bundled with gwaslab 4.1.6 | [CONFIRM] not in bundle |
+| `chains/hg38ToHg19.over.chain.gz` | liftover chain GRCh38→GRCh37 | bundled with gwaslab 4.1.6 | `14a712e8e147d9fc8e9d87d51977b46f6f8ddb93efbe5d0843d86b6205f587b1` † |
+
+† Not in the bundle; computed on 2026-10-13 with `shasum -a 256` on the author's local
+file at the path shown, relative to `GWAS_HARMONISATION_REFERENCE_ROOT`.
+
+‡ Not provided: not used in any validated run. The local GRCh38 dbSNP download failed
+(990-byte NCBI error page); re-download before GRCh38 harmonisation.
 
 The validated Howard run used only the GRCh37 FASTA, GRCh37 dbSNP and the GRCh37→GRCh38
 chain (palindrome EAF rule off, so the allele-frequency VCF was not needed).

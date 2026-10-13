@@ -4,7 +4,17 @@ title: "gwas-agentic-ai-suite: GWAS summary-statistics preparation with a bounde
 version: v1.0-thesis
 type: software
 authors:
-  - given-names: "Anj"
-    family-names: "[CONFIRM full name]"
+  - given-names: "Anju Susan"
+    family-names: "Thomas"
     affiliation: "The University of Queensland; QIMR Berghofer"
+preferred-citation:
+  type: thesis
+  title: "Implementation and Benchmarking of Agentic AI Models in Statistical and Computational Genetics"
+  authors:
+    - given-names: "Anju Susan"
+      family-names: "Thomas"
+  year: 2026
+  institution:
+    name: "The University of Queensland"
+  notes: "Master's thesis, The University of Queensland with QIMR Berghofer"
 # No licence has been chosen yet; all rights reserved until one is added.

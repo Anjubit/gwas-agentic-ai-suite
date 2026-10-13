@@ -46,7 +46,8 @@ which streams the remote files and keeps no full copy. Selection rules (from the
 The Howard extract (10,000 rows, all on chromosome 1, columns
 `SNP CHR BP A1 A2 FREQ BETA SE P N_cases N_controls`, SHA256
 `ae0e96fa7fc0791b59e1f2dc46463ab56702b793ec11ff74f572d3ee6d386ad2`) was prepared before
-this repository; how it was cut from the full Howard summary statistics is [CONFIRM].
+this repository. Extraction method not recorded; the file has 10,001 lines (header plus
+10,000 rows); the earliest local record of it is dated 2026-09-01.
 
 ## Not included, and why
 

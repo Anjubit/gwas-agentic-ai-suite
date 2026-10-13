@@ -80,8 +80,9 @@ The Howard et al. (2019) extract and all run outputs are not redistributed; the 
 
 If you use this work, please cite the thesis (see [CITATION.cff](CITATION.cff)):
 
-> Anj [CONFIRM full name]. *[CONFIRM thesis title]*. Master's thesis, The University of
-> Queensland / QIMR Berghofer, [CONFIRM year]. Software: gwas-agentic-ai-suite v1.0-thesis.
+> Anju Susan Thomas. *Implementation and Benchmarking of Agentic AI Models in Statistical and
+> Computational Genetics*. Master's thesis, The University of Queensland / QIMR Berghofer, 2026.
+> Software: gwas-agentic-ai-suite v1.0-thesis.
 
 ## Licence
 

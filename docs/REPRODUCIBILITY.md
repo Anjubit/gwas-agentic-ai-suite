@@ -107,6 +107,15 @@ similar names for machine-specific locations outside the repository.
 | `build-resolver/` | CPython 3.10.20 | `requirements.lock.txt` (pip freeze) | `b1ec6fbc6be22d511cbf76b3d4ff5e39b787942694df5ebe3fb7c2f59ab131d0` (unchanged) | see [GETTING_STARTED](GETTING_STARTED.md) |
 | `literature/` | CPython 3.13.12 | `requirements.lock.txt` (pip freeze) | `9fb8f04bb3933dc4876272bbec35c35fe6fc4b78cebd84fe09c9e13d0bfa28dc` (tag: `f4c506e0…c73ee`; editable line changed to `-e .`) | `pip install -r requirements.lock.txt` |
 
+**Suite test run of 2026-10-13.** The hub, harmoniser and post-GWAS environments were
+created from their `uv.lock` files. The literature environment could not be built in that
+session (package downloads were blocked), so `GWAS_LITERATURE_PYTHON` pointed to the existing
+environment of the source `literature-evidence-agent-ollama` checkout at its `v1.0-thesis`
+commit `68f0cc2` (clean working tree). The literature tool is not executed by the
+benchmark-policy Howard run or by the tests that passed; `run_agent.py` only requires the
+interpreter to exist. The build-resolver standalone environment was not created for the
+same reason; it is not used by the hub.
+
 In the validated integrated workflow, build resolution ran inside the hub's environment
 (the hub `uv.lock` pins the build-agent package), not in the build-resolver's standalone
 environment.
