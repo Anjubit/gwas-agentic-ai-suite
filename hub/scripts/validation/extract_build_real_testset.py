@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Stream the GWAS Catalog files (GCST90270927, GCST003766) into the 10,000-row chromosome-1 test extracts.
+# Inputs:  --output-dir, optional --limit; network access to the GWAS Catalog FTP
+# Outputs: extract TSVs and extraction manifest in --output-dir
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Stream the approved RQ1 GWAS Catalog files into deterministic test subsets.
 
 This script intentionally retains no full remote summary-statistics file. Study X

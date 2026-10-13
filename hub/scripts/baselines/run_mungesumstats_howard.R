@@ -1,4 +1,10 @@
 #!/usr/bin/env Rscript
+# ----------------------------------------------------------------------------
+# What:    Run MungeSumstats runs (a) and (b) on the Howard extract with every parameter explicit.
+# Inputs:  GWAS_BUILD_HOWARD_INPUT; the isolated R library (R_LIBS_USER)
+# Outputs: results/baselines/ (MSS output TSVs, per-run log folders, step2_driver.log)
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 
 main <- function() {
   input_path <- Sys.getenv("GWAS_BUILD_HOWARD_INPUT")

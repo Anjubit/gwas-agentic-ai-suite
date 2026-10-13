@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Check a finished POSITIONAL_ONLY post-GWAS run from its written artifacts (read-only).
+# Inputs:  run directory, --json, --markdown, optional --sensitivity-kb and --sensitivity-output
+# Outputs: validation JSON and Markdown at the given paths
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Validate a finished POSITIONAL_ONLY post-GWAS run from its written artifacts (read-only, no scientific changes).
 
 Usage:

@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Write a job specification and submit a harmonisation job to PBS with qsub.
+# Inputs:  the harmonize_gwas.py path arguments; optional --ncpus, --memory, --walltime, --queue, --project
+# Outputs: job_spec.json, pbs_job_id.txt and PBS log paths in the run directory; JSON summary on stdout
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import argparse

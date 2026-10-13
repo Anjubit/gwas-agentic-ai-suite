@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Draw the B1 benchmark figures as deterministic SVG.
+# Inputs:  output directory, one or more summary.json files
+# Outputs: SVG files in the output directory
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Deterministic SVG figures for BENCHMARK_B1.md from scored summary.json files (no plotting library needed).
 
 Usage:  .venv/bin/python scripts/benchmark/plots_b1.py OUT_DIR SUMMARY.json [SECONDARY_SUMMARY.json ...]

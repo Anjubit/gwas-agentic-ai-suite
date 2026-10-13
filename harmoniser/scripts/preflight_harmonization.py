@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Pre-flight check: build resolution for the runner plus reference-bundle readiness.
+# Inputs:  --input, --study-config, --reference-bundle, --output-dir, optional --controlled-validation-assume-grch37, --json-out
+# Outputs: readiness report on stdout and optionally at --json-out
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import argparse

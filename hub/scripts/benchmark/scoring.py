@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    B1 scoring helper module (implements the gold file's scoring rules).
+# Inputs:  recorded rows (imported by score_b1.py)
+# Outputs: scores returned to the caller
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Offline B1 scoring from recorded rows (pure; implements the gold file's `scoring` section, nothing more)."""
 
 from __future__ import annotations

@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Compare the MungeSumstats Howard outputs with the harmoniser H2 (descriptive).
+# Inputs:  --input (or GWAS_BUILD_HOWARD_INPUT), --ours-dir (or GWAS_MSS_OURS_DIR), --baseline-dir; checks input and H2 SHA256
+# Outputs: comparison_summary.json, row accounting and per-run cross-tab/disagreement TSVs in --baseline-dir
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Compare Howard 2019 MungeSumstats outputs with the existing harmoniser H2."""
 
 from __future__ import annotations

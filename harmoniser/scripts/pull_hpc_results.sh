@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+# ----------------------------------------------------------------------------
+# What:    Copy the small report-oriented files of a finished HPC run to this machine (large TSVs stay remote).
+# Inputs:  USER@HPC, remote run directory, local run directory
+# Outputs: status, manifests, QC, report, plot and log files in the local directory
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 set -euo pipefail
 
 if [[ $# -ne 3 ]]; then

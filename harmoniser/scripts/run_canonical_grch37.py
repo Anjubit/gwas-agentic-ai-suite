@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    The canonical GRCh37 harmoniser: map columns, check against GRCh37 with GWASLab, QC, derive GRCh38 positions.
+# Inputs:  --input, --mapping, --study-config, --qc-profile, --reference-bundle, --legacy-root, --outdir, --output-prefix and options
+# Outputs: <prefix>.harmonized.tsv.gz (H1), .filtered.tsv.gz, .review.*.tsv.gz, .qc_metrics.json, .qc_steps.tsv, .metadata.yaml in --outdir
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import argparse

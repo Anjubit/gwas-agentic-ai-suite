@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Run the build resolver on the real-data build truth set and score the calls.
+# Inputs:  --manifest, --reference-registry, --reference-root, --resolver-root, --results, --markdown
+# Outputs: per-case results under --results and a Markdown summary at --markdown
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Run the unchanged authoritative build resolver on the RQ1 real-data truth set."""
 
 from __future__ import annotations

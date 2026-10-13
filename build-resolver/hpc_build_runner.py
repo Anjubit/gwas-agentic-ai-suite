@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Copy the first rows of a summary-statistics file from an HPC host over SSH and run the build agent locally.
+# Inputs:  remote file path, --name, optional --rows/--sample-size; GWAS_HPC_HOST, GWAS_BUILD_AGENT_EXECUTABLE, GWAS_BUILD_REFERENCE_ROOT
+# Outputs: ~/gwas-build-agent-data/results/<name>/ (build JSON and HTML report)
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 import argparse
 import os
 import shlex

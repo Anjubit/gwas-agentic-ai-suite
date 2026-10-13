@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Reference-bundle readiness check for one named profile.
+# Inputs:  --reference-bundle, --output-dir, optional --profile and --json-out
+# Outputs: readiness report on stdout and optionally at --json-out
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import argparse

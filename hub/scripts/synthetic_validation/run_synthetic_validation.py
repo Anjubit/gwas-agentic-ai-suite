@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Synthetic end-to-end validation: prepare planted data, run the real tools with the baseline Supervisor, evaluate.
+# Inputs:  stage (prepare | run | evaluate); optional --out, --run-id, --no-exclusion-cases; GWAS_* variables
+# Outputs: run directory (default results/synthetic_validation/) with truth set, run outputs, evaluation report and SHA256SUMS
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """SYNTHETIC end-to-end validation: real deterministic tools + Phase 3 Supervisor (deterministic baseline).
 
 SYNTHETIC VALIDATION DATA — NOT REAL BIOLOGICAL DATA. This is orchestration and software validation

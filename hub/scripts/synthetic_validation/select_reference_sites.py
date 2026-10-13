@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Select real GRCh37 reference sites for the synthetic validation data (harmoniser environment).
+# Inputs:  --grch37-table, --grch38-table, --fasta, --dbsnp, --out
+# Outputs: selected-site table at --out
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Select real GRCh37 reference sites for SYNTHETIC validation data (read-only, deterministic).
 
 Run with the harmoniser environment (pysam):

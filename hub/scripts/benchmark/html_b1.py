@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Build the self-contained HTML view of the B1 benchmark.
+# Inputs:  output HTML path, primary and secondary summary.json, figures directory, BENCHMARK_B1.md
+# Outputs: one HTML file
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Self-contained deterministic HTML view of the B1 benchmark (docs/validation/BENCHMARK_B1.html).
 
 Usage:

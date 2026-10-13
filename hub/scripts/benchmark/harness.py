@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    B1 benchmark helper module: rebuild a frozen checkpoint and record one Supervisor decision.
+# Inputs:  imported by run_b1.py (gold labels, provider)
+# Outputs: per-call records returned to run_b1.py
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """B1 decision-benchmark harness: one Supervisor decision at a frozen checkpoint, recorded per call.
 
 No decision logic lives here. A checkpoint is rebuilt for every call from the gold file: the real Supervisor

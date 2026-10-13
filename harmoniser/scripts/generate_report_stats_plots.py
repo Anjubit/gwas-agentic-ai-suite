@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Compute report statistics and draw QC plots from a harmonised (filtered) output.
+# Inputs:  --filtered-tsv, --metadata-yaml, optional --outdir and --output-prefix
+# Outputs: <prefix>.report_stats.json and Q-Q, Manhattan, beta, EAF and p-value plots
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import argparse

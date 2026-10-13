@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Run harmonize_gwas.py from a JSON job specification (used by the PBS template).
+# Inputs:  JOB_SPEC.json
+# Outputs: whatever harmonize_gwas.py writes; its exit code
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import json

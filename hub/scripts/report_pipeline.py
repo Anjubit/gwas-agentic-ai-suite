@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Render the full pipeline HTML report for a finished run (read-only on the run).
+# Inputs:  run directory; --html path; optional --json, --ld-recheck JSON, --generated-at
+# Outputs: HTML report (and optional JSON) at the given paths
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Render the full pipeline HTML report for a finalised run (post-run; the run directory is not modified).
 
 Usage:

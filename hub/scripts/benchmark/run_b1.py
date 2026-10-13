@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Run the B1 Supervisor decision benchmark over the frozen checkpoints.
+# Inputs:  --provider (repeatable), --repeats, optional --cloud-approval/--out/--num-predict/--condition; APPROVED gold labels
+# Outputs: run directory under results/benchmark/ (rows.jsonl, manifest.json, per-call decision logs)
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Run the B1 decision benchmark (requires APPROVED gold labels). Outputs go under results/benchmark/ (gitignored).
 
 Usage:

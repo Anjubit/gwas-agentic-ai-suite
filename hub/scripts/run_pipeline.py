@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Run one governed build -> harmonise pass without the Supervisor.
+# Inputs:  run_config YAML; optional --run-id and --results; GWAS_BUILD_AGENT_ROOT, GWAS_HARMONISER_*, GWAS_HARMONISATION_REFERENCE_ROOT
+# Outputs: run directory <results>/<run_id>/ with build resolution, H1/H2 and manifest
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Run one governed build -> harmonise pass from a run_config.v1 YAML into results/<run_id>/.
 
 Environment: GWAS_BUILD_AGENT_ROOT, GWAS_HARMONISER_ROOT, GWAS_HARMONISER_PYTHON,

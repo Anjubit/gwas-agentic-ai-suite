@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Score a recorded B1 run offline (no model is called).
+# Inputs:  a results/benchmark/<run> directory
+# Outputs: summary.json and scored rows in that directory
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Offline B1 scoring from a recorded run directory (pure Python; no model is called).
 
 Usage:  .venv/bin/python scripts/benchmark/score_b1.py results/benchmark/<run>

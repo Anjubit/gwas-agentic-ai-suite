@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Safe wrapper: build-resolution and readiness checks, then run_canonical_grch37.py with a run contract.
+# Inputs:  --input, --mapping, --study-config, --qc-profile, --reference-bundle, --outdir, --output-prefix, optional --legacy-root
+# Outputs: status.json, run_manifest.json and wrapper.log in --outdir, plus the runner's outputs; JSON summary on stdout
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import argparse

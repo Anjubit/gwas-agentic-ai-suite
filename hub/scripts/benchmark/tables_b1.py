@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Print the Markdown tables of BENCHMARK_B1.md from scored summaries.
+# Inputs:  one or more summary.json files
+# Outputs: Markdown tables on stdout
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Markdown tables for BENCHMARK_B1.md, generated from scored summary.json files (no hand-copied numbers).
 
 Usage:  .venv/bin/python scripts/benchmark/tables_b1.py SUMMARY.json [SECONDARY_SUMMARY.json ...]

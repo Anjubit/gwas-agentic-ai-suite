@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Fail-fast environment and reference-bundle readiness checks.
+# Inputs:  --reference-bundle, --output-dir
+# Outputs: PASS/FAIL lines on stdout; non-zero exit on failure
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import argparse

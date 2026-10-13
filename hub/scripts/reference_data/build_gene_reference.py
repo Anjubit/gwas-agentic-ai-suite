@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Build the post-GWAS gene-interval table from an Ensembl GTF.
+# Inputs:  GTF.gz path, output TSV path
+# Outputs: gene-interval TSV and <out>.report.json beside it
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Build the gene-interval table from an Ensembl GTF (deterministic; writes <out>.report.json beside it).
 
 Usage:  .venv/bin/python scripts/reference_data/build_gene_reference.py GTF.gz OUT.tsv

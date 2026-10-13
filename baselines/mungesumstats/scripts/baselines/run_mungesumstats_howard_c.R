@@ -1,4 +1,10 @@
 #!/usr/bin/env Rscript
+# ----------------------------------------------------------------------------
+# What:    Diagnostic MungeSumstats run (c): as run (a) but with infer_eff_direction = FALSE.
+# Inputs:  GWAS_BUILD_HOWARD_INPUT; the isolated R library (R_LIBS_USER)
+# Outputs: results/baselines/howard_mss_diagnostic_c.tsv and its log folder
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 
 input_path <- Sys.getenv("GWAS_BUILD_HOWARD_INPUT")
 if (!nzchar(input_path)) stop("GWAS_BUILD_HOWARD_INPUT is not set; source setup_env.sh")

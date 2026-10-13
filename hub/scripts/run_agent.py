@@ -1,4 +1,10 @@
 #!/usr/bin/env python3
+# ----------------------------------------------------------------------------
+# What:    Run one governed Supervisor session (baseline or Ollama provider) with the real tools.
+# Inputs:  run_config YAML; --provider, --run-id, --results, optional --model/--policy/--postgwas-config; GWAS_* tool and reference variables
+# Outputs: run directory under --results (supervisor/final_report.html/.json, run_manifest.json, decisions.jsonl); JSON summary on stdout
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 """Run one governed Supervisor session with REAL tools from a run_config.v1 YAML (thin wrapper, no new logic).
 
 Usage:

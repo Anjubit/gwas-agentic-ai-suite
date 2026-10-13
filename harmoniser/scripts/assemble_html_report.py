@@ -1,3 +1,9 @@
+# ----------------------------------------------------------------------------
+# What:    Assemble the static HTML harmonisation report from existing artifacts.
+# Inputs:  --report-stats-json, --metadata-yaml, optional --outdir and --output-prefix
+# Outputs: <prefix>.report.html
+# Listed in docs/SCRIPTS.md (gwas-agentic-ai-suite).
+# ----------------------------------------------------------------------------
 from __future__ import annotations
 
 import argparse
