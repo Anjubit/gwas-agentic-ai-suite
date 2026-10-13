@@ -40,3 +40,5 @@ work/
 # Generated analysis results
 results/
 .Rhistory
+# Rendered by setup_env.sh from reference-bundle.anju.template.yaml (machine-specific paths)
+reference_bundles/reference-bundle.anju.yaml

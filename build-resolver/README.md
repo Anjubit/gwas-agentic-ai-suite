@@ -1,3 +1,5 @@
+Part of gwas-agentic-ai-suite; see root README.
+
 # GWAS Build Agent
 
 A standalone, deterministic and reference-backed tool for resolving the genome assembly used by human GWAS summary-statistics files.

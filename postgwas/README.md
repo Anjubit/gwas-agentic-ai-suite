@@ -1,3 +1,5 @@
+Part of gwas-agentic-ai-suite; see root README.
+
 # GWAS Post-GWAS
 
 `gwas-postgwas` is a deterministic Python package for turning harmonised GWAS summary statistics into LD-defined loci, build-matched variant annotations, positional gene evidence, and a transparent candidate-gene ranking.

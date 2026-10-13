@@ -1,3 +1,5 @@
+Part of gwas-agentic-ai-suite; see root README.
+
 # GWAS Harmonization
 
 Python-first workflow for normalizing, harmonizing, QC-reviewing, and reporting public human GWAS summary statistics.

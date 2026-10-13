@@ -1,3 +1,5 @@
+Part of gwas-agentic-ai-suite; see root README.
+
 # Literature Evidence Agent v0.2 — Ollama-first
 
 This version adds local Ollama synthesis and optional cloud-provider benchmarking to the provenance-aware v0.1 retrieval package.

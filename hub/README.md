@@ -1,3 +1,5 @@
+Part of gwas-agentic-ai-suite; see root README.
+
 # GWAS Agentic AI
 
 This repository is the **Phase-1 architectural foundation** for a Master's research project on bounded, tool-grounded agentic AI for GWAS and post-GWAS analysis. It defines contracts, safety boundaries, provenance, execution boundaries, benchmark plans, and migration gates. It is not an end-to-end scientific pipeline and is not production-ready.

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the thesis it accompanies."
+title: "gwas-agentic-ai-suite: GWAS summary-statistics preparation with a bounded AI Supervisor and deterministic tools"
+version: v1.0-thesis
+type: software
+authors:
+  - given-names: "Anj"
+    family-names: "[CONFIRM full name]"
+    affiliation: "The University of Queensland; QIMR Berghofer"
+# No licence has been chosen yet; all rights reserved until one is added.
