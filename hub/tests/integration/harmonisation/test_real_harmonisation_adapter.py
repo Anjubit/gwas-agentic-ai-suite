@@ -130,19 +130,24 @@ def test_real_grch37_adapter_boundary(tmp_path):
     assert float(corrected["beta"]) == pytest.approx(0.0220188750943)
     assert float(corrected["effect_allele_frequency"]) == pytest.approx(0.16725898)
     assert manifest.run_flags == {"palindrome_eaf_rule": False, "sample_size_source": "study_level_fallback"}
-    pin_warning = next(item for item in manifest.warnings if item.startswith("tool_pin="))
-    pin = json.loads(pin_warning.removeprefix("tool_pin="))
-    pinned = load_tool_pins()["gwas-harmonization-main"]
-    assert pin["tool"] == "gwas-harmonization-main" and pin["tag"] == pinned["tag"]
-    assert pin["pinned_commit"] == pinned["commit"] and pin["matches_pin"] is True
-    tree_dirty = bool(
-        subprocess.run(["git", "status", "--porcelain"], cwd=root, capture_output=True, text=True).stdout.strip()
-    )
-    assert ("harmoniser_git_dirty=true" in manifest.warnings) is tree_dirty
+    # Pin identity needs the harmoniser as its own Git checkout; inside gwas-agentic-ai-suite it is a folder.
+    is_checkout = (root / ".git").exists()
+    if is_checkout:
+        pin_warning = next(item for item in manifest.warnings if item.startswith("tool_pin="))
+        pin = json.loads(pin_warning.removeprefix("tool_pin="))
+        pinned = load_tool_pins()["gwas-harmonization-main"]
+        assert pin["tool"] == "gwas-harmonization-main" and pin["tag"] == pinned["tag"]
+        assert pin["pinned_commit"] == pinned["commit"] and pin["matches_pin"] is True
+        tree_dirty = bool(
+            subprocess.run(["git", "status", "--porcelain"], cwd=root, capture_output=True, text=True).stdout.strip()
+        )
+        assert ("harmoniser_git_dirty=true" in manifest.warnings) is tree_dirty
 
     gate_warning = next(item for item in manifest.warnings if item.startswith("drop_gate="))
     gate = json.loads(gate_warning.removeprefix("drop_gate="))
     assert ("drop_gate_requires_review=true" in manifest.warnings) is gate["requires_review"]
+    if not is_checkout:
+        pytest.skip(f"tool-pin identity not checked: {root} is not a Git checkout")
 
 
 def test_real_adapter_keeps_per_variant_sample_size_through_h2(tmp_path):

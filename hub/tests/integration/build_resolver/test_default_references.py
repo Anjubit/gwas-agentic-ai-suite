@@ -52,7 +52,9 @@ def _write_refs(tmp_path: Path) -> tuple[str, str, int]:
     return hashlib.sha256(content37).hexdigest(), hashlib.sha256(content38).hexdigest(), len(content37)
 
 
-def test_loader_returns_checksummed_paired_references(tmp_path):
+def test_loader_returns_checksummed_paired_references(tmp_path, monkeypatch):
+    # The registry's default_root is under test; an exported root would override it.
+    monkeypatch.delenv("GWAS_BUILD_REFERENCE_ROOT", raising=False)
     sha37, sha38, size = _write_refs(tmp_path)
     grch37, grch38 = load_build_references(_registry(tmp_path, sha37=sha37, sha38=sha38, size=size))
     assert (grch37.genome_build, grch38.genome_build) == (GenomeBuild.GRCH37, GenomeBuild.GRCH38)
@@ -98,7 +100,9 @@ def _registry_with_index(tmp_path: Path, sha37: str, sha38: str, size: int) -> P
     return path
 
 
-def test_loader_prefers_the_registered_position_index(tmp_path):
+def test_loader_prefers_the_registered_position_index(tmp_path, monkeypatch):
+    # The registry's default_root is under test; an exported root would override it.
+    monkeypatch.delenv("GWAS_BUILD_REFERENCE_ROOT", raising=False)
     sha37, sha38, size = _write_refs(tmp_path)
     grch37, grch38 = load_build_references(_registry_with_index(tmp_path, sha37, sha38, size))
     assert grch37.path == tmp_path / "r37.gbaidx"
@@ -108,7 +112,9 @@ def test_loader_prefers_the_registered_position_index(tmp_path):
     assert grch38.identity.metadata["index_of"] == "r38.tsv"
 
 
-def test_loader_can_fall_back_to_the_source_table(tmp_path):
+def test_loader_can_fall_back_to_the_source_table(tmp_path, monkeypatch):
+    # The registry's default_root is under test; an exported root would override it.
+    monkeypatch.delenv("GWAS_BUILD_REFERENCE_ROOT", raising=False)
     sha37, sha38, size = _write_refs(tmp_path)
     grch37, _ = load_build_references(_registry_with_index(tmp_path, sha37, sha38, size), use_index=False)
     assert grch37.path == tmp_path / "r37.tsv"
