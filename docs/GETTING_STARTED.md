@@ -114,7 +114,17 @@ cd hub
 PYTHONPATH="$PWD:$PWD/src" .venv/bin/python -m pytest -q -ra
 ```
 
-TESTS_PLACEHOLDER
+With all variables set (references, PLINK, the Howard input and existing tool
+environments), the suite run of 2026-10-13 gave **641 passed, 14 skipped, 0 failed**.
+Expected skips:
+
+- 4 × `test_tool_pins.py` and 1 × `test_real_grch37_adapter_boundary`: the tool folders
+  are not separate Git checkouts, so pinned-commit identity cannot be checked here.
+- 4 × reviewed coordinate cases, 1 × finished Howard report run, 1 × live PubMed/Europe PMC,
+  1 × live Ollama model, 1 × LD panel and 1 × VEP: optional external prerequisites that
+  need explicit opt-in or reviewed configuration.
+
+Without the references or the Howard input, more tests skip; none should fail.
 
 Each tool folder also has its own tests (`cd <folder> && .venv/bin/python -m pytest -q`).
 

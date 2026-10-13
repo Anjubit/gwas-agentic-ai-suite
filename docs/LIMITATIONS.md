@@ -62,8 +62,8 @@ tool folders. They apply to the `v1.0-thesis` code in this repository.
 ## Repository-level
 
 - The tool folders are not separate Git checkouts, so the hub's runtime tool-pin check
-  reports `matches_pin: false`, and one hub test that asserts a matching pin fails in this
-  layout (see [GETTING_STARTED](GETTING_STARTED.md#tests)).
+  reports `matches_pin: false`, and the pin-identity tests skip in this layout (see
+  [GETTING_STARTED](GETTING_STARTED.md#5-tests)).
 - Run provenance completeness was assessed as PARTIAL in the Howard run-e audit (no
   manual-intervention ledger; some reference identities marked `MANUAL_PIN_RECOMMENDED`).
 - No licence has been chosen yet.
