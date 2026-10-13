@@ -23,7 +23,9 @@ Source URLs recorded in the extraction manifest:
 - GCST90270927 harmonised file: `https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90270001-GCST90271000/GCST90270927/harmonised/GCST90270927.h.tsv.gz`
 - GCST003766 author file: `https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST003001-GCST004000/GCST003766/SWB_Full.txt.gz`
 
-Licence of the GCST90270927 files: [CONFIRM] (not recorded in the manifests).
+Licence of the GCST90270927 files: CC0 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/), as shown in the GWAS Catalog study
+record (`terms_of_license`, checked 2026-10-13).
 
 ## How the extracts were made
 
@@ -53,7 +55,7 @@ this repository. Extraction method not recorded; the file has 10,001 lines (head
 
 | Item | Why it is excluded | How to get it |
 |---|---|---|
-| Howard 2019 data and anything derived row by row from it | The summary statistics are distributed under the data provider's terms and are not redistributed here. The hub's per-variant post-GWAS records (`HOWARD_POSTGWAS_POSITIONAL.md/.json`, `HOWARD_PIPELINE_REPORT.html`) list Howard lead variants with p-values and betas, so they were also left out. | Obtain Howard et al. 2019 from the original data provider under its terms ([CONFIRM] download location), create the 10,000-row extract, and check its SHA256 matches `ae0e96fa…6ad2`. Set `GWAS_BUILD_HOWARD_INPUT`. The excluded records stay in the hub source repository at `v1.0-thesis`. |
+| Howard 2019 data and anything derived row by row from it | The summary statistics are distributed under the data provider's terms and are not redistributed here. The hub's per-variant post-GWAS records (`HOWARD_POSTGWAS_POSITIONAL.md/.json`, `HOWARD_PIPELINE_REPORT.html`) list Howard lead variants with p-values and betas, so they were also left out. | University of Edinburgh DataShare, Howard et al. (2019), https://doi.org/10.7488/ds/2458 (licence shown: CC BY 4.0). Not redistributed here; download it from the source, create the 10,000-row extract, and check its SHA256 matches `ae0e96fa…6ad2`. Set `GWAS_BUILD_HOWARD_INPUT`. The excluded records stay in the hub source repository at `v1.0-thesis`. |
 | Study Y extract `study_y_author_chr1_10000.tsv` (GCST003766, SSGAC) | Licence for redistribution not yet confirmed. | Run `hub/scripts/validation/extract_build_real_testset.py --output-dir <dir>` (it writes all extracts, including study_y); the expected SHA256 is `547047d0948994e9cbcfc3fd957782e5b724a64cf66fda115367f30f451f5f48` (`hub/benchmarks/truth_sets/build_real/manifest.yaml`). Place the file at `hub/benchmarks/truth_sets/build_real/` to run the study_y configs. |
 | All run outputs (`results/`, `outputs/` folders of every tool) | Generated data; they can contain absolute paths and row-level data. | Re-run the pipeline; validation records carry the checksums to compare against. |
 | Reference files (FASTA, dbSNP, LD panels, gene intervals, build tables) | Large third-party files. | See [REFERENCE_DATA.md](REFERENCE_DATA.md). |
