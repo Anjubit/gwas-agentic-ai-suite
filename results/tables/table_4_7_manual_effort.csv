@@ -1,0 +1,7 @@
+Stage,Conventional (MungeSumstats),Framework
+One-off installation,"25 min (16 command batches, 8 decisions; 7.74 GiB)",not logged
+Per-run configuration and verification,"2 min 42 s (1 min 55 s configuration + 47 s verification); 10 command batches, 5 decisions",0 min; 0 decisions unless human review is requested
+Automated runtime,"original runs (a) 137.519 s, (b) 154.398 s; corrected runs c-fixed 107.363 s, d-fixed 61.682 s",71 s (harmoniser)
+Post-run checking / comparison,"7 min 19 s (15 command batches, 6 decisions)",not logged
+"Baseline correction (configuration error, 13 October 2026)","5 min 24 s (14:40:36–14:46:00), including 2 min 49 s of automated MungeSumstats runtime; 8 command batches and 2 decisions",not applicable
+Commands run,"41 command batches (16 + 10 + 15), plus the correction (see above)",1 (run_agent.py)

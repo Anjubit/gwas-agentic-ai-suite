@@ -1,0 +1,11 @@
+Rank,Gene symbol,Ensembl gene ID,Biotype,Evidence tier,Minimum distance to lead (bp)
+1,NEGR1,ENSG00000172260,protein_coding,tier_2_direct_overlap,0
+2,RP4-660H19.1,ENSG00000225087,lincRNA,tier_2_direct_overlap,0
+3,RP11-262K1.1,ENSG00000227016,lincRNA,tier_2_direct_overlap,0
+4,RPL31P12,ENSG00000227207,pseudogene,tier_3_nearest_gene,"45,235"
+5,RP4-598G3.1,ENSG00000233973,lincRNA,tier_3_nearest_gene,"103,017"
+6,RN7SKP19,ENSG00000251825,misc_RNA,tier_3_nearest_gene,"11,298"
+7,GDI2P2,ENSG00000233994,pseudogene,tier_4_proximity_only,"71,905"
+8,RNU6-1246P,ENSG00000212366,snRNA,tier_4_proximity_only,"48,760"
+9,KRT8P21,ENSG00000229636,pseudogene,tier_4_proximity_only,"96,871"
+10,RP4-788P17.1,ENSG00000223479,lincRNA,tier_4_proximity_only,"161,001"

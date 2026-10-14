@@ -1,0 +1,107 @@
+{
+  "artifacts": {
+    "study_x37_controlled": {
+      "path": "benchmarks/truth_sets/build_real/study_x37_controlled_chr1_10000.tsv",
+      "row_count": 10000,
+      "sha256": "3e9faa88641a68630ecaeb116532d8440812bef812e97547b561fc1ad55acd80",
+      "size_bytes": 1157246
+    },
+    "study_x37_raw": {
+      "path": "benchmarks/truth_sets/build_real/study_x37_raw_chr1_10000.tsv",
+      "row_count": 10000,
+      "sha256": "7db5a41330e9605f78bfc29da80d5ac2390b3bbce3251606a1b51d83dc3c3110",
+      "size_bytes": 708437
+    },
+    "study_x38_controlled": {
+      "path": "benchmarks/truth_sets/build_real/study_x38_controlled_chr1_10000.tsv",
+      "row_count": 10000,
+      "sha256": "80fcb7691bba23155be3daa395691a6ad8ad400d10566bf8d3a370e4be5920bf",
+      "size_bytes": 1157204
+    },
+    "study_x_mixed_build": {
+      "path": "benchmarks/truth_sets/build_real/study_x_mixed_build_50_50.tsv",
+      "row_count": 10000,
+      "sha256": "12e7fc3bf31a73ba40da99d14967a4d8488f5c756472caba81874ad8e35a60cc",
+      "size_bytes": 1157549
+    },
+    "study_x_rsid_only": {
+      "path": "benchmarks/truth_sets/build_real/study_x_rsid_only.tsv",
+      "row_count": 10000,
+      "sha256": "3cea22d38b8979d9d78e66e9b9e7279854fcf764a6660818ec91254f91029c47",
+      "size_bytes": 1058643
+    },
+    "study_y_author_grch37": {
+      "path": "benchmarks/truth_sets/build_real/study_y_author_chr1_10000.tsv",
+      "row_count": 10000,
+      "sha256": "547047d0948994e9cbcfc3fd957782e5b724a64cf66fda115367f30f451f5f48",
+      "size_bytes": 535838
+    }
+  },
+  "counts": {
+    "mixed_grch37_rows": 5000,
+    "mixed_grch38_rows": 5000,
+    "mixed_unmatched_rows_retained_as_grch37": 89,
+    "study_x_author": {
+      "chr1_rows_examined": 11006,
+      "invalid_allele": 1006,
+      "rows_examined": 11006,
+      "selected": 10000
+    },
+    "study_x_harmonised": {
+      "chr1_rows_examined": 1021444,
+      "hm_code_counts": {
+        "10": 5854,
+        "11": 2766,
+        "5": 668,
+        "6": 623
+      },
+      "hm_coordinate_conversion_counts": {
+        "lo": 9911
+      },
+      "matched": 9911,
+      "matched_failed_harmonisation_code": 0,
+      "matched_missing_harmonised_coordinate": 0,
+      "matched_missing_or_invalid_rsid": 0,
+      "missing": 89,
+      "rows_examined": 1021445,
+      "stopped_at_chr1_end": 1,
+      "unmatched_variant_ids_count": 89
+    },
+    "study_y_author": {
+      "chr1_rows_examined": 10000,
+      "not_chr1": 140104,
+      "rows_examined": 150104,
+      "selected": 10000
+    }
+  },
+  "created_at": "2026-10-06T06:46:02.229953+00:00",
+  "schema_version": "build_real_extraction.v1",
+  "selection_rule": {
+    "mixed_build": "the first 5000 source-order rows with an observed Catalog harmonised coordinate receive their GRCh38 coordinates; all other rows retain GRCh37 coordinates; every non-coordinate field and all 10000 source rows remain unchanged",
+    "rsid_only": "controlled Study X37 subset with chromosome and base_pair_location removed",
+    "study_x_author": "first 10000 source-order chr1 rows with unique source variant_id, positive integer position, ACGT alleles, finite beta/SE, EAF and p-value in [0,1]",
+    "study_x_harmonised": "join the same source variant_ids in the sorted harmonised chr1 block until all are found or chr1 ends; backfill Catalog rsID with CATALOG_HARMONISED_BACKFILL provenance; preserve all author rows and use harmonised chromosome/base_pair_location without fallback",
+    "study_y_author": "first 10000 source-order chr1 rows satisfying the same validity conditions under the documented MarkerName/CHR/POS/A1/A2/EAF/Beta/SE/Pval mapping",
+    "x37_raw": "exact selected author columns and values; no rsID augmentation"
+  },
+  "sources": {
+    "study_x_author": {
+      "size_bytes": 306512157,
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90270001-GCST90271000/GCST90270927/GCST90270927.tsv.gz"
+    },
+    "study_x_harmonised": {
+      "size_bytes": 400479641,
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90270001-GCST90271000/GCST90270927/harmonised/GCST90270927.h.tsv.gz"
+    },
+    "study_y_author": {
+      "size_bytes": 35719504,
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST003001-GCST004000/GCST003766/SWB_Full.txt.gz"
+    }
+  },
+  "suite_redaction": {
+    "removed": "counts.study_x_harmonised.unmatched_variant_ids (per-variant IDs)",
+    "replaced_by": "counts.study_x_harmonised.unmatched_variant_ids_count",
+    "original": "gwas-agentic-ai@v1.0-thesis:benchmarks/truth_sets/build_real/extraction_manifest.json",
+    "original_sha256": "3271bed7e44b7f48c8819977a2a3bc993e0416744f19ea67160627dca1097c6d"
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "Howard 2019": {
+  "H2 (analysis-ready)": 8378,
+  "Palindromic (strand-ambiguous)": 1488,
+  "dbSNP mismatch": 73,
+  "Palindromic (strand-ambiguous) + dbSNP mismatch": 15,
+  "dbSNP no match": 46
+ },
+ "x37 (GCST90270927)": {
+  "H2 (analysis-ready)": 8638,
+  "Palindromic (strand-ambiguous)": 1290,
+  "Palindromic (strand-ambiguous) + Multiallelic-style": 15,
+  "Multiallelic-style": 53,
+  "dbSNP mismatch": 2,
+  "Palindromic (strand-ambiguous) + dbSNP mismatch": 2
+ },
+ "study_y (GCST003766)": {
+  "H2 (analysis-ready)": 8498,
+  "Palindromic (strand-ambiguous)": 1496,
+  "dbSNP mismatch": 3,
+  "dbSNP no match": 3
+ }
+}

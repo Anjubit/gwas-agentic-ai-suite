@@ -1,6 +1,8 @@
 # Generated outputs and local data are never committed
 results/
 **/results/
+# Exception: the top-level aggregate thesis results (see results/README.md)
+!/results/
 outputs/
 **/outputs/
 data/

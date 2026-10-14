@@ -1,0 +1,9 @@
+ours_reason	mss_disposition	count
+PASS	PASS	4695
+PASS	non_biallelic_in_dbsnp155	3683
+dbsnp_mismatch	PASS	42
+dbsnp_mismatch	non_biallelic_in_dbsnp155	31
+dbsnp_mismatch+strand_ambiguous	strand_ambiguous	15
+dbsnp_no_match	alleles_do_not_match_reference	15
+dbsnp_no_match	unresolved_or_malformed_rsid	31
+strand_ambiguous	strand_ambiguous	1488

@@ -1,0 +1,242 @@
+{
+  "h1_rows": 10000,
+  "h2_pass_rows": 8378,
+  "h2_review_rows": 1622,
+  "h2_sha256": "423eb9656ecae40c7c6b383530fd58a8e7c2360bdb7065ef770818a92362fd1d",
+  "input_rows": 10000,
+  "input_sha256": "ae0e96fa7fc0791b59e1f2dc46463ab56702b793ec11ff74f572d3ee6d386ad2",
+  "ours_reason_counts": {
+    "PASS": 8378,
+    "dbsnp_mismatch": 73,
+    "dbsnp_mismatch+strand_ambiguous": 15,
+    "dbsnp_no_match": 46,
+    "strand_ambiguous": 1488
+  },
+  "ours_review_artifact_counts_nonexclusive": {
+    "dbsnp_mismatch": 88,
+    "dbsnp_no_match": 46,
+    "derived_liftover_unmapped": 0,
+    "duplicate_variant": 0,
+    "multiallelic_style": 0,
+    "reference_mismatch": 0,
+    "reference_unresolved": 0,
+    "strand_ambiguous": 1503
+  },
+  "ours_review_reason_combinations": {
+    "dbsnp_mismatch": 73,
+    "dbsnp_mismatch+strand_ambiguous": 15,
+    "dbsnp_no_match": 46,
+    "strand_ambiguous": 1488
+  },
+  "runs": {
+    "a": {
+      "cross_tab": [
+        {
+          "count": 4695,
+          "mss_disposition": "PASS",
+          "ours_reason": "PASS"
+        },
+        {
+          "count": 3683,
+          "mss_disposition": "non_biallelic_in_dbsnp155",
+          "ours_reason": "PASS"
+        },
+        {
+          "count": 42,
+          "mss_disposition": "PASS",
+          "ours_reason": "dbsnp_mismatch"
+        },
+        {
+          "count": 31,
+          "mss_disposition": "non_biallelic_in_dbsnp155",
+          "ours_reason": "dbsnp_mismatch"
+        },
+        {
+          "count": 6,
+          "mss_disposition": "PASS",
+          "ours_reason": "dbsnp_mismatch+strand_ambiguous"
+        },
+        {
+          "count": 9,
+          "mss_disposition": "non_biallelic_in_dbsnp155",
+          "ours_reason": "dbsnp_mismatch+strand_ambiguous"
+        },
+        {
+          "count": 15,
+          "mss_disposition": "alleles_do_not_match_reference",
+          "ours_reason": "dbsnp_no_match"
+        },
+        {
+          "count": 31,
+          "mss_disposition": "unresolved_or_malformed_rsid",
+          "ours_reason": "dbsnp_no_match"
+        },
+        {
+          "count": 683,
+          "mss_disposition": "PASS",
+          "ours_reason": "strand_ambiguous"
+        },
+        {
+          "count": 805,
+          "mss_disposition": "non_biallelic_in_dbsnp155",
+          "ours_reason": "strand_ambiguous"
+        }
+      ],
+      "mss_disposition_counts": {
+        "PASS": 5426,
+        "alleles_do_not_match_reference": 15,
+        "non_biallelic_in_dbsnp155": 4528,
+        "unresolved_or_malformed_rsid": 31
+      },
+      "mss_output_identifier_corrections": 48,
+      "set_counts": {
+        "mss_only": 731,
+        "neither": 891,
+        "ours_only": 3683,
+        "shared": 4695
+      },
+      "shared_metrics": {
+        "abs_beta_magnitude_diff_gt_1e-12": 0,
+        "abs_beta_magnitude_diff_max": 5.009881398621019e-14,
+        "abs_beta_magnitude_diff_mean": 1.0710529494861244e-14,
+        "allele_relation_counts": {
+          "exact": 4695
+        },
+        "beta_value_relation_counts": {
+          "both_zero": 15,
+          "negated": 4680
+        },
+        "discrepancy_rows": 4695,
+        "distinct_case_control_pairs": 140,
+        "eaf_compared": 4695,
+        "eaf_diff_gt_1e-6": 4692,
+        "eaf_diff_max": 0.991999992,
+        "eaf_value_relation_counts": {
+          "complement": 4692,
+          "same_and_complement_at_0.5": 3
+        },
+        "effect_allele_equivalent_count": 4695,
+        "mss_columns_include_neff": false,
+        "mss_columns_include_total_n": false,
+        "n_cases_agree": 4695,
+        "n_controls_agree": 4695,
+        "opposite_effect_reorientation_beta_sign_agree": 4695,
+        "opposite_effect_reorientation_beta_sign_compared": 4695,
+        "opposite_effect_reorientation_eaf_diff_gt_1e-6": 0,
+        "opposite_effect_reorientation_eaf_diff_max": 6.62127259687395e-08,
+        "oriented_beta_sign_agree": 15,
+        "oriented_beta_sign_compared": 4695,
+        "ours_neff_matches_case_control_formula": 4695,
+        "ours_total_n_equals_cases_plus_controls": 4695,
+        "p_compared": 4695,
+        "p_diff_gt_1e-12": 0,
+        "p_diff_max": 0.0,
+        "shared": 4695
+      },
+      "strand_ambig_filter": false
+    },
+    "b": {
+      "cross_tab": [
+        {
+          "count": 4695,
+          "mss_disposition": "PASS",
+          "ours_reason": "PASS"
+        },
+        {
+          "count": 3683,
+          "mss_disposition": "non_biallelic_in_dbsnp155",
+          "ours_reason": "PASS"
+        },
+        {
+          "count": 42,
+          "mss_disposition": "PASS",
+          "ours_reason": "dbsnp_mismatch"
+        },
+        {
+          "count": 31,
+          "mss_disposition": "non_biallelic_in_dbsnp155",
+          "ours_reason": "dbsnp_mismatch"
+        },
+        {
+          "count": 15,
+          "mss_disposition": "strand_ambiguous",
+          "ours_reason": "dbsnp_mismatch+strand_ambiguous"
+        },
+        {
+          "count": 15,
+          "mss_disposition": "alleles_do_not_match_reference",
+          "ours_reason": "dbsnp_no_match"
+        },
+        {
+          "count": 31,
+          "mss_disposition": "unresolved_or_malformed_rsid",
+          "ours_reason": "dbsnp_no_match"
+        },
+        {
+          "count": 1488,
+          "mss_disposition": "strand_ambiguous",
+          "ours_reason": "strand_ambiguous"
+        }
+      ],
+      "mss_disposition_counts": {
+        "PASS": 4737,
+        "alleles_do_not_match_reference": 15,
+        "non_biallelic_in_dbsnp155": 3714,
+        "strand_ambiguous": 1503,
+        "unresolved_or_malformed_rsid": 31
+      },
+      "mss_output_identifier_corrections": 42,
+      "set_counts": {
+        "mss_only": 42,
+        "neither": 1580,
+        "ours_only": 3683,
+        "shared": 4695
+      },
+      "shared_metrics": {
+        "abs_beta_magnitude_diff_gt_1e-12": 0,
+        "abs_beta_magnitude_diff_max": 5.009881398621019e-14,
+        "abs_beta_magnitude_diff_mean": 1.0710529494861244e-14,
+        "allele_relation_counts": {
+          "exact": 4695
+        },
+        "beta_value_relation_counts": {
+          "both_zero": 15,
+          "negated": 4680
+        },
+        "discrepancy_rows": 4695,
+        "distinct_case_control_pairs": 140,
+        "eaf_compared": 4695,
+        "eaf_diff_gt_1e-6": 4692,
+        "eaf_diff_max": 0.991999992,
+        "eaf_value_relation_counts": {
+          "complement": 4692,
+          "same_and_complement_at_0.5": 3
+        },
+        "effect_allele_equivalent_count": 4695,
+        "mss_columns_include_neff": false,
+        "mss_columns_include_total_n": false,
+        "n_cases_agree": 4695,
+        "n_controls_agree": 4695,
+        "opposite_effect_reorientation_beta_sign_agree": 4695,
+        "opposite_effect_reorientation_beta_sign_compared": 4695,
+        "opposite_effect_reorientation_eaf_diff_gt_1e-6": 0,
+        "opposite_effect_reorientation_eaf_diff_max": 6.62127259687395e-08,
+        "oriented_beta_sign_agree": 15,
+        "oriented_beta_sign_compared": 4695,
+        "ours_neff_matches_case_control_formula": 4695,
+        "ours_total_n_equals_cases_plus_controls": 4695,
+        "p_compared": 4695,
+        "p_diff_gt_1e-12": 0,
+        "p_diff_max": 0.0,
+        "shared": 4695
+      },
+      "strand_ambig_filter": true
+    }
+  },
+  "strand_filter_explanation": {
+    "already_removed_as_non_biallelic_in_run_a": 814,
+    "logged_strand_ambiguous": 1503,
+    "other_run_a_dispositions": {},
+    "passed_run_a_then_removed_run_b": 689
+  }
+}

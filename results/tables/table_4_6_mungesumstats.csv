@@ -1,0 +1,16 @@
+Disposition,Framework,MungeSumstats c-fixed (strand_ambig_filter=FALSE),MungeSumstats d-fixed (strand_ambig_filter=TRUE)
+Analysis-ready output (PASS),"8,378","5,426","4,737"
+Review (framework) / removed (MSS),"1,622","4,574","5,263"
+  of which: non-biallelic in dbSNP155,—,"4,528","3,714"
+  of which: strand-ambiguous,"1,503",filter off,"1,503"
+  of which: allele does not match reference,—,15,15
+  of which: unresolved/malformed rsID,—,31,31
+Total rows accounted for,"10,000","10,000","10,000"
+Shared PASS variants compared with framework H2,—,"4,695","4,695"
+Framework-only PASS,—,"3,683","3,683"
+MSS-only PASS,—,731,42
+Effect-allele label agreement (shared),—,"4,695 / 4,695","4,695 / 4,695"
+Beta sign agreement (MSS A2 = effect allele),—,"4,695 / 4,695","4,695 / 4,695"
+FRQ = framework EAF (within 1e-6),—,"4,695 / 4,695","4,695 / 4,695"
+Max |beta| magnitude difference (shared),—,5.0e-14,5.0e-14
+Max p-value difference (shared),—,0.0,0.0

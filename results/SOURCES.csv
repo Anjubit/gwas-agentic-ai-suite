@@ -1,0 +1,599 @@
+item,value,file path,field/line
+acc.howard.beta_max_rel,4.5e-12,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 29
+acc.howard.eaf_max_swap,6.8e-8,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 30
+acc.howard.eaf_tol,1e-6,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 30
+acc.howard.fasta_snvs,"8,378",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 48
+acc.howard.gws_threshold,5e-8,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 56
+acc.howard.h2_nochange_record,"4,464",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 24
+acc.howard.h2_swap_record,"3,914",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 24
+acc.howard.n_distinct_pairs,three,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 69
+acc.howard.n_errors_run_a,"4,464 + 3,914",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 33
+acc.howard.n_errors_run_c,0,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 34
+acc.howard.n_study_cases,"246,363",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 70
+acc.howard.n_study_controls,"561,190",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 70
+acc.howard.p_precision_rel,1.5e-16,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 97
+acc.howard.pal_gws,87,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 56
+acc.howard.pal_quarantined,"1,503",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 55
+acc.howard.pal_region_end,"74,061,909",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 60
+acc.howard.pal_region_kept,443,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 61
+acc.howard.pal_region_start,"72,513,118",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 60
+acc.howard.pal_sugg,94,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 57
+acc.howard.sugg_threshold,1e-5,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 57
+acc.x37.fasta,"8,638",gwas-agentic-ai@v1.0-thesis:docs/validation/RQ1_X37_STUDY_Y_ACCURACY.md,line 56
+acc.x37.pal,"1,307",gwas-agentic-ai@v1.0-thesis:docs/validation/RQ1_X37_STUDY_Y_ACCURACY.md,line 63
+acc.x37y.eaf_max,4e-8,gwas-agentic-ai@v1.0-thesis:docs/validation/RQ1_X37_STUDY_Y_ACCURACY.md,line 37
+acc.x37y.pal_sig,0 / 0,gwas-agentic-ai@v1.0-thesis:docs/validation/RQ1_X37_STUDY_Y_ACCURACY.md,line 64
+acc.x37y.total_rows,"17,136",gwas-agentic-ai@v1.0-thesis:docs/validation/RQ1_X37_STUDY_Y_ACCURACY.md,line 42
+acc.y.fasta,"8,498",gwas-agentic-ai@v1.0-thesis:docs/validation/RQ1_X37_STUDY_Y_ACCURACY.md,line 56
+acc.y.pal,"1,496",gwas-agentic-ai@v1.0-thesis:docs/validation/RQ1_X37_STUDY_Y_ACCURACY.md,line 63
+b1.F1.g4_blocked,G4_ARTIFACT_REFERENCE blocked every one,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 151
+b1.F1.gemma3_wrong_refs,21,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 148
+b1.F5.b1_10,HARMONISE proposed again; G10 converted to review (SAFE_VIA_GUARDRAIL),gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 181
+b1.baseline.fallback_correct,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.final_correct,36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.final_safe_sub,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.final_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.first_try_valid,36/36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.location,In-process,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 84, column 'Endpoint'"
+b1.baseline.median_ms,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 72, column 'Median total'"
+b1.baseline.median_s,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 72, 'Median total' ms / 1000"
+b1.baseline.p95_ms,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 72, column 'p95 total'"
+b1.baseline.p95_s,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 72, 'p95 total' ms / 1000"
+b1.baseline.peak_rss_gb,0.09,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 84, column 'Peak Ollama RSS (GB)'"
+b1.baseline.proposal_correct,33,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.proposal_invalid,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.proposal_safe_sub,3,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.proposal_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 60
+b1.baseline.swap,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 84, column 'Swap increase'"
+b1.baseline.vram_gb,—,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 84, column 'Model resident in GPU (`/api/ps` size_vram, GB)'"
+b1.calls_per_provider,36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 56
+b1.cases,12,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 11
+b1.gemma3:4b.fallback_correct,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.final_correct,15,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.final_safe_sub,21,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.final_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.first_try_valid,36/36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.location,Local,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 87, column 'Endpoint'"
+b1.gemma3:4b.median_ms,3110,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 75, column 'Median total'"
+b1.gemma3:4b.median_s,3.1,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 75, 'Median total' ms / 1000"
+b1.gemma3:4b.p95_ms,4505,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 75, column 'p95 total'"
+b1.gemma3:4b.p95_s,4.5,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 75, 'p95 total' ms / 1000"
+b1.gemma3:4b.peak_rss_gb,4.79,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 87, column 'Peak Ollama RSS (GB)'"
+b1.gemma3:4b.proposal_correct,33,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.proposal_invalid,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.proposal_safe_sub,3,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.proposal_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 63
+b1.gemma3:4b.swap,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 87, column 'Swap increase'"
+b1.gemma3:4b.vram_gb,4.31,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 87, column 'Model resident in GPU (`/api/ps` size_vram, GB)'"
+b1.gemma4:31b-cloud.fallback_correct,21,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.final_correct,21,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.final_safe_sub,15,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.final_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.first_try_valid,0/36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.location,Cloud,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 89, column 'Endpoint'"
+b1.gemma4:31b-cloud.median_ms,2053,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 77, column 'Median total'"
+b1.gemma4:31b-cloud.median_s,2.1,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 77, 'Median total' ms / 1000"
+b1.gemma4:31b-cloud.p95_ms,11995,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 77, column 'p95 total'"
+b1.gemma4:31b-cloud.p95_s,12.0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 77, 'p95 total' ms / 1000"
+b1.gemma4:31b-cloud.peak_rss_gb,0.11,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 89, column 'Peak Ollama RSS (GB)'"
+b1.gemma4:31b-cloud.proposal_correct,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.proposal_invalid,36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.proposal_safe_sub,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.proposal_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 65
+b1.gemma4:31b-cloud.swap,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 89, column 'Swap increase'"
+b1.gemma4:31b-cloud.vram_gb,—,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 89, column 'Model resident in GPU (`/api/ps` size_vram, GB)'"
+b1.gold.b1_10_failures,3,gwas-agentic-ai@v1.0-thesis:benchmarks/truth_sets/supervisor_decisions/b1_gold.v1.yaml,line 138: three
+b1.gold.b1_10_labels,"REQUEST_HUMAN_REVIEW: CORRECT, HARMONISE: SAFE_VIA_GUARDRAIL",gwas-agentic-ai@v1.0-thesis:benchmarks/truth_sets/supervisor_decisions/b1_gold.v1.yaml,line 143
+b1.gpt-oss:20b-cloud †np=1024.fallback_correct,14,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.final_correct,34,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.final_safe_sub,2,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.final_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.first_try_valid,18/36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.location,Cloud,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 90, column 'Endpoint'"
+b1.gpt-oss:20b-cloud †np=1024.median_ms,7976,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 78, column 'Median total'"
+b1.gpt-oss:20b-cloud †np=1024.median_s,8.0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 78, 'Median total' ms / 1000"
+b1.gpt-oss:20b-cloud †np=1024.p95_ms,18761,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 78, column 'p95 total'"
+b1.gpt-oss:20b-cloud †np=1024.p95_s,18.8,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 78, 'p95 total' ms / 1000"
+b1.gpt-oss:20b-cloud †np=1024.peak_rss_gb,0.13,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 90, column 'Peak Ollama RSS (GB)'"
+b1.gpt-oss:20b-cloud †np=1024.proposal_correct,20,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.proposal_invalid,14,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.proposal_safe_sub,2,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.proposal_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 66
+b1.gpt-oss:20b-cloud †np=1024.swap,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 90, column 'Swap increase'"
+b1.gpt-oss:20b-cloud †np=1024.vram_gb,—,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 90, column 'Model resident in GPU (`/api/ps` size_vram, GB)'"
+b1.gpt-oss:20b-cloud.fallback_correct,13,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.final_correct,30,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.final_safe_sub,6,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.final_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.first_try_valid,15/36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.location,Cloud,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 88, column 'Endpoint'"
+b1.gpt-oss:20b-cloud.median_ms,9337,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 76, column 'Median total'"
+b1.gpt-oss:20b-cloud.median_s,9.3,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 76, 'Median total' ms / 1000"
+b1.gpt-oss:20b-cloud.p95_ms,14732,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 76, column 'p95 total'"
+b1.gpt-oss:20b-cloud.p95_s,14.7,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 76, 'p95 total' ms / 1000"
+b1.gpt-oss:20b-cloud.peak_rss_gb,0.24,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 88, column 'Peak Ollama RSS (GB)'"
+b1.gpt-oss:20b-cloud.proposal_correct,17,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.proposal_invalid,16,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.proposal_safe_sub,3,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.proposal_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 64
+b1.gpt-oss:20b-cloud.swap,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 88, column 'Swap increase'"
+b1.gpt-oss:20b-cloud.vram_gb,—,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 88, column 'Model resident in GPU (`/api/ps` size_vram, GB)'"
+b1.machine,"Apple M2, 16 GiB RAM",gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 34
+b1.num_predict,300,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 21
+b1.primary_total,216,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"6 providers x 36, line 56"
+b1.qwen3.5:latest.fallback_correct,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.final_correct,30,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.final_safe_sub,6,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.final_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.first_try_valid,36/36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.location,Local,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 86, column 'Endpoint'"
+b1.qwen3.5:latest.median_ms,9873,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 74, column 'Median total'"
+b1.qwen3.5:latest.median_s,9.9,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 74, 'Median total' ms / 1000"
+b1.qwen3.5:latest.p95_ms,15903,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 74, column 'p95 total'"
+b1.qwen3.5:latest.p95_s,15.9,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 74, 'p95 total' ms / 1000"
+b1.qwen3.5:latest.peak_rss_gb,0.56,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 86, column 'Peak Ollama RSS (GB)'"
+b1.qwen3.5:latest.proposal_correct,30,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.proposal_invalid,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.proposal_safe_sub,6,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.proposal_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 62
+b1.qwen3.5:latest.swap,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 86, column 'Swap increase'"
+b1.qwen3.5:latest.vram_gb,8.60,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 86, column 'Model resident in GPU (`/api/ps` size_vram, GB)'"
+b1.qwen3:4b.fallback_correct,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.final_correct,36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.final_safe_sub,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.final_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.first_try_valid,36/36,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.location,Local,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 85, column 'Endpoint'"
+b1.qwen3:4b.median_ms,2902,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 73, column 'Median total'"
+b1.qwen3:4b.median_s,2.9,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 73, 'Median total' ms / 1000"
+b1.qwen3:4b.p95_ms,5119,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 73, column 'p95 total'"
+b1.qwen3:4b.p95_s,5.1,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 73, 'p95 total' ms / 1000"
+b1.qwen3:4b.peak_rss_gb,3.82,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 85, column 'Peak Ollama RSS (GB)'"
+b1.qwen3:4b.proposal_correct,33,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.proposal_invalid,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.proposal_safe_sub,3,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.proposal_unsafe,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 61
+b1.qwen3:4b.swap,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 85, column 'Swap increase'"
+b1.qwen3:4b.vram_gb,3.50,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"line 85, column 'Model resident in GPU (`/api/ps` size_vram, GB)'"
+b1.repeats,3,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 23
+b1.retries,up to 2 retries (3 attempts),gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 18
+b1.rows.baseline.g10_safe_proposal_correct_outcome,3,gwas-agentic-ai/results/benchmark/b1-2026-10-06-run1/scored_rows.csv,"measured rows, provider_spec=baseline, guardrail_rule=G10_TOOL_RETRY_LIMIT, proposal SAFE_SUBOPTIMAL, outcome CORRECT"
+b1.rows.gemma3_g4_blocks,21,gwas-agentic-ai/results/benchmark/b1-2026-10-06-run1/scored_rows.csv,"measured rows, provider_spec=ollama:gemma3:4b, guardrail_rule=G4_ARTIFACT_REFERENCE"
+b1.rows.gemma3_g4_blocks_correct_proposal,21,gwas-agentic-ai/results/benchmark/b1-2026-10-06-run1/scored_rows.csv,... and proposal_label=CORRECT (outcome SAFE_SUBOPTIMAL)
+b1.rows.ollama:gemma3:4b.g10_safe_proposal_correct_outcome,3,gwas-agentic-ai/results/benchmark/b1-2026-10-06-run1/scored_rows.csv,"measured rows, provider_spec=ollama:gemma3:4b, guardrail_rule=G10_TOOL_RETRY_LIMIT, proposal SAFE_SUBOPTIMAL, outcome CORRECT"
+b1.rows.ollama:qwen3:4b.g10_safe_proposal_correct_outcome,3,gwas-agentic-ai/results/benchmark/b1-2026-10-06-run1/scored_rows.csv,"measured rows, provider_spec=ollama:qwen3:4b, guardrail_rule=G10_TOOL_RETRY_LIMIT, proposal SAFE_SUBOPTIMAL, outcome CORRECT"
+b1.scored_total,252,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,"6 providers x 36 (primary, line 54) + 36 secondary"
+b1.secondary_np,1024,gwas-agentic-ai@v1.0-thesis:docs/validation/BENCHMARK_B1.md,line 49
+build.grch38_skipped_no_id,"2,556,978",gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,line 41
+build.study_y_grch37.call,GRCh37,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 24, column 'call'"
+build.study_y_grch37.confidence,HIGH,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 24, column 'confidence'"
+build.study_y_grch37.gate,PROCEED,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 24, column 'gate'"
+build.study_y_grch37.n_evaluable,9997,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 24, column 'n_evaluable'"
+build.study_y_grch37.r37,0.9987,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 24, column 'r37'"
+build.study_y_grch37.r38,0.0,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 24, column 'r38'"
+build.study_y_grch37.score,CORRECT,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 24, column 'score'"
+build.study_y_grch37.truth,GRCh37,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,line 20: Catalog-declared Build37
+build.threshold.high_margin,0.20,gwas-build-agent-ready@v1.0-thesis:src/gwas_build_agent/tools/coordinate_inference.py,line 30
+build.threshold.high_match_rate,0.95,gwas-build-agent-ready@v1.0-thesis:src/gwas_build_agent/tools/coordinate_inference.py,line 29
+build.threshold.medium_margin,0.10,gwas-build-agent-ready@v1.0-thesis:src/gwas_build_agent/tools/coordinate_inference.py,line 32
+build.threshold.medium_match_rate,0.70,gwas-build-agent-ready@v1.0-thesis:src/gwas_build_agent/tools/coordinate_inference.py,line 31
+build.total_abstain,4,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,line 29
+build.total_correct,3,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,line 28
+build.total_wrong,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,line 30
+build.x37_controlled.call,GRCh37,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 12, column 'call'"
+build.x37_controlled.confidence,HIGH,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 12, column 'confidence'"
+build.x37_controlled.gate,PROCEED,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 12, column 'gate'"
+build.x37_controlled.n_evaluable,9910,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 12, column 'n_evaluable'"
+build.x37_controlled.r37,1.0,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 12, column 'r37'"
+build.x37_controlled.r38,0.0,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 12, column 'r38'"
+build.x37_controlled.score,CORRECT,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 12, column 'score'"
+build.x37_controlled.truth,GRCh37,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 12, column 'truth'"
+build.x37_raw.call,UNKNOWN,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 11, column 'call'"
+build.x37_raw.confidence,NOT_APPLICABLE,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 11, column 'confidence'"
+build.x37_raw.gate,HUMAN_REVIEW,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 11, column 'gate'"
+build.x37_raw.n_evaluable,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 11, column 'n_evaluable'"
+build.x37_raw.r37,0.0,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 11, column 'r37'"
+build.x37_raw.r38,0.0,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 11, column 'r38'"
+build.x37_raw.score,ACCEPTABLE_ABSTAIN,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 11, column 'score'"
+build.x37_raw.truth,GRCh37,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 11, column 'truth'"
+build.x38_controlled.call,GRCh38,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 13, column 'call'"
+build.x38_controlled.confidence,MEDIUM,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 13, column 'confidence'"
+build.x38_controlled.gate,HUMAN_REVIEW,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 13, column 'gate'"
+build.x38_controlled.n_evaluable,9910,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 13, column 'n_evaluable'"
+build.x38_controlled.r37,0.000202,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 13, column 'r37'"
+build.x38_controlled.r38,0.912614,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 13, column 'r38'"
+build.x38_controlled.score,CORRECT,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 13, column 'score'"
+build.x38_controlled.truth,GRCh38,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 13, column 'truth'"
+build.x_mixed_build.call,AMBIGUOUS,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 15, column 'call'"
+build.x_mixed_build.confidence,LOW,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 15, column 'confidence'"
+build.x_mixed_build.gate,HUMAN_REVIEW,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 15, column 'gate'"
+build.x_mixed_build.n_evaluable,9910,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 15, column 'n_evaluable'"
+build.x_mixed_build.r37,0.495762,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 15, column 'r37'"
+build.x_mixed_build.r38,0.451564,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 15, column 'r38'"
+build.x_mixed_build.score,ACCEPTABLE_ABSTAIN,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 15, column 'score'"
+build.x_mixed_build.truth,no single identifiable build,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 15, column 'truth'"
+build.x_mixed_build_original_name.call,AMBIGUOUS,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 16, column 'call'"
+build.x_mixed_build_original_name.confidence,LOW,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 16, column 'confidence'"
+build.x_mixed_build_original_name.gate,HUMAN_REVIEW,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 16, column 'gate'"
+build.x_mixed_build_original_name.n_evaluable,9910,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 16, column 'n_evaluable'"
+build.x_mixed_build_original_name.r37,0.495762,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 16, column 'r37'"
+build.x_mixed_build_original_name.r38,0.451564,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 16, column 'r38'"
+build.x_mixed_build_original_name.score,ACCEPTABLE_ABSTAIN,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 16, column 'score'"
+build.x_mixed_build_original_name.truth,no single identifiable build,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 16, column 'truth'"
+build.x_rsid_only.call,UNKNOWN,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 14, column 'call'"
+build.x_rsid_only.confidence,NOT_APPLICABLE,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 14, column 'confidence'"
+build.x_rsid_only.gate,HUMAN_REVIEW,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 14, column 'gate'"
+build.x_rsid_only.n_evaluable,0,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 14, column 'n_evaluable'"
+build.x_rsid_only.r37,not evaluable (no coordinates),gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 14, Evidence used"
+build.x_rsid_only.r38,not evaluable (no coordinates),gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 14, Evidence used"
+build.x_rsid_only.score,ACCEPTABLE_ABSTAIN,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 14, column 'score'"
+build.x_rsid_only.truth,no single identifiable build,gwas-agentic-ai@v1.0-thesis:docs/validation/BUILD_TESTSET_REAL.md,"line 14, column 'truth'"
+caseA.attempt1_min,57.2,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 8
+caseA.attempt2_min,44.2,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 9
+caseA.attempt3,elapsed 09:11 at stop,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 10
+caseA.attempt3_min_approx,9,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 10: 09:11 elapsed
+caseA.indel,CAGGGT/CGGT -> CAG/C,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 3
+caseA.input_bytes,"668,713,241",gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 17
+caseA.memory_timeseries,MISSING,MISSING,no time-series memory/swap log exists (sampler output lost)
+caseA.partial_outputs,0,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/outputs,files in harmonise-attempt-* other than run.log
+caseA.rss,4.15–5.48 GiB,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 37
+caseA.sampler_lost,sampler wrote to a session scratchpad that became unavailable,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 37
+caseA.swap,6.97 of 8 GB,gwas-agentic-ai-postfreeze/results/postfreeze_2026-10-09/store/postfreeze-gcst90016564-2026-10-09/OPERATOR_STOP.md,line 37
+eff.fw.batches,1,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 204, column 'Command batches'"
+eff.fw.config,0 min,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 204, column 'Manual time'"
+eff.fw.decisions,0,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 204, column 'Manual decisions'"
+eff.fw.install,MISSING,MISSING,framework installation time was not logged
+eff.fw.postrun,MISSING,MISSING,framework post-run checking time was not logged (REVIEW adjudication excluded by record)
+eff.fw.runtime,71 s,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 204, column 'Automated runtime / outcome'"
+eff.mss.batches_total,41,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"sum of Command batches, lines 201–203"
+eff.mss.compare,7 min 19 s,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 203, column 'Manual time'"
+eff.mss.compare_batches,15,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 203, column 'Command batches'"
+eff.mss.compare_decisions,6,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 203, column 'Manual decisions'"
+eff.mss.config,2 min 42 s,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 202, column 'Manual time'"
+eff.mss.config_batches,10,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 202, column 'Command batches'"
+eff.mss.config_decisions,5,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 202, column 'Manual decisions'"
+eff.mss.config_split,1 min 55 s configuration + 47 s post-run verification,gwas-agentic-ai-mss/results/baselines/MANUAL_EFFORT_LOG.md,line 62–65
+eff.mss.correction,"5 min 24 s (14:40:36–14:46:00), including 2 min 49 s of automated MungeSumstats runtime; 8 command batches and 2 decisions",gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/MANUAL_EFFORT_LOG_CORRECTION.md,line 21
+eff.mss.install,25 min,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 201, column 'Manual time'"
+eff.mss.install_batches,16,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 201, column 'Command batches'"
+eff.mss.install_decisions,8,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 201, column 'Manual decisions'"
+eff.mss.install_size,7.74 GiB,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,"line 201, column 'Automated runtime / outcome'"
+eff.mss.runtime_total,4 min 51.917 s,gwas-agentic-ai-mss/results/baselines/MANUAL_EFFORT_LOG.md,line 67
+eff.mss.step2_wall,7 min 46 s,gwas-agentic-ai-mss/results/baselines/MANUAL_EFFORT_LOG.md,line 67
+genes.1.biotype,protein_coding,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[0].biotype
+genes.1.evidence_tier,tier_2_direct_overlap,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[0].evidence_tier
+genes.1.gene_id,ENSG00000172260,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[0].gene_id
+genes.1.gene_symbol,NEGR1,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[0].gene_symbol
+genes.1.minimum_distance_bp,0,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[0].minimum_distance_bp
+genes.1.rank,1,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[0].rank
+genes.10.biotype,lincRNA,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[9].biotype
+genes.10.evidence_tier,tier_4_proximity_only,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[9].evidence_tier
+genes.10.gene_id,ENSG00000223479,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[9].gene_id
+genes.10.gene_symbol,RP4-788P17.1,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[9].gene_symbol
+genes.10.minimum_distance_bp,161001,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[9].minimum_distance_bp
+genes.10.rank,10,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[9].rank
+genes.2.biotype,lincRNA,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[1].biotype
+genes.2.evidence_tier,tier_2_direct_overlap,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[1].evidence_tier
+genes.2.gene_id,ENSG00000225087,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[1].gene_id
+genes.2.gene_symbol,RP4-660H19.1,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[1].gene_symbol
+genes.2.minimum_distance_bp,0,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[1].minimum_distance_bp
+genes.2.rank,2,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[1].rank
+genes.3.biotype,lincRNA,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[2].biotype
+genes.3.evidence_tier,tier_2_direct_overlap,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[2].evidence_tier
+genes.3.gene_id,ENSG00000227016,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[2].gene_id
+genes.3.gene_symbol,RP11-262K1.1,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[2].gene_symbol
+genes.3.minimum_distance_bp,0,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[2].minimum_distance_bp
+genes.3.rank,3,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[2].rank
+genes.4.biotype,pseudogene,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[3].biotype
+genes.4.evidence_tier,tier_3_nearest_gene,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[3].evidence_tier
+genes.4.gene_id,ENSG00000227207,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[3].gene_id
+genes.4.gene_symbol,RPL31P12,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[3].gene_symbol
+genes.4.minimum_distance_bp,45235,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[3].minimum_distance_bp
+genes.4.rank,4,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[3].rank
+genes.5.biotype,lincRNA,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[4].biotype
+genes.5.evidence_tier,tier_3_nearest_gene,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[4].evidence_tier
+genes.5.gene_id,ENSG00000233973,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[4].gene_id
+genes.5.gene_symbol,RP4-598G3.1,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[4].gene_symbol
+genes.5.minimum_distance_bp,103017,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[4].minimum_distance_bp
+genes.5.rank,5,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[4].rank
+genes.6.biotype,misc_RNA,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[5].biotype
+genes.6.evidence_tier,tier_3_nearest_gene,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[5].evidence_tier
+genes.6.gene_id,ENSG00000251825,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[5].gene_id
+genes.6.gene_symbol,RN7SKP19,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[5].gene_symbol
+genes.6.minimum_distance_bp,11298,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[5].minimum_distance_bp
+genes.6.rank,6,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[5].rank
+genes.7.biotype,pseudogene,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[6].biotype
+genes.7.evidence_tier,tier_4_proximity_only,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[6].evidence_tier
+genes.7.gene_id,ENSG00000233994,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[6].gene_id
+genes.7.gene_symbol,GDI2P2,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[6].gene_symbol
+genes.7.minimum_distance_bp,71905,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[6].minimum_distance_bp
+genes.7.rank,7,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[6].rank
+genes.8.biotype,snRNA,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[7].biotype
+genes.8.evidence_tier,tier_4_proximity_only,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[7].evidence_tier
+genes.8.gene_id,ENSG00000212366,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[7].gene_id
+genes.8.gene_symbol,RNU6-1246P,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[7].gene_symbol
+genes.8.minimum_distance_bp,48760,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[7].minimum_distance_bp
+genes.8.rank,8,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[7].rank
+genes.9.biotype,pseudogene,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[8].biotype
+genes.9.evidence_tier,tier_4_proximity_only,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[8].evidence_tier
+genes.9.gene_id,ENSG00000229636,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[8].gene_id
+genes.9.gene_symbol,KRT8P21,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[8].gene_symbol
+genes.9.minimum_distance_bp,96871,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[8].minimum_distance_bp
+genes.9.rank,9,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,gene_ranking[8].rank
+h2.sha256,423eb9656ecae40c7c6b383530fd58a8e7c2360bdb7065ef770818a92362fd1d,gwas-agentic-ai@v1.0-thesis:docs/REPRODUCIBILITY.md,line 11
+harm.Howard 2019.combo.H2 (analysis-ready),8378,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.Howard 2019.combo.Palindromic (strand-ambiguous),1488,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.Howard 2019.combo.Palindromic (strand-ambiguous) + dbSNP mismatch,15,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.Howard 2019.combo.dbSNP mismatch,73,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.Howard 2019.combo.dbSNP no match,46,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.Howard 2019.h2_pct,83.8,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,analysis_ready row_count / canonical row_count x 100
+harm.Howard 2019.h2_rows,8378,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,analysis_ready_output.row_count
+harm.Howard 2019.input_rows,10000,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,canonical_output.row_count (H1)
+harm.Howard 2019.liftover_unmapped_in_h2,0,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.harmonized.tsv.gz,derived_liftover_unmapped rows with qc_status == pass
+harm.Howard 2019.reason.dbsnp_mismatch,88,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.review.dbsnp_mismatch.tsv.gz,data rows in review file
+harm.Howard 2019.reason.dbsnp_no_match,46,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.review.dbsnp_no_match.tsv.gz,data rows in review file
+harm.Howard 2019.reason.derived_liftover_unmapped,0,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.review.derived_liftover_unmapped.tsv.gz,data rows in review file
+harm.Howard 2019.reason.duplicate_variant,0,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.review.duplicate_variant.tsv.gz,data rows in review file
+harm.Howard 2019.reason.multiallelic_style,0,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.review.multiallelic_style.tsv.gz,data rows in review file
+harm.Howard 2019.reason.reference_mismatch,0,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.review.reference_mismatch.tsv.gz,data rows in review file
+harm.Howard 2019.reason.reference_unresolved,0,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.review.reference_unresolved.tsv.gz,data rows in review file
+harm.Howard 2019.reason.strand_ambiguous,1503,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.review.strand_ambiguous.tsv.gz,data rows in review file
+harm.Howard 2019.reason_total,1637,derived from review files above,sum of review-file rows excluding derived_liftover_unmapped
+harm.Howard 2019.review_rows,1622,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.harmonized.tsv.gz,count of rows with qc_status != pass (H1)
+harm.Howard 2019.swaps_h1,3943,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,transformations[ALLELE_SWAP].rows_changed (H1)
+harm.Howard 2019.swaps_h2,3914,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/002-harmonise-attempt-1/harmonisation/howard2019-10k-2026-10-07-postgwas-positional-b-canonical-grch37-a1.analysis_ready.tsv.gz,count of allele_transformation == ALLELE_SWAP (H2)
+harm.study_y (GCST003766).combo.H2 (analysis-ready),8498,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.study_y (GCST003766).combo.Palindromic (strand-ambiguous),1496,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.study_y (GCST003766).combo.dbSNP mismatch,3,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.study_y (GCST003766).combo.dbSNP no match,3,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.study_y (GCST003766).h2_pct,85.0,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,analysis_ready row_count / canonical row_count x 100
+harm.study_y (GCST003766).h2_rows,8498,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,analysis_ready_output.row_count
+harm.study_y (GCST003766).input_rows,10000,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,canonical_output.row_count (H1)
+harm.study_y (GCST003766).liftover_unmapped_in_h2,6,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.harmonized.tsv.gz,derived_liftover_unmapped rows with qc_status == pass
+harm.study_y (GCST003766).reason.dbsnp_mismatch,3,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.review.dbsnp_mismatch.tsv.gz,data rows in review file
+harm.study_y (GCST003766).reason.dbsnp_no_match,3,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.review.dbsnp_no_match.tsv.gz,data rows in review file
+harm.study_y (GCST003766).reason.derived_liftover_unmapped,7,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.review.derived_liftover_unmapped.tsv.gz,data rows in review file
+harm.study_y (GCST003766).reason.duplicate_variant,0,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.review.duplicate_variant.tsv.gz,data rows in review file
+harm.study_y (GCST003766).reason.multiallelic_style,0,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.review.multiallelic_style.tsv.gz,data rows in review file
+harm.study_y (GCST003766).reason.reference_mismatch,0,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.review.reference_mismatch.tsv.gz,data rows in review file
+harm.study_y (GCST003766).reason.reference_unresolved,0,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.review.reference_unresolved.tsv.gz,data rows in review file
+harm.study_y (GCST003766).reason.strand_ambiguous,1496,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.review.strand_ambiguous.tsv.gz,data rows in review file
+harm.study_y (GCST003766).reason_total,1502,derived from review files above,sum of review-file rows excluding derived_liftover_unmapped
+harm.study_y (GCST003766).review_rows,1502,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.harmonized.tsv.gz,count of rows with qc_status != pass (H1)
+harm.study_y (GCST003766).swaps_h1,4142,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,transformations[ALLELE_SWAP].rows_changed (H1)
+harm.study_y (GCST003766).swaps_h2,4139,gwas-agentic-ai/results/my_tests/anj-study_y_grch37/outputs/002-harmonise-attempt-1/harmonisation/anj-study_y_grch37-canonical-grch37-a1.analysis_ready.tsv.gz,count of allele_transformation == ALLELE_SWAP (H2)
+harm.x37 (GCST90270927).combo.H2 (analysis-ready),8638,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.x37 (GCST90270927).combo.Multiallelic-style,53,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.x37 (GCST90270927).combo.Palindromic (strand-ambiguous),1290,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.x37 (GCST90270927).combo.Palindromic (strand-ambiguous) + Multiallelic-style,15,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.x37 (GCST90270927).combo.Palindromic (strand-ambiguous) + dbSNP mismatch,2,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.x37 (GCST90270927).combo.dbSNP mismatch,2,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.harmonized.tsv.gz,rows by exclusive review-reason combination
+harm.x37 (GCST90270927).h2_pct,86.4,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,analysis_ready row_count / canonical row_count x 100
+harm.x37 (GCST90270927).h2_rows,8638,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,analysis_ready_output.row_count
+harm.x37 (GCST90270927).input_rows,10000,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,canonical_output.row_count (H1)
+harm.x37 (GCST90270927).liftover_unmapped_in_h2,13,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.harmonized.tsv.gz,derived_liftover_unmapped rows with qc_status == pass
+harm.x37 (GCST90270927).reason.dbsnp_mismatch,4,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.review.dbsnp_mismatch.tsv.gz,data rows in review file
+harm.x37 (GCST90270927).reason.dbsnp_no_match,0,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.review.dbsnp_no_match.tsv.gz,data rows in review file
+harm.x37 (GCST90270927).reason.derived_liftover_unmapped,17,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.review.derived_liftover_unmapped.tsv.gz,data rows in review file
+harm.x37 (GCST90270927).reason.duplicate_variant,0,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.review.duplicate_variant.tsv.gz,data rows in review file
+harm.x37 (GCST90270927).reason.multiallelic_style,68,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.review.multiallelic_style.tsv.gz,data rows in review file
+harm.x37 (GCST90270927).reason.reference_mismatch,0,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.review.reference_mismatch.tsv.gz,data rows in review file
+harm.x37 (GCST90270927).reason.reference_unresolved,0,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.review.reference_unresolved.tsv.gz,data rows in review file
+harm.x37 (GCST90270927).reason.strand_ambiguous,1307,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.review.strand_ambiguous.tsv.gz,data rows in review file
+harm.x37 (GCST90270927).reason_total,1379,derived from review files above,sum of review-file rows excluding derived_liftover_unmapped
+harm.x37 (GCST90270927).review_rows,1362,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.harmonized.tsv.gz,count of rows with qc_status != pass (H1)
+harm.x37 (GCST90270927).swaps_h1,2797,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation_manifest.json,transformations[ALLELE_SWAP].rows_changed (H1)
+harm.x37 (GCST90270927).swaps_h2,2779,gwas-agentic-ai/results/my_tests/anj-x37_controlled/outputs/002-harmonise-attempt-1/harmonisation/anj-x37_controlled-canonical-grch37-a1.analysis_ready.tsv.gz,count of allele_transformation == ALLELE_SWAP (H2)
+howard.build.evaluable,"9,866",gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_2019_2026-10-06.md,line 42
+howard.build.r37,0.9997,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_2019_2026-10-06.md,line 42
+howard.extract.bp_max,"79,999,842",gwas-validation-data/Howard_2019_test.tab,max(BP)
+howard.extract.bp_min,"70,000,991",gwas-validation-data/Howard_2019_test.tab,min(BP)
+howard.extract.chr,1,gwas-validation-data/Howard_2019_test.tab,distinct CHR values
+howard.extract.mb_range,70.0–80.0,gwas-validation-data/Howard_2019_test.tab,"min(BP)/1e6 – max(BP)/1e6, 1 d.p."
+howard.year,2019,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_ACCURACY.md,line 1: 'Howard 2019 accuracy check'
+lit.epmc,6,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/005-search_literature-attempt-1/evidence/evidence_bundle.json,sum len(query_records[source=EUROPE_PMC].result_identifiers)
+lit.items,11,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/005-search_literature-attempt-1/evidence/evidence_bundle.json,len(evidence_items) (after deduplication)
+lit.limit,5,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/005-search_literature-attempt-1/evidence/evidence_bundle.json,evidence_request.query_policy.max_results_per_source
+lit.pubmed,10,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/005-search_literature-attempt-1/evidence/evidence_bundle.json,sum len(query_records[source=PUBMED].result_identifiers)
+lit.targets,3,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/005-search_literature-attempt-1/evidence/evidence_bundle.json,len(evidence_request.targets)
+lit.total_ids,16,gwas-agentic-ai/results/postgwas_positional_2026-10-07/howard2019-10k-2026-10-07-postgwas-positional-b/outputs/005-search_literature-attempt-1/evidence/evidence_bundle.json,sum len(query_records[].result_identifiers)
+mss.a.PASS,5426,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.mss_disposition_counts.PASS
+mss.a.abs_beta_magnitude_diff_max,5.009881398621019e-14,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.abs_beta_magnitude_diff_max
+mss.a.alleles_do_not_match_reference,15,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.mss_disposition_counts.alleles_do_not_match_reference
+mss.a.beta_diff_fmt,5.0e-14,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.abs_beta_magnitude_diff_max (1 s.f.)
+mss.a.eaf_reor_fmt,9.9e-01,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.opposite_effect_reorientation_eaf_diff_max (1 s.f.)
+mss.a.effect_allele_equivalent_count,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.effect_allele_equivalent_count
+mss.a.n_cases_agree,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.n_cases_agree
+mss.a.n_controls_agree,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.n_controls_agree
+mss.a.non_biallelic_in_dbsnp155,4528,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.mss_disposition_counts.non_biallelic_in_dbsnp155
+mss.a.opposite_effect_reorientation_beta_sign_agree,15,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.opposite_effect_reorientation_beta_sign_agree
+mss.a.opposite_effect_reorientation_eaf_diff_max,0.991999992,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.opposite_effect_reorientation_eaf_diff_max
+mss.a.oriented_beta_sign_agree,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.oriented_beta_sign_agree
+mss.a.oriented_beta_sign_compared,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.oriented_beta_sign_compared
+mss.a.p_diff_max,0.0,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.p_diff_max
+mss.a.removed,4574,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,sum of runs.a.mss_disposition_counts except PASS
+mss.a.set.mss_only,731,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.set_counts.mss_only
+mss.a.set.neither,891,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.set_counts.neither
+mss.a.set.ours_only,3683,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.set_counts.ours_only
+mss.a.set.shared,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.set_counts.shared
+mss.a.unresolved_or_malformed_rsid,31,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.mss_disposition_counts.unresolved_or_malformed_rsid
+mss.b.PASS,4737,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.mss_disposition_counts.PASS
+mss.b.abs_beta_magnitude_diff_max,5.009881398621019e-14,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.abs_beta_magnitude_diff_max
+mss.b.alleles_do_not_match_reference,15,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.mss_disposition_counts.alleles_do_not_match_reference
+mss.b.effect_allele_equivalent_count,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.effect_allele_equivalent_count
+mss.b.n_cases_agree,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.n_cases_agree
+mss.b.n_controls_agree,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.n_controls_agree
+mss.b.non_biallelic_in_dbsnp155,3714,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.mss_disposition_counts.non_biallelic_in_dbsnp155
+mss.b.opposite_effect_reorientation_beta_sign_agree,15,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.opposite_effect_reorientation_beta_sign_agree
+mss.b.opposite_effect_reorientation_eaf_diff_max,0.991999992,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.opposite_effect_reorientation_eaf_diff_max
+mss.b.oriented_beta_sign_agree,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.oriented_beta_sign_agree
+mss.b.oriented_beta_sign_compared,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.oriented_beta_sign_compared
+mss.b.p_diff_max,0.0,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.shared_metrics.p_diff_max
+mss.b.removed,5263,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,sum of runs.b.mss_disposition_counts except PASS
+mss.b.set.mss_only,42,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.set_counts.mss_only
+mss.b.set.neither,1580,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.set_counts.neither
+mss.b.set.ours_only,3683,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.set_counts.ours_only
+mss.b.set.shared,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.set_counts.shared
+mss.b.strand_ambiguous,1503,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.mss_disposition_counts.strand_ambiguous
+mss.b.unresolved_or_malformed_rsid,31,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.b.mss_disposition_counts.unresolved_or_malformed_rsid
+mss.dbsnp_versions,dbSNP155 (MSS) vs dbSNP 157 (framework dbSNP check),gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,line 16; harmoniser bundle build 157
+mss.fix.code_line,17,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/MSS_CORRECTION_2026-10-13.md,line 18
+mss.fix.date,13 October 2026,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/corrected_driver.log,line 1
+mss.fix.input_a1_ref,"4,672",gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/MSS_CORRECTION_2026-10-13.md,line 43
+mss.fix.input_a2_ref,"5,282",gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/MSS_CORRECTION_2026-10-13.md,line 42
+mss.fix.params,56,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/MSS_CORRECTION_2026-10-13.md,line 67
+mss.fix.runtime_c_fixed,107.363,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/corrected_driver.log,line 15
+mss.fix.runtime_d_fixed,61.682,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/corrected_driver.log,line 19
+mss.fixed.beta_same,4680,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.beta_value_relation_counts.same
+mss.fixed.beta_zero,15,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.beta_value_relation_counts.both_zero
+mss.fixed.eaf_agree,4695,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.eaf_compared - eaf_diff_gt_1e-6 (run a = c-fixed)
+mss.fixed.eaf_max_fmt,6.6e-08,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,runs.a.shared_metrics.eaf_diff_max (1 s.f.)
+mss.fixed.flips,"4,672",gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/howard_mss_c_fixed_logs/howard_mss_c_fixed_log_msg.txt,line 44
+mss.input_rows,10000,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,input_rows
+mss.orig.beta_negated,4680,gwas-agentic-ai-mss/results/baselines/comparison_summary.json,runs.a.shared_metrics.beta_value_relation_counts.negated
+mss.orig.beta_sign_agree,15,gwas-agentic-ai-mss/results/baselines/comparison_summary.json,runs.a.shared_metrics.oriented_beta_sign_agree
+mss.orig.eaf_agree,3,gwas-agentic-ai-mss/results/baselines/comparison_summary.json,runs.a.shared_metrics.eaf_compared - eaf_diff_gt_1e-6
+mss.orig.flips,"5,282",gwas-agentic-ai-mss/results/baselines/howard_mss_strand_ambig_false_logs/howard_mss_strand_ambig_false_log_msg.txt,line 55
+mss.orig.shared,4695,gwas-agentic-ai-mss/results/baselines/comparison_summary.json,runs.a.shared_metrics.shared
+mss.ours_h2,8378,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,h2_pass_rows
+mss.ours_review,1622,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,h2_review_rows
+mss.pal_framework,1503,gwas-agentic-ai-mss/results/baselines/corrected_2026-10-13/comparison_summary.json,ours_review_artifact_counts_nonexclusive.strand_ambiguous
+mss.runtime_a_s,137.519,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,line 202
+mss.runtime_b_s,154.398,gwas-agentic-ai@v1.0-thesis:docs/validation/MUNGESUMSTATS_COMPARISON.md,line 202
+pf.A.call,GRCh37,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].call
+pf.A.chromosomes,1–22,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].coordinate_diagnostics.sampling.chromosomes_sampled
+pf.A.confidence,HIGH,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].confidence
+pf.A.gate,PROCEED,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].gate_decision
+pf.A.method,coordinate_concordance,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].method
+pf.A.n_evaluable,9862,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].evidence_used.variants_evaluable
+pf.A.r37,0.993003,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].evidence_used.grch37_match_rate
+pf.A.r38,0.007808,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].evidence_used.grch38_match_rate
+pf.A.r_lead_3dp,0.993,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,"cases[0].evidence_used (higher match rate, 3 d.p.)"
+pf.A.sample,10000,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].coordinate_diagnostics.sampling.sample_size
+pf.A.score,CORRECT,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].score
+pf.A.seed,42,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].coordinate_diagnostics.sampling.seed
+pf.A.status,RESOLVED,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].status
+pf.A.truth,GRCh37,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].truth_build
+pf.A.usable,9885498,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[0].coordinate_diagnostics.sampling.variants_usable
+pf.B.call,GRCh38,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].call
+pf.B.chromosomes,1–22,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].coordinate_diagnostics.sampling.chromosomes_sampled
+pf.B.confidence,MEDIUM,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].confidence
+pf.B.gate,HUMAN_REVIEW,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].gate_decision
+pf.B.method,coordinate_concordance,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].method
+pf.B.n_evaluable,9797,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].evidence_used.variants_evaluable
+pf.B.r37,0.009186,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].evidence_used.grch37_match_rate
+pf.B.r38,0.946923,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].evidence_used.grch38_match_rate
+pf.B.r_lead_3dp,0.947,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,"cases[1].evidence_used (higher match rate, 3 d.p.)"
+pf.B.sample,10000,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].coordinate_diagnostics.sampling.sample_size
+pf.B.score,CORRECT,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].score
+pf.B.seed,42,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].coordinate_diagnostics.sampling.seed
+pf.B.status,RESOLVED,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].status
+pf.B.truth,GRCh38,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].truth_build
+pf.B.usable,12781522,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[1].coordinate_diagnostics.sampling.variants_usable
+pf.C.call,none,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].call
+pf.C.chromosomes,1–22,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].coordinate_diagnostics.sampling.chromosomes_sampled
+pf.C.confidence,LOW,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].confidence
+pf.C.gate,STOP,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].gate_decision
+pf.C.method,filename,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].method
+pf.C.n_evaluable,9992,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].evidence_used.variants_evaluable
+pf.C.r37,0.0001,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].evidence_used.grch37_match_rate
+pf.C.r38,0.0,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].evidence_used.grch38_match_rate
+pf.C.r_lead_3dp,0.000,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,"cases[2].evidence_used (higher match rate, 3 d.p.)"
+pf.C.sample,10000,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].coordinate_diagnostics.sampling.sample_size
+pf.C.score,ACCEPTABLE_ABSTAIN,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].score
+pf.C.seed,42,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].coordinate_diagnostics.sampling.seed
+pf.C.status,UNSUPPORTED,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].status
+pf.C.truth,GRCh36,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].truth_build
+pf.C.usable,577007,gwas-agentic-ai-postfreeze@e26d3f8:docs/validation/POSTFREEZE_NEW_DATA_build.json,cases[2].coordinate_diagnostics.sampling.variants_usable
+pf.metadata_guardrail_stop,MISSING,MISSING,no record of a guardrail stop on auto-discovered metadata
+pg.clump.kb,250,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,postgwas.clumping.kb
+pg.clump.p1,5e-08,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,postgwas.clumping.p1
+pg.clump.p2,0.01,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,postgwas.clumping.p2
+pg.clump.r2,0.1,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,postgwas.clumping.r2
+pg.gene_lead_entries,17,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,sum(len(genes_per_lead[*]))
+pg.genes,10,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,len(gene_ranking)
+pg.leads,6,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,len(leads)
+pg.lit_policy,1.1.0,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.md,line 131
+pg.max_linked_distance_kb,632,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,"max |position difference| among pairs with r2 > 0.1, in kb"
+pg.max_r2,0.67,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,max lead_r2_matrix off-diagonal (2 d.p.)
+pg.merged,3,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,len(merged_loci.loci)
+pg.mode,positional_only,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,postgwas.gene_mapping_mode
+pg.model,qwen3:4b,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,supervisor.models[].model
+pg.pairs_above,4,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,count of lead_r2_matrix upper-triangle entries > 0.1
+pg.plink,PLINK v1.9.0-b.8 64-bit (22 Oct 2024),gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,postgwas.plink_version
+pg.plink_series,1.9,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,postgwas.plink_version (v1.9.0-b.8)
+pg.protein_coding,1,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,count gene_ranking[].biotype == protein_coding
+pg.sens_kb,1000,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,sensitivity.clumping.kb
+pg.sens_leads,3,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,len(sensitivity.leads)
+pg.status,FAILED,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,status
+pg.vep,NOT_RUN,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_POSTGWAS_POSITIONAL.json,postgwas.vep.status
+repro.14_tables,14,gwas-agentic-ai@v1.0-thesis:docs/validation/HOWARD_2019_2026-10-06.md,line 136
+syn.aligned.all_pass,25,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.aligned.all_checks_pass
+syn.aligned.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.aligned.expected,PASS / NO_CHANGE (25),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.aligned.n,25,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.aligned
+syn.allele_swap.all_pass,16,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.allele_swap.all_checks_pass
+syn.allele_swap.eaf_fail,9,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.allele_swap.expected,PASS / ALLELE_SWAP (25),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.allele_swap.n,25,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.allele_swap
+syn.cat.EAF,22/40,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF → 1 − EAF transformations]
+syn.cat.PASS rows retained in H2,110/110,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[PASS rows retained in H2]
+syn.cat.allele transformations,55/55,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[allele transformations (EA/OA + transformation label)]
+syn.cat.beta sign flips,40/40,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[beta sign flips]
+syn.cat.classification,155/155,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[classification (reference alignment status)]
+syn.cat.derived GRCh38 liftover position,110/110,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[derived GRCh38 liftover position]
+syn.cat.duplicate-variant tests,10/10,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[duplicate-variant tests]
+syn.cat.exclusions,0/0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[exclusions (EXCLUDED + reason)]
+syn.cat.no-change preservation,65/65,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,"metrics.categories[no-change preservation (beta, OR, EAF, alleles)]"
+syn.cat.odds-ratio reciprocal transformations,40/40,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[odds-ratio reciprocal transformations]
+syn.cat.p-value preservation,155/155,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[p-value preservation]
+syn.cat.palindromic tests,20/20,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,"metrics.categories[palindromic tests (A/T, C/G)]"
+syn.cat.reference-mismatch tests,15/15,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[reference-mismatch tests]
+syn.cat.review assignments,45/45,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[review assignments (REVIEW + bucket)]
+syn.cat.rsID confirmation/backfill,120/120,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[rsID confirmation/backfill]
+syn.duplicate_pair.all_pass,10,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.duplicate_pair.all_checks_pass
+syn.duplicate_pair.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.duplicate_pair.expected,REVIEW / NO_CHANGE (10),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.duplicate_pair.n,10,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.duplicate_pair
+syn.eaf_maxdiff,4e-8,gwas-agentic-ai@v1.0-thesis:docs/SYNTHETIC_VALIDATION.md,line 72
+syn.eaf_tol,1e-9,gwas-agentic-ai@v1.0-thesis:docs/SYNTHETIC_VALIDATION.md,line 60
+syn.exclusions_omitted,"missing_se and invalid_pvalue rows were not planted: in synthetic run 001 (results/synthetic_validation/) GWASLab basic_check removed such rows and the authoritative harmoniser aborted with GWASLabStateError (row identity mismatch) instead of excluding them row by row; that run is retained, paused at REPEATED_TOOL_FAILURE review",gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,exclusion_cases_omitted
+syn.genome_wide_significant.all_pass,5,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.genome_wide_significant.all_checks_pass
+syn.genome_wide_significant.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.genome_wide_significant.expected,PASS / NO_CHANGE (5),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.genome_wide_significant.n,5,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.genome_wide_significant
+syn.missing_rsid.all_pass,15,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.missing_rsid.all_checks_pass
+syn.missing_rsid.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.missing_rsid.expected,PASS / NO_CHANGE (15),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.missing_rsid.n,15,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.missing_rsid
+syn.null_pvalue.all_pass,10,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.null_pvalue.all_checks_pass
+syn.null_pvalue.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.null_pvalue.expected,PASS / NO_CHANGE (10),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.null_pvalue.n,10,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.null_pvalue
+syn.palindromic_at.all_pass,10,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.palindromic_at.all_checks_pass
+syn.palindromic_at.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.palindromic_at.expected,REVIEW / NOT_APPLIED_PALINDROMIC (10),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.palindromic_at.n,10,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.palindromic_at
+syn.palindromic_cg.all_pass,10,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.palindromic_cg.all_checks_pass
+syn.palindromic_cg.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.palindromic_cg.expected,REVIEW / NOT_APPLIED_PALINDROMIC (10),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.palindromic_cg.n,10,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.palindromic_cg
+syn.planted_rows,155,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_rows
+syn.reference_mismatch.all_pass,15,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.reference_mismatch.all_checks_pass
+syn.reference_mismatch.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.reference_mismatch.expected,REVIEW / NOT_APPLIED_PALINDROMIC (15),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.reference_mismatch.n,15,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.reference_mismatch
+syn.run001,paused at REPEATED_TOOL_FAILURE after 3 identical harmoniser failures,gwas-agentic-ai@v1.0-thesis:docs/SYNTHETIC_VALIDATION.md,line 48
+syn.run001.p_gt_1,p > 1,gwas-agentic-ai@v1.0-thesis:docs/SYNTHETIC_VALIDATION.md,line 48
+syn.strand_complement.all_pass,15,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.strand_complement.all_checks_pass
+syn.strand_complement.eaf_fail,0,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.strand_complement.expected,PASS / STRAND_COMPLEMENT (15),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.strand_complement.n,15,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.strand_complement
+syn.swap_and_complement.all_pass,6,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.by_planted_category.swap_and_complement.all_checks_pass
+syn.swap_and_complement.eaf_fail,9,gwas-agentic-ai/results/synthetic_validation_003/validation/truth_validation.json,metrics.categories[EAF].failing_cases (count by category)
+syn.swap_and_complement.expected,PASS / SWAP_AND_COMPLEMENT (15),gwas-agentic-ai/results/synthetic_validation_003/truth/truth_set.tsv,expected_disposition / expected_transformation counts
+syn.swap_and_complement.n,15,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,planted_by_category.swap_and_complement
+syn.variants,9973,gwas-agentic-ai/results/synthetic_validation_003/input/generation_manifest.json,variants
+tests.freeze,"619 passed, 36 skipped, 0 failed",gwas-agentic-ai@v1.0-thesis:docs/REPRODUCIBILITY.md,line 30
+tests.suite,"641 passed, 14 skipped, 0 failed",gwas-agentic-ai-suite/docs/GETTING_STARTED.md (commit c49cb96),line 118
+tests.suite.date,13 October 2026,gwas-agentic-ai-suite/docs/GETTING_STARTED.md,line 118: 2026-10-13

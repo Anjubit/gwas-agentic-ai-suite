@@ -1,0 +1,21 @@
+{
+ "Per-run configuration\n+ verification": {
+  "mss": [
+   2.7
+  ],
+  "fw": 0.0
+ },
+ "Automated runtime": {
+  "mss": [
+   2.2919833333333335,
+   2.5733
+  ],
+  "fw": 1.1833333333333333
+ },
+ "Error detection +\ncorrection (conventional)": {
+  "mss": [
+   5.4
+  ],
+  "fw": null
+ }
+}

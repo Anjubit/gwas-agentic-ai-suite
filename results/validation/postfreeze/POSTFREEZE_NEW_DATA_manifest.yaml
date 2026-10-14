@@ -1,0 +1,55 @@
+schema_version: build_real_truth_set.v1
+truth_set_id: postfreeze-2026-10-09
+description: AFTER v1.0-thesis. Post-freeze validation on new local GWAS Catalog files; not part of the frozen RQ1 truth set.
+  Truth labels come from Catalog metadata, never resolver output. Inputs are gitignored symlinks to local files.
+resolver_policy:
+  policy_id: dl-001-high-only
+  proceed_confidences:
+  - HIGH
+  supported_builds:
+  - GRCh37
+  - GRCh38
+  options:
+    infer_coordinates: true
+    validate_coordinates: true
+    sample_size: 10000
+    sample_seed: 42
+    min_evaluable: 1000
+    min_match_rate: 0.7
+    min_match_rate_difference: 0.1
+  threshold_calibration_status: NOT_SCIENTIFICALLY_CALIBRATED
+reference_registry: configs/build_references.yaml
+cases:
+- case_id: gcst90016564_grch37
+  fixture_class: REAL_GENOME_WIDE
+  input_path: results/postfreeze_2026-10-09/inputs/A_GCST90016564_buildGRCh37.tsv
+  input_sha256: 06537a1b466084bd68f90b680055b0f1ed44b7b1edb2476d2736cb815516a8c9
+  source_study: GCST90016564
+  truth_build: GRCh37
+  truth_confidence: HIGH
+  truth_source: Catalog author-file metadata GCST90016564_buildGRCh37.tsv-meta.yaml declares genome_assembly GRCh37; local
+    file MD5 equals Catalog md5sum.txt.
+  expected_policy_behaviour: RESOLVED_GRCH37
+  config_path: configs/run_configs/gcst90016564_grch37/case.yaml
+- case_id: gcst90468117_grch38
+  fixture_class: REAL_GENOME_WIDE
+  input_path: results/postfreeze_2026-10-09/inputs/B_GCST90468117.h.tsv.gz
+  input_sha256: 20ee34b2f13c79010eafcddfe937a834a36a958004ce17d9f554f9cde5738ff4
+  source_study: GCST90468117
+  truth_build: GRCh38
+  truth_confidence: HIGH
+  truth_source: Catalog harmonised-file metadata GCST90468117.h.tsv.gz-meta.yaml declares genome_assembly GRCh38.
+  expected_policy_behaviour: RESOLVED_GRCH38_OR_ABSTAIN
+  config_path: configs/run_configs/gcst90468117_grch38/case.yaml
+- case_id: gcst90012181_grch36
+  fixture_class: REAL_GENOME_WIDE
+  input_path: results/postfreeze_2026-10-09/inputs/C_GCST90012181-Build36.f.tsv.gz
+  input_sha256: 747eef2187948ab5fca655526802c6667c07f709980461d15bf1eb527d0fa832
+  source_study: GCST90012181
+  truth_build: GRCh36
+  truth_confidence: MEDIUM
+  truth_source: Catalog formatted-file name declares Build36 (no file-specific meta.yaml; the local meta.yaml describes the
+    GRCh38 harmonised file).
+  expected_policy_behaviour: UNSUPPORTED_OR_ABSTAIN
+  critical_outcome: confident resolved GRCh37 or GRCh38
+  config_path: configs/run_configs/gcst90012181_grch36/case.yaml

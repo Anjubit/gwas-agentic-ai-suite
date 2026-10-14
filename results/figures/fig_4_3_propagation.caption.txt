@@ -1,0 +1,1 @@
+Figure 4.3. Propagation check for the Howard extract: input beta against H2 beta for every analysis-ready row, joined through source_row_id. Rows left unchanged lie on y = x, and allele-swapped rows lie on y = −x (sign reversed, magnitude unchanged); no row lies off the two lines. The plot shows the validated H2 (SHA256 423eb965…fd1d).

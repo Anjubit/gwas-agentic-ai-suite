@@ -1,0 +1,4 @@
+Study,Palindromic (strand-ambiguous),Multiallelic-style,dbSNP mismatch,dbSNP no match,Reference mismatch,Reference unresolved,Duplicate variant,Total review reasons,Derived GRCh38 liftover unmapped (flag only)
+Howard 2019,1503,0,88,46,0,0,0,1637,0
+x37 (GCST90270927),1307,68,4,0,0,0,0,1379,17
+study_y (GCST003766),1496,0,3,3,0,0,0,1502,7

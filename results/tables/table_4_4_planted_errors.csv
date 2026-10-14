@@ -1,0 +1,13 @@
+Planted category,Rows (n),Expected disposition / transformation (truth set),Observed: rows passing all checks,Rows failing only the EAF 1e-9 check
+aligned,25,PASS / NO_CHANGE (25),25 / 25,0
+allele swap,25,PASS / ALLELE_SWAP (25),16 / 25,9
+duplicate pair,10,REVIEW / NO_CHANGE (10),10 / 10,0
+genome wide significant,5,PASS / NO_CHANGE (5),5 / 5,0
+missing rsid,15,PASS / NO_CHANGE (15),15 / 15,0
+null pvalue,10,PASS / NO_CHANGE (10),10 / 10,0
+palindromic at,10,REVIEW / NOT_APPLIED_PALINDROMIC (10),10 / 10,0
+palindromic cg,10,REVIEW / NOT_APPLIED_PALINDROMIC (10),10 / 10,0
+reference mismatch,15,REVIEW / NOT_APPLIED_PALINDROMIC (15),15 / 15,0
+strand complement,15,PASS / STRAND_COMPLEMENT (15),15 / 15,0
+swap and complement,15,PASS / SWAP_AND_COMPLEMENT (15),6 / 15,9
+missing SE / invalid p-value,not planted,EXCLUDED row by row (DL-002),not tested in run 003; run 001 aborted,—

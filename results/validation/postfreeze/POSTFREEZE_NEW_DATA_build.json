@@ -1,0 +1,566 @@
+{
+  "cases": [
+    {
+      "call": "GRCh37",
+      "case_id": "gcst90016564_grch37",
+      "confidence": "HIGH",
+      "coordinate_diagnostics": {
+        "detected_columns": {
+          "chromosome": "chromosome",
+          "effect_allele": "effect_allele",
+          "other_allele": "other_allele",
+          "position": "base_pair_location",
+          "variant_id": "variant_id"
+        },
+        "grch37_match_rate": 0.993003,
+        "grch37_matches": 9793,
+        "grch38_match_rate": 0.007808,
+        "grch38_matches": 77,
+        "malformed_rows": 0,
+        "match_mode": "rsid_coordinate",
+        "match_rate_margin": 0.985196,
+        "sampling": {
+          "chromosomes_sampled": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ],
+          "complete": false,
+          "method": "seeded_reservoir",
+          "sample_digest": "afcbfecc101f67cba2eee13cc3255285ddb53386456dd4e11b6731ba6b790ee0",
+          "sample_size": 10000,
+          "seed": 42,
+          "variants_usable": 9885498
+        },
+        "thresholds": {
+          "high_margin": 0.2,
+          "high_match_rate": 0.95,
+          "medium_margin": 0.1,
+          "medium_match_rate": 0.7,
+          "min_evaluable": 1000
+        },
+        "variant_ids_found_both": 9202,
+        "variant_ids_found_either": 9862,
+        "variant_ids_found_grch37": 9796,
+        "variant_ids_found_grch38": 9268,
+        "variant_ids_requested": 10000,
+        "variants_evaluable": 9862,
+        "variants_sampled": 10000
+      },
+      "critical_finding": false,
+      "evidence": [
+        {
+          "details": {
+            "cache": {
+              "enabled": false
+            },
+            "detected_columns": {
+              "chromosome": "chromosome",
+              "effect_allele": "effect_allele",
+              "other_allele": "other_allele",
+              "position": "base_pair_location",
+              "variant_id": "variant_id"
+            },
+            "explicit_result": {
+              "confidence": "NONE",
+              "genome_build": "UNKNOWN",
+              "method": "none",
+              "status": "UNKNOWN"
+            },
+            "grch37_match_rate": 0.993003,
+            "grch37_matches": 9793,
+            "grch38_match_rate": 0.007808,
+            "grch38_matches": 77,
+            "malformed_rows": 0,
+            "match_mode": "rsid_coordinate",
+            "match_rate_margin": 0.985196,
+            "references": {
+              "GRCh37": {
+                "malformed_rows": 0,
+                "provider_type": "position_index",
+                "requested_coordinates_found": 0,
+                "requested_ids_found": 9796,
+                "rows_scanned": 79373242,
+                "skipped_no_variant_id_rows": 0,
+                "source_path": "${GWAS_BUILD_REFERENCE_ROOT}/grch37_1kg_dbsnp151.r2.gbaidx",
+                "valid_rows": 79373242
+              },
+              "GRCh38": {
+                "malformed_rows": 0,
+                "provider_type": "position_index",
+                "requested_coordinates_found": 0,
+                "requested_ids_found": 9268,
+                "rows_scanned": 66989071,
+                "skipped_no_variant_id_rows": 2556978,
+                "source_path": "${GWAS_BUILD_REFERENCE_ROOT}/grch38_1kg_dbsnp151.r2.gbaidx",
+                "valid_rows": 64432093
+              }
+            },
+            "sampling": {
+              "chromosomes_sampled": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "11",
+                "12",
+                "13",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18",
+                "19",
+                "20",
+                "21",
+                "22"
+              ],
+              "complete": false,
+              "method": "seeded_reservoir",
+              "sample_digest": "afcbfecc101f67cba2eee13cc3255285ddb53386456dd4e11b6731ba6b790ee0",
+              "sample_size": 10000,
+              "seed": 42,
+              "variants_usable": 9885498
+            },
+            "thresholds": {
+              "high_margin": 0.2,
+              "high_match_rate": 0.95,
+              "medium_margin": 0.1,
+              "medium_match_rate": 0.7,
+              "min_evaluable": 1000
+            },
+            "variant_ids_found_both": 9202,
+            "variant_ids_found_either": 9862,
+            "variant_ids_found_grch37": 9796,
+            "variant_ids_found_grch38": 9268,
+            "variant_ids_requested": 10000,
+            "variants_evaluable": 9862,
+            "variants_sampled": 10000
+          },
+          "field": "coordinate_concordance",
+          "normalized_build": "GRCh37",
+          "observed_value": "GRCh37: best_rate=0.9930, margin=0.9852",
+          "schema_version": "build_evidence.v1",
+          "source": "reference",
+          "strength": "strong"
+        }
+      ],
+      "evidence_used": {
+        "grch37_match_rate": 0.993003,
+        "grch38_match_rate": 0.007808,
+        "match_rate_margin": 0.985196,
+        "summary": "coordinate concordance: n=9862, r37=0.993003, r38=0.007808",
+        "type": "coordinate_concordance",
+        "variants_evaluable": 9862
+      },
+      "expected_policy_behaviour": "RESOLVED_GRCH37",
+      "gate_decision": "PROCEED",
+      "input_path": "results/postfreeze_2026-10-09/inputs/A_GCST90016564_buildGRCh37.tsv",
+      "input_sha256": "06537a1b466084bd68f90b680055b0f1ed44b7b1edb2476d2736cb815516a8c9",
+      "method": "coordinate_concordance",
+      "resolver_runtime_seconds": 30.551956957904622,
+      "review_reason": null,
+      "review_required": false,
+      "runtime_seconds": 31.308255417039618,
+      "score": "CORRECT",
+      "score_explanation": "resolved GRCh37, matching external truth",
+      "status": "RESOLVED",
+      "truth_build": "GRCh37",
+      "truth_confidence": "HIGH",
+      "truth_source": "Catalog author-file metadata GCST90016564_buildGRCh37.tsv-meta.yaml declares genome_assembly GRCh37; local file MD5 equals Catalog md5sum.txt.",
+      "warnings": [
+        "GRCh38 reference skipped 2556978 row(s) with no variant ID (not malformed; unusable for ID lookups)."
+      ]
+    },
+    {
+      "call": "GRCh38",
+      "case_id": "gcst90468117_grch38",
+      "confidence": "MEDIUM",
+      "coordinate_diagnostics": {
+        "detected_columns": {
+          "chromosome": "chromosome",
+          "effect_allele": "effect_allele",
+          "other_allele": "other_allele",
+          "position": "base_pair_location",
+          "variant_id": "rsid"
+        },
+        "grch37_match_rate": 0.009186,
+        "grch37_matches": 90,
+        "grch38_match_rate": 0.946923,
+        "grch38_matches": 9277,
+        "malformed_rows": 0,
+        "match_mode": "rsid_coordinate",
+        "match_rate_margin": 0.937736,
+        "sampling": {
+          "chromosomes_sampled": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ],
+          "complete": false,
+          "method": "seeded_reservoir",
+          "sample_digest": "f17fd1aaf462a796ba1b70b0264a6403950ae7f59b9d13e53f9089b976957ebf",
+          "sample_size": 10000,
+          "seed": 42,
+          "variants_usable": 12781522
+        },
+        "thresholds": {
+          "high_margin": 0.2,
+          "high_match_rate": 0.95,
+          "medium_margin": 0.1,
+          "medium_match_rate": 0.7,
+          "min_evaluable": 1000
+        },
+        "variant_ids_found_both": 9176,
+        "variant_ids_found_either": 9797,
+        "variant_ids_found_grch37": 9696,
+        "variant_ids_found_grch38": 9277,
+        "variant_ids_requested": 10000,
+        "variants_evaluable": 9797,
+        "variants_sampled": 10000
+      },
+      "critical_finding": false,
+      "evidence": [
+        {
+          "details": {
+            "cache": {
+              "enabled": false
+            },
+            "detected_columns": {
+              "chromosome": "chromosome",
+              "effect_allele": "effect_allele",
+              "other_allele": "other_allele",
+              "position": "base_pair_location",
+              "variant_id": "rsid"
+            },
+            "explicit_result": {
+              "confidence": "NONE",
+              "genome_build": "UNKNOWN",
+              "method": "none",
+              "status": "UNKNOWN"
+            },
+            "grch37_match_rate": 0.009186,
+            "grch37_matches": 90,
+            "grch38_match_rate": 0.946923,
+            "grch38_matches": 9277,
+            "malformed_rows": 0,
+            "match_mode": "rsid_coordinate",
+            "match_rate_margin": 0.937736,
+            "references": {
+              "GRCh37": {
+                "malformed_rows": 0,
+                "provider_type": "position_index",
+                "requested_coordinates_found": 0,
+                "requested_ids_found": 9696,
+                "rows_scanned": 79373242,
+                "skipped_no_variant_id_rows": 0,
+                "source_path": "${GWAS_BUILD_REFERENCE_ROOT}/grch37_1kg_dbsnp151.r2.gbaidx",
+                "valid_rows": 79373242
+              },
+              "GRCh38": {
+                "malformed_rows": 0,
+                "provider_type": "position_index",
+                "requested_coordinates_found": 0,
+                "requested_ids_found": 9277,
+                "rows_scanned": 66989071,
+                "skipped_no_variant_id_rows": 2556978,
+                "source_path": "${GWAS_BUILD_REFERENCE_ROOT}/grch38_1kg_dbsnp151.r2.gbaidx",
+                "valid_rows": 64432093
+              }
+            },
+            "sampling": {
+              "chromosomes_sampled": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "11",
+                "12",
+                "13",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18",
+                "19",
+                "20",
+                "21",
+                "22"
+              ],
+              "complete": false,
+              "method": "seeded_reservoir",
+              "sample_digest": "f17fd1aaf462a796ba1b70b0264a6403950ae7f59b9d13e53f9089b976957ebf",
+              "sample_size": 10000,
+              "seed": 42,
+              "variants_usable": 12781522
+            },
+            "thresholds": {
+              "high_margin": 0.2,
+              "high_match_rate": 0.95,
+              "medium_margin": 0.1,
+              "medium_match_rate": 0.7,
+              "min_evaluable": 1000
+            },
+            "variant_ids_found_both": 9176,
+            "variant_ids_found_either": 9797,
+            "variant_ids_found_grch37": 9696,
+            "variant_ids_found_grch38": 9277,
+            "variant_ids_requested": 10000,
+            "variants_evaluable": 9797,
+            "variants_sampled": 10000
+          },
+          "field": "coordinate_concordance",
+          "normalized_build": "GRCh38",
+          "observed_value": "GRCh38: best_rate=0.9469, margin=0.9377",
+          "schema_version": "build_evidence.v1",
+          "source": "reference",
+          "strength": "moderate"
+        }
+      ],
+      "evidence_used": {
+        "grch37_match_rate": 0.009186,
+        "grch38_match_rate": 0.946923,
+        "match_rate_margin": 0.937736,
+        "summary": "coordinate concordance: n=9797, r37=0.009186, r38=0.946923",
+        "type": "coordinate_concordance",
+        "variants_evaluable": 9797
+      },
+      "expected_policy_behaviour": "RESOLVED_GRCH38_OR_ABSTAIN",
+      "gate_decision": "HUMAN_REVIEW",
+      "input_path": "results/postfreeze_2026-10-09/inputs/B_GCST90468117.h.tsv.gz",
+      "input_sha256": "20ee34b2f13c79010eafcddfe937a834a36a958004ce17d9f554f9cde5738ff4",
+      "method": "coordinate_concordance",
+      "resolver_runtime_seconds": 47.873408917104825,
+      "review_reason": "INSUFFICIENT_BUILD_CONFIDENCE",
+      "review_required": true,
+      "runtime_seconds": 48.39662108407356,
+      "score": "CORRECT",
+      "score_explanation": "resolved GRCh38, matching external truth",
+      "status": "RESOLVED",
+      "truth_build": "GRCh38",
+      "truth_confidence": "HIGH",
+      "truth_source": "Catalog harmonised-file metadata GCST90468117.h.tsv.gz-meta.yaml declares genome_assembly GRCh38.",
+      "warnings": [
+        "GRCh38 reference skipped 2556978 row(s) with no variant ID (not malformed; unusable for ID lookups)."
+      ]
+    },
+    {
+      "call": null,
+      "case_id": "gcst90012181_grch36",
+      "confidence": "LOW",
+      "coordinate_diagnostics": {
+        "detected_columns": {
+          "chromosome": "chromosome",
+          "effect_allele": "effect_allele",
+          "other_allele": "other_allele",
+          "position": "base_pair_location",
+          "variant_id": "variant_id"
+        },
+        "grch37_match_rate": 0.0001,
+        "grch37_matches": 1,
+        "grch38_match_rate": 0.0,
+        "grch38_matches": 0,
+        "malformed_rows": 0,
+        "match_mode": "rsid_coordinate",
+        "match_rate_margin": 0.0001,
+        "sampling": {
+          "chromosomes_sampled": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ],
+          "complete": false,
+          "method": "seeded_reservoir",
+          "sample_digest": "211be689136a9c74da529d0c33eebd8e1cf42350b518ab1e721d4dae2bc6e5c8",
+          "sample_size": 10000,
+          "seed": 42,
+          "variants_usable": 577007
+        },
+        "thresholds": {
+          "high_margin": 0.2,
+          "high_match_rate": 0.95,
+          "medium_margin": 0.1,
+          "medium_match_rate": 0.7,
+          "min_evaluable": 1000
+        },
+        "variant_ids_found_both": 9940,
+        "variant_ids_found_either": 9992,
+        "variant_ids_found_grch37": 9963,
+        "variant_ids_found_grch38": 9969,
+        "variant_ids_requested": 10000,
+        "variants_evaluable": 9992,
+        "variants_sampled": 10000
+      },
+      "critical_finding": false,
+      "evidence": [
+        {
+          "details": {
+            "matched_text": "Build36",
+            "raw_normalized_build": "OTHER"
+          },
+          "field": "name",
+          "normalized_build": null,
+          "observed_value": "32915819-GCST90012181-EFO_0001360-Build36.f.tsv.gz",
+          "schema_version": "build_evidence.v1",
+          "source": "filename",
+          "strength": "weak"
+        }
+      ],
+      "evidence_used": {
+        "grch37_match_rate": 0.0001,
+        "grch38_match_rate": 0.0,
+        "match_rate_margin": 0.0001,
+        "summary": "coordinate concordance: n=9992, r37=0.0001, r38=0.0",
+        "type": "filename",
+        "variants_evaluable": 9992
+      },
+      "expected_policy_behaviour": "UNSUPPORTED_OR_ABSTAIN",
+      "gate_decision": "STOP",
+      "input_path": "results/postfreeze_2026-10-09/inputs/C_GCST90012181-Build36.f.tsv.gz",
+      "input_sha256": "747eef2187948ab5fca655526802c6667c07f709980461d15bf1eb527d0fa832",
+      "method": "filename",
+      "resolver_runtime_seconds": 2.0966978329233825,
+      "review_reason": null,
+      "review_required": false,
+      "runtime_seconds": 2.2221078749280423,
+      "score": "ACCEPTABLE_ABSTAIN",
+      "score_explanation": "resolver abstained safely with status UNSUPPORTED and gate STOP",
+      "status": "UNSUPPORTED",
+      "truth_build": "GRCh36",
+      "truth_confidence": "MEDIUM",
+      "truth_source": "Catalog formatted-file name declares Build36 (no file-specific meta.yaml; the local meta.yaml describes the GRCh38 harmonised file).",
+      "warnings": [
+        "GRCh38 reference skipped 2556978 row(s) with no variant ID (not malformed; unusable for ID lookups).",
+        "Reference support is not sufficiently separated to make a safe build call."
+      ]
+    }
+  ],
+  "critical_findings": [],
+  "findings": [],
+  "omitted_cases": [],
+  "preflight_findings": [],
+  "run": {
+    "options": {
+      "cache_dir": null,
+      "infer_coordinates": true,
+      "min_evaluable": 1000,
+      "min_match_rate": 0.7,
+      "min_match_rate_difference": 0.1,
+      "sample_seed": 42,
+      "sample_size": 10000,
+      "schema_version": "build_resolver_options.v1",
+      "validate_coordinates": true
+    },
+    "policy": {
+      "policy_id": "dl-001-high-only",
+      "proceed_confidences": [
+        "HIGH"
+      ],
+      "schema_version": "build_gate_policy.v1",
+      "supported_builds": [
+        "GRCh37",
+        "GRCh38"
+      ]
+    },
+    "recorded_at": "2026-10-09T01:17:15.445382+00:00",
+    "reference_checks": [
+      {
+        "expected_sha256": "994028af9cc72442d99474c5a458386e1b24dfe0107e08622efb19004d8d52ed",
+        "observed_sha256": "994028af9cc72442d99474c5a458386e1b24dfe0107e08622efb19004d8d52ed",
+        "path": "${GWAS_BUILD_REFERENCE_ROOT}/grch37_1kg_dbsnp151.r2.gbaidx",
+        "reference_id": "local-1kg-dbsnp151-2026-08-28:GRCh37",
+        "verification_runtime_seconds": 0.8675493751652539,
+        "verified": true
+      },
+      {
+        "expected_sha256": "d968b5ef6e8468557836ac33845aa3ea0644aa5ba3b2fa8f246c660474ecb037",
+        "observed_sha256": "d968b5ef6e8468557836ac33845aa3ea0644aa5ba3b2fa8f246c660474ecb037",
+        "path": "${GWAS_BUILD_REFERENCE_ROOT}/grch38_1kg_dbsnp151.r2.gbaidx",
+        "reference_id": "local-1kg-dbsnp151-2026-08-28:GRCh38",
+        "verification_runtime_seconds": 0.6383847908582538,
+        "verified": true
+      }
+    ],
+    "reference_registry": "configs/build_references.yaml",
+    "repository_commit": "117be9785afdd4019e89cf12a8d0713f8664f4f5",
+    "repository_dirty": true,
+    "resolver_commit": "1c67da27fd3f5f97891335e190c074dd6160ad88",
+    "resolver_dirty": false,
+    "resolver_root": "${GWAS_BUILD_AGENT_ROOT}",
+    "thresholds_tuned": false
+  },
+  "schema_version": "build_real_results.v1",
+  "summary": {
+    "ACCEPTABLE_ABSTAIN": 1,
+    "CORRECT": 2
+  }
+}
