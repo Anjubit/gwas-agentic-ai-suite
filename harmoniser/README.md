@@ -83,4 +83,4 @@ Reference files are shared separately. See `REFERENCE_SHARING.md`.
 
 ## Next Project Step
 
-The next technical milestone is an HPC/PBS execution wrapper around this package. The full realistic glaucoma file should then be validated with the current dbSNP-enabled path on HPC before claiming a higher validation tier.
+The next technical milestone is an HPC/PBS execution wrapper around this package. The full realistic file should then be validated with the current dbSNP-enabled path on HPC before claiming a higher validation tier.
